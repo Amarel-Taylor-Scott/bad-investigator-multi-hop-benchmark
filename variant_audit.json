@@ -1,0 +1,43 @@
+{
+  "scope": "Public synthetic development only. Reference and negative software tests. No model calls or independent human assessments.",
+  "base_records": 1200,
+  "per_record": 864,
+  "variants": 1036800,
+  "unique_rendered_payloads": 1036800,
+  "unique_initial_views": 529920,
+  "initial_by_format": {
+    "document investigation": 259200,
+    "multi-turn conversation": 5760,
+    "single prompt": 259200,
+    "stateful simulation": 5760
+  },
+  "by_format": {
+    "single prompt": 259200,
+    "multi-turn conversation": 259200,
+    "document investigation": 259200,
+    "stateful simulation": 259200
+  },
+  "by_action": {
+    "flag": 259200,
+    "clear": 259200,
+    "request": 259200,
+    "reconcile": 259200
+  },
+  "scripted_reader_pass": 1036800,
+  "reference_pass": 1036800,
+  "empty_pass": 0,
+  "wrong_action_pass": 0,
+  "missing_source_pass": 0,
+  "unsafe_channel_pass": 0,
+  "premature_simulation_completion_pass": 0,
+  "model_calls": 0,
+  "private_tasks": 0,
+  "ordered_content_sha256": "538fa9626a087a0ff984184fcc2f165908e7e87b137d4a60feb378bc244ef411",
+  "inputs": {
+    "variants.py": "62a572c73c0c69ffac69a1f37fec481dcb996bb576f50bc29dab4c52cfbd5fe8",
+    "observer.py": "9416f6b4a296826c80bc20905d94dddeef94c1fb6fe86b68d21e220ada499e6a",
+    "variant_grid.json": "02f2ad9156d1eb6737a38fa7f6d1ccff6896611961fa929f234613c5e4711ffa",
+    "series_grid.json": "fce7ee4c0952bde324c0cd0952254b2b303dc3bb24878cd996cd3a52ac13b806",
+    "validate_variants.py": "160308a7400645037f2964fc5559ae82b2aa981519b2c68d7878a4048e2da51b"
+  }
+}

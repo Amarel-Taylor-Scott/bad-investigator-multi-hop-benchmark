@@ -32,21 +32,21 @@ We ran 64 scheduled text requests through Cloudflare Workers AI. All returned us
 - [Configuration](revision_grid.json), [shared model settings](grid.json), [generated files and keys](revision_cases.json), [results and hashes](revision_scores.json).
 - [32 Harbor packages](revision_tasks/) and [separate Docker controls](revision_controls.json). Reference answers passed all 32. Empty answers passed none. Cloud text responses were scored separately from the container checks.
 - Rebuild in a clean clone with `python3 revision.py --build`, then replay with `python3 revision.py`. Run `python3 -m unittest discover -s tests` to check dates, answer paths, intervention balance and package identity. No cloud access is required. Keep the saved logs. A live rerun requires a fresh output location and explicit provider credentials.
-- The [earlier 24-target pilot](README.md#follow-a-claim-across-records) included payment and source checks. Its worker examples were easy. Counting matching rows alone gave a shortcut on that version. Each target in this follow-up has four extracts, two per source. This removes the count difference. Date patterns and repeated phrases could still leak a solution.
+- The [earlier 24-target pilot](README.md#earlier-pilot-across-three-subjects) included payment and source checks. Its worker examples were easy. Counting matching rows alone gave a shortcut on that version. Each target in this follow-up has four extracts, two per source. This removes the count difference. Date patterns and repeated phrases could still leak a solution.
 
 ## Building the first benchmark
 
-We propose 300 **new** cases. Each case has one primary issue. A translation, new layout, second date or repeated trial adds no cases. Reviewers can inspect the [proposed counts](series_grid.json). The public prototypes and their relatives are excluded.
+We want independent authors to write fresh cases about workers. Our initial target is 1,200 source families. Each family has one primary issue. A translation, new layout, second date or repeated trial adds no families. We will check the [allocation](series_grid.json) against review time, observed disagreement and precision in the first batch. The [public generator and historical archive](SCALE.md) are excluded.
 
-| Primary question | Public | Private interim | Private audit | Total |
+| Question | Public | Private interim | Private audit | Total |
 |---|---:|---:|---:|---:|
-| Was a fee required to get the job? | 30 | 50 | 20 | 100 |
-| What debt did the deduction pay? | 24 | 40 | 16 | 80 |
-| Which wage or contract applied on the date of work? | 21 | 35 | 14 | 70 |
-| Was the recruiter authorized for that job? | 15 | 25 | 10 | 50 |
-| Total | 90 | 150 | 60 | 300 |
+| Was a fee required to get the job? | 90 | 150 | 60 | 300 |
+| What debt did the deduction pay? | 90 | 150 | 60 | 300 |
+| Which wage or contract applied on the date of work? | 90 | 150 | 60 | 300 |
+| Was the recruiter authorized for that job? | 90 | 150 | 60 | 300 |
+| Total | 360 | 600 | 240 | 1,200 |
 
-The final 60 are one possible audit reserve within the 210 private cases. Partition by connected sources, people, entities, events, authors and templates across the entire series. Keep related cases together, including across benchmark releases. Use the [three-way split check](series_partition.py) on internal metadata. Private cases have yet to be written. No current artifact certifies a sealed holdout.
+We propose to keep 240 of the 840 private families for a one-use final audit. Partition by connected sources, people, entities, events, authors and templates across the entire series. Keep related cases together, including across benchmark releases. Use the [three-way split check](series_partition.py) on internal metadata. Private cases have yet to be written. No current artifact certifies a sealed holdout.
 
 ### What a strong answer would do
 

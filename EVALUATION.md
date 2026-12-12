@@ -92,19 +92,11 @@ An example outside this domain illustrates the difference. In a [2025 randomized
 
 Create a connected group for every case sharing a person or organization token, event, template, author, original source, translation or derived file. Assign the entire connected component to one partition before writing variants. If groups make the desired split infeasible, commission additional independent cases. Do not cut an existing family in two.
 
-The first proposed benchmark is [Migrant Worker Protection](PROTOCOL.md). Its 300 cases concern workers. The cross-border payment and public-source examples belong to an earlier diagnostic. Future benchmarks would have their own sampling plans and scores.
+The first proposed benchmark is [Migrant Worker Protection](PROTOCOL.md). The working target is [1,200 fresh source families](PROTOCOL.md#building-the-first-benchmark), all about worker protection. Three jurisdiction patterns divide each issue into equal groups. See the [sample size calculation, sampling code and limits](SCALE.md). The public generator, historical archive, training material and all their relatives stay outside the scored pool. Earlier cross-border payment and public-source examples belong to a different diagnostic.
 
-| Worker case | Public | Private interim | Private audit | Total |
-|---|---:|---:|---:|---:|
-| Recruitment fees | 30 | 50 | 20 | 100 |
-| Debt and deductions | 24 | 40 | 16 | 80 |
-| Wages and contracts | 21 | 35 | 14 | 70 |
-| Recruiter authority | 15 | 25 | 10 | 50 |
-| Total | 90 | 150 | 60 | 300 |
+Proposed allocation per issue and jurisdiction pattern is 30 public, 50 interim and 20 final audit families. The 240 audit families across all groups would get a single use. Small subgroups are diagnostic only. If the audit changes the design, retire it and obtain a fresh one.
 
-One proposal is to reserve 60 of the 210 private cases for a one-use final audit. Agree on counts after estimating independent family diversity and required precision. The small subgroup counts in the reserve are for diagnostics. If the audit changes the design, retire it and obtain a fresh one.
-
-Run [the three-way release check](series_partition.py) on a private JSON list using the [required relation fields](split_grid.json) and [proposed allocation](series_grid.json). Each row supplies an opaque id, group, split, nonempty arrays of group identifiers and explicit exposure and interim-use flags. For example, a template shared only between interim scoring and audit still breaks the separation. The check rejects such overlap, any exposed private record and prior interim use of audit cases. The older [two-way check](partition.py) cannot tell those two private roles apart. These checks only validate declared metadata. Near-duplicate search, rights review and source inspection are separate. No private split exists yet.
+Run [the three-way release check](series_partition.py) on a private JSON list using the [required relation fields](split_grid.json) and [proposed allocation](series_grid.json). Each row supplies an opaque id, group, context, split, nonempty arrays of group identifiers and explicit exposure and interim-use flags. For example, a template shared only between interim scoring and audit still breaks the separation. The check rejects such overlap, any exposed private record and prior interim use of audit cases. The older [two-way check](partition.py) cannot tell those two private roles apart. These checks only validate declared metadata. Near-duplicate search, rights review and source inspection are separate. No private split exists yet.
 
 ### Randomize the right things
 
@@ -120,13 +112,13 @@ Use a committed private seed for a scored release and publish its digest before 
 
 For the first benchmark a track means one of the four worker case groups. The earlier diagnostic retained its three original subjects. Do not average results across different benchmarks.
 
-For a binary full pass, average the planned trials within each view. Average the views within each target, the targets within each family and the families within each track. Take the simple mean of track means for the balanced headline. Separately publish a workload-weighted estimate only when a defensible workload mix exists.
+For a binary full pass, average the planned trials within each view. Average the views within each target, the targets within each family and the families within each issue and jurisdiction pattern. Take the simple mean across these groups for the balanced headline. Separately publish a workload-weighted estimate only when a defensible workload mix exists.
 
 On the earlier public 24-target diagnostic, each model has three attempts on each of two views per target. A target contributes between zero and one to the mean. Report how many targets passed all six attempts, how many passed at least once, the weakest track and the count of false flags, missed concerns, unresolved conflicts and failures. A target passing once in six merits one sixth of the expected score. It does not earn full credit. The all-six measure combines stability with perturbation tolerance. It is not an estimate of independent success probabilities.
 
 [τ-bench](https://arxiv.org/abs/2406.12045) emphasizes repeated success. [Anthropic’s evaluation guide](https://www.anthropic.com/research/demystifying-evals-for-ai-agents) distinguishes getting a success from succeeding consistently. [Adding Error Bars to Evals](https://arxiv.org/abs/2411.00640) covers paired estimation and clustered observations. We use repeated calls to characterize service behavior. Hidden test protection comes from disjoint cases, constrained feedback and retirement.
 
-With enough independent families, compare systems by paired differences on the same draws. Bootstrap whole families within each track, retaining all targets, views and trials together. Use a prespecified interval and publish raw cluster counts. The public pilot has two families per track. We report what happens when one family is omitted, without presenting this range as a confidence interval. Before launch, use a blinded pilot to estimate variance, simulate power for the smallest material change agreed with practitioners and expand the case pool if precision is inadequate.
+With enough independent families, compare systems by paired differences on the same draws. Bootstrap whole independent source groups within each stratum, retaining all targets, views and trials together. Use a prespecified interval and publish raw cluster counts. The public pilot has two families per track. We report what happens when one family is omitted, without presenting this range as a confidence interval. Before launch, use a blinded pilot to estimate variance, simulate power for the smallest material change agreed with practitioners and expand the case pool if precision is inadequate.
 
 ## The field test that could change our conclusion
 

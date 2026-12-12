@@ -1,0 +1,94 @@
+{
+  "scope": "Public software controls. Repeated deterministic calls test bookkeeping only.",
+  "rounds": {
+    "spring": {
+      "grammar": {
+        "mean": 1,
+        "by_format": {
+          "single prompt": 1,
+          "multi-turn conversation": 1,
+          "document investigation": 1,
+          "stateful simulation": 1
+        },
+        "all_attempts_pass": 384,
+        "observed": 384,
+        "families": 12,
+        "attempts": 1152
+      },
+      "only_first_attempt": {
+        "mean": 0.3333333333333333,
+        "by_format": {
+          "single prompt": 0.3333333333333333,
+          "multi-turn conversation": 0.3333333333333333,
+          "document investigation": 0.3333333333333333,
+          "stateful simulation": 0.3333333333333333
+        },
+        "all_attempts_pass": 0,
+        "observed": 384,
+        "families": 12,
+        "attempts": 1152
+      }
+    },
+    "summer": {
+      "grammar": {
+        "mean": 1,
+        "by_format": {
+          "single prompt": 1,
+          "multi-turn conversation": 1,
+          "document investigation": 1,
+          "stateful simulation": 1
+        },
+        "all_attempts_pass": 384,
+        "observed": 384,
+        "families": 12,
+        "attempts": 1152
+      },
+      "only_first_attempt": {
+        "mean": 0.3333333333333333,
+        "by_format": {
+          "single prompt": 0.3333333333333333,
+          "multi-turn conversation": 0.3333333333333333,
+          "document investigation": 0.3333333333333333,
+          "stateful simulation": 0.3333333333333333
+        },
+        "all_attempts_pass": 0,
+        "observed": 384,
+        "families": 12,
+        "attempts": 1152
+      }
+    },
+    "autumn": {
+      "grammar": {
+        "mean": 1,
+        "by_format": {
+          "single prompt": 1,
+          "multi-turn conversation": 1,
+          "document investigation": 1,
+          "stateful simulation": 1
+        },
+        "all_attempts_pass": 384,
+        "observed": 384,
+        "families": 12,
+        "attempts": 1152
+      },
+      "only_first_attempt": {
+        "mean": 0.3333333333333333,
+        "by_format": {
+          "single prompt": 0.3333333333333333,
+          "multi-turn conversation": 0.3333333333333333,
+          "document investigation": 0.3333333333333333,
+          "stateful simulation": 0.3333333333333333
+        },
+        "all_attempts_pass": 0,
+        "observed": 384,
+        "families": 12,
+        "attempts": 1152
+      }
+    }
+  },
+  "records": 36,
+  "packages": 1152,
+  "attempt_slots_per_control": 3456,
+  "model_calls": 0,
+  "private_families": 0
+}

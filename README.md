@@ -10,7 +10,15 @@ This is a fictional case from the first benchmark in **The Bad Investigator Prob
 
 We tested each model on 16 examples at two dates each. The right action changed in half the pairs. Both models cited the right records in every answer. GPT-OSS 120B passed both dates in 14 of 16 pairs. DeepSeek V4.1 Flash passed all 16. These examples share four fictional scenarios and one record layout. No expert comparison yet.
 
-The [worker study](PROTOCOL.md) includes both mistakes, [saved answers](revision_answers.jsonl), [32 Harbor tasks](revision_tasks/) and [Docker checks](revision_controls.json). Run `python3 revision.py` to replay the decisions locally. The proposed 300 new cases all concern worker protection. Future work on illicit cross-border activity, white-collar crime and anti-money laundering reviews would reuse the evidence checks with independent experts and separate scores.
+The [worker study](PROTOCOL.md) includes both mistakes, [saved answers](revision_answers.jsonl), [32 Harbor tasks](revision_tasks/) and [Docker checks](revision_controls.json). Run `python3 revision.py` to replay the decisions locally.
+
+## Can a short script pass a million tests?
+
+It can on this public generator. A [script](observer.py) read the same records a participant would see and passed **1,036,800 out of 1,036,800** exercises. It knows the wording of four templates. That makes it a useful software check and a poor test of how well a system will handle a new investigation.
+
+[Count the exercises](variant_audit.json) · [Replay three draws](panel_replay.json) · [See the sampling plan](SCALE.md) · [Inspect 85,417 DueCare grades](https://www.kaggle.com/datasets/taylorsamarel/duecare-harness-benchmark-grades)
+
+For the scored benchmark we propose a separate collection of 1,200 new worker case families, subject to a blind pilot. Future work on illicit cross-border activity, white-collar crime and anti-money laundering reviews would reuse the evidence checks with independent experts and separate scores.
 
 ## Earlier pilot across three subjects
 

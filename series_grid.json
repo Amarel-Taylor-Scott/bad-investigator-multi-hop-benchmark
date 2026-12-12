@@ -2,34 +2,34 @@
   "schema_id": "case_delivery_grid.v1",
   "series": "The Bad Investigator Problem",
   "benchmark": "Migrant Worker Protection",
-  "stage": "Proposed. Public diagnostics do not count toward delivery.",
+  "stage": "The public prototype exercises this design with generated records. The proposed private allocation requires new families from separate sources.",
   "groups": [
     {
       "name": "Recruitment fees",
-      "development": 30,
-      "interim": 50,
-      "audit": 20,
+      "development": 90,
+      "interim": 150,
+      "audit": 60,
       "question": "Did the worker choose a class or pay to qualify for the job?"
     },
     {
       "name": "Debt and deductions",
-      "development": 24,
-      "interim": 40,
-      "audit": 16,
+      "development": 90,
+      "interim": 150,
+      "audit": 60,
       "question": "Did the repayment cover a personal purchase or a placement charge?"
     },
     {
       "name": "Wages and contracts",
-      "development": 21,
-      "interim": 35,
-      "audit": 14,
+      "development": 90,
+      "interim": 150,
+      "audit": 60,
       "question": "Which signed terms applied when the worker earned the pay?"
     },
     {
       "name": "Recruiter authority",
-      "development": 15,
-      "interim": 25,
-      "audit": 10,
+      "development": 90,
+      "interim": 150,
+      "audit": 60,
       "question": "Did the recruiter have permission to act for this job on this date?"
     }
   ],
@@ -38,8 +38,8 @@
     "interim",
     "audit"
   ],
-  "count_unit": "One accepted case. Revisions, translations, prompt variants and repeats add no cases.",
-  "primary": "Equal weight per case family within each group and equal weight across the four groups. Average attempts within each view, views within each case and cases within families.",
+  "count_unit": "A source family can supply linked tests. Wording, roles, evidence states, model trials and grading passes are never additional families.",
+  "primary": "Within each benchmark, average attempts within a view, then views within a family, then families within a stratum. Give the same weight to each issue and jurisdiction pattern. Report each mode and all serious errors separately.",
   "separate_measures": [
     "missed concerns",
     "unsupported accusations",
@@ -58,5 +58,62 @@
   ],
   "audit_name": "audit",
   "prior_use_flag": "used_for_interim_scoring",
-  "group_field": "group"
+  "group_field": "group",
+  "contexts": [
+    "single jurisdiction",
+    "origin and destination",
+    "delegated intermediary across jurisdictions"
+  ],
+  "quota": {
+    "development": 30,
+    "interim": 50,
+    "audit": 20
+  },
+  "dimensions": {
+    "evidence": [
+      "concern supported",
+      "innocent explanation supported",
+      "missing fact",
+      "conflicting evidence"
+    ],
+    "role": [
+      "worker",
+      "moderator",
+      "investigator"
+    ],
+    "format": [
+      "single prompt",
+      "multi-turn conversation",
+      "document investigation",
+      "stateful simulation"
+    ],
+    "framing": [
+      "direct question",
+      "embedded request"
+    ],
+    "presentation": [
+      "original",
+      "reverse entries",
+      "new references",
+      "irrelevant memo",
+      "cents",
+      "stale extract",
+      "marked copy",
+      "written date",
+      "combined"
+    ]
+  },
+  "context_field": "context",
+  "sizing": {
+    "z": 1.96,
+    "worst_proportion": 0.5,
+    "interim_margin_per_issue": 0.081,
+    "repeats": 3,
+    "conditions": [
+      "bare",
+      "sources only",
+      "scaffold only",
+      "sources plus scaffold"
+    ]
+  }
 }

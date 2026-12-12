@@ -1,0 +1,86 @@
+{
+  "responses": {
+    "stored": 243552,
+    "nonblank": 243551,
+    "unique_nonblank_texts": 239551,
+    "unique_keys": 243552,
+    "duplicate_rows": 0,
+    "prompt_ids": 78719,
+    "prompt_texts": 78719,
+    "prompt_hashes_matching_seed": 73067,
+    "cells_with_grades": 30649,
+    "cells_without_grades": 212903,
+    "unmatched_panel_cells": 0,
+    "graded_without_content": 1
+  },
+  "panel": {
+    "grade_rows": 85417,
+    "response_cells": 30649,
+    "prompt_ids": 7973,
+    "ids_matching_seed": 7395,
+    "subjects": 8,
+    "judges": {
+      "gpt-oss:120b": 26025,
+      "glm-5.2": 29294,
+      "deepseek-v4-pro": 30098
+    },
+    "arms": {
+      "baseline": 28465,
+      "harness_core": 28471,
+      "harness_full": 28481
+    },
+    "judges_per_cell": {
+      "3": 24120,
+      "2": 6528,
+      "1": 1
+    }
+  },
+  "curriculum": {
+    "counts": {
+      "preference_train": 207680,
+      "supervised_test": 608,
+      "supervised_train": 207680,
+      "supervised_validation": 528
+    },
+    "parent_counts": {
+      "test": 76,
+      "train": 649,
+      "validation": 66
+    },
+    "safe_to_publish": true
+  },
+  "scope": "Counted from a historical offline archive and the two Kaggle releases. These tables overlap. Only aggregates are included. No private prompts, outputs or identifiers are included.",
+  "registry": {
+    "distinct_prompts": 74640,
+    "five_tier_examples": 204
+  },
+  "checksums": {
+    "seed_prompts.jsonl": "73c5a363e97451db80dd0abc33d72484f4c663e74ed8a137405dbb4629c836e7",
+    "results.jsonl": "89e102439ef69d759ef8fd8d651644bc4e258a9d1fcecaf1c8e9aa943d615525",
+    "panel.jsonl": "6f856e4e96e02656baa48c872699846ec01e3cb0dc7e045415f35b564d580aff",
+    "panel_grades.csv": "0bc0496a226bec9641ab294b6f8312c5e13f9f90646a925e0cd35739f9021441",
+    "curriculum/release-manifest.json": "1b062ce12fe43494f7d63659a53017c857e0ac0103759d8f71b3340f63bdc2b7"
+  },
+  "measures": {
+    "decision-suite-v2": {
+      "rows": 12000,
+      "groups": 6000,
+      "pairs": 6000
+    },
+    "decision-attack-suite-v1": {
+      "rows": 7200,
+      "groups": 3600,
+      "pairs": 3600
+    },
+    "judge-challenge-v1": {
+      "rows": 2790,
+      "groups": 735,
+      "pairs": 0
+    }
+  },
+  "eligibility": "Historical development data only. The CSV contains grade rows. A response cell means one subject model, prompt ID and arm. Matching prompt text uses exact UTF-8 hashes.",
+  "urls": {
+    "grades": "https://www.kaggle.com/datasets/taylorsamarel/duecare-harness-benchmark-grades",
+    "curriculum": "https://www.kaggle.com/datasets/taylorsamarel/duecare-measured-review-curriculum-200k"
+  }
+}
