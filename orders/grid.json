@@ -1,0 +1,43 @@
+{
+  "schema_id": "observations.v1",
+  "version": "2026-12-12",
+  "id_length": 8,
+  "passage_count": 3,
+  "questions": 34,
+  "orders": 6,
+  "source_prefix": "https://www.dol.gov/general/migrantworker/",
+  "source_sha256": "49f808932fd33ab4363ac071a00094deea670d6a1c17e865107dc995bbde87df",
+  "temperature": 0,
+  "models": {
+    "inkling": {
+      "name": "Inkling 2 Small",
+      "endpoint": "@cf/thinkingmachines/inkling-2-small",
+      "reasoning_effort": "minimal",
+      "max_tokens": 4096,
+      "mode": "all"
+    },
+    "deepseek": {
+      "name": "DeepSeek V4.1 Flash",
+      "endpoint": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+      "reasoning_effort": "none",
+      "max_tokens": 768,
+      "mode": "all"
+    },
+    "gemma": {
+      "name": "Gemma 4 26B A4B IT",
+      "endpoint": "@cf/google/gemma-4-26b-a4b-it",
+      "reasoning_effort": "none",
+      "max_tokens": 4096,
+      "mode": "fixed"
+    },
+    "glm": {
+      "name": "GLM 5.3",
+      "endpoint": "@cf/zai-org/glm-5.3",
+      "reasoning_effort": "low",
+      "max_tokens": 768,
+      "mode": "fixed"
+    }
+  },
+  "alphabet": "ABC",
+  "default_topic": "Workplace hazards"
+}

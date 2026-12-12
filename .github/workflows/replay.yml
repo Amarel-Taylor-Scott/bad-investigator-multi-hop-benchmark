@@ -1,0 +1,19 @@
+name: Public passage selection
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - name: Reproduce recorded selections without model access
+        run: |
+          python3 -B orders/replay.py
+          python3 -B -m unittest discover -s orders
