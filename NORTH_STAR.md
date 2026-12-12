@@ -1,8 +1,10 @@
 # The Bad Investigator Problem
 
-**Can an agent follow evidence across sources, test a competing explanation and tell us what would change its mind?**
+**PIU-Bench** stands for **Practical Investigative Understanding in Thinking Systems**. The Bad Investigator Problem is the research program. Migrant Worker Protection is the first application.
 
-Migrant Worker Protection is the promised first benchmark. Start with the original gpt-oss red team and DueCare. Test whether an agent can check a claim, avoid an unsupported accusation and give a worker a safer next step. A grade or successful search cannot establish that a worker received help. That requires outcome evidence.
+Can a system find out what’s happening, understand what different people need and use the evidence to offer practical help? We’ll score what the system checks, what changes its understanding and whether its guidance fits the person asking. Evidence that someone received help or that their situation improved requires a separate follow-up.
+
+Migrant Worker Protection is the first application of PIU-Bench. Start with the original gpt-oss red team and DueCare. Test whether an agent can check a claim, avoid an unsupported accusation and give a worker a safer next step. A grade or successful search cannot establish that a worker received help. That requires outcome evidence.
 
 Stretch goals cover cross-border fraud, white-collar crime, anti-money laundering reviews, and research on market alpha and structural risk under the same program. Protect the worker deliverable first. Use actual source clearance, review throughput, tool costs and remaining capacity to forecast what else can ship. Build a separate reference and score for each track.
 

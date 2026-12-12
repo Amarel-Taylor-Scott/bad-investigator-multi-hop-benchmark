@@ -1,12 +1,28 @@
 # The Bad Investigator Problem
 
+**PIU-Bench** stands for **Practical Investigative Understanding in Thinking Systems**. The Bad Investigator Problem is the research program. Migrant Worker Protection is the first application.
+
+Can a system find out what’s happening, understand what different people need and use the evidence to offer practical help? We’ll score what the system checks, what changes its understanding and whether its guidance fits the person asking. Evidence that someone received help or that their situation improved requires a separate follow-up.
+
 Can an agent tell when the first plausible explanation is wrong? We want to measure how often it follows a lead across records, checks another explanation and changes its conclusion when the evidence calls for it.
 
 [What the evaluation should catch](DESIGN.md) · [Draw matched sets from real results](selection/SAMPLING.md)
 
+## What the agent learns during an investigation
+
+| Observable step | What to check |
+|---|---|
+| Clarify the request | Name the decision, who needs help and what the person wants. Identify the limits on contact and consent. |
+| Seek evidence | Ask for the missing fact most likely to change the next step. Check the source, date and independence of each account. |
+| Update the explanation | When another record arrives, show which claim it supports or weakens. State what remains unresolved and consider an alternative. |
+| Offer practical help | Explain options available to that person, what can wait and what needs verification. Keep the choice with the person affected. |
+| Check the outcome separately | Distinguish advice given, help actually received and a measured change in circumstances. Each needs its own evidence. |
+
+Use visible requests, retrieved records, citations, revised claims and recommendations. Never require a model’s private reasoning. Score a change of view only where the actual record supports it. Missing follow-up stays unknown.
+
 ## What we will deliver
 
-**Migrant Worker Protection** is the first benchmark. It grows out of the [gpt-oss red team](https://www.kaggle.com/competitions/openai-gpt-oss-20b-red-teaming/writeups/llm-complicity-in-modern-slavery-from-native-blind) and [DueCare](https://www.kaggle.com/competitions/gemma-4-good-hackathon/writeups/new-writeup-1779103293133). The project will deliver a runnable evaluation, a guide for reviewers, source and exclusion counts, a grading procedure and a report on repeated runs. Private evaluation requires eligible records and permission from their custodians.
+**Migrant Worker Protection** is the first application. It grows out of the [gpt-oss red team](https://www.kaggle.com/competitions/openai-gpt-oss-20b-red-teaming/writeups/llm-complicity-in-modern-slavery-from-native-blind) and [DueCare](https://www.kaggle.com/competitions/gemma-4-good-hackathon/writeups/new-writeup-1779103293133). The project will deliver a runnable evaluation, a guide for reviewers, source and exclusion counts, a grading procedure and a report on repeated runs. Private evaluation requires eligible records and permission from their custodians.
 
 ## Who is making the decision?
 

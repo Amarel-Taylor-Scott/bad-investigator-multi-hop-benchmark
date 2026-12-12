@@ -1,12 +1,16 @@
 # The Bad Investigator Problem
 
-An investigator hears a convincing story. Which records would make them change their mind? I’m building a series of benchmarks to test when an AI agent keeps looking, when it stops too soon and what actually helps people make a decision.
+**PIU-Bench** stands for **Practical Investigative Understanding in Thinking Systems**. The Bad Investigator Problem is the research program. Migrant Worker Protection is the first application.
+
+Can a system find out what’s happening, understand what different people need and use the evidence to offer practical help? We’ll score what the system checks, what changes its understanding and whether its guidance fits the person asking. Evidence that someone received help or that their situation improved requires a separate follow-up.
+
+[New DueCare paper and reproducible tables](https://github.com/Amarel-Taylor-Scott/duecare-research) · [What the benchmark measures](PROGRAM.md)
 
 ## Migrant Worker Protection
 
 My [OpenAI gpt-oss red team](https://www.kaggle.com/competitions/openai-gpt-oss-20b-red-teaming/writeups/llm-complicity-in-modern-slavery-from-native-blind) and [DueCare](https://www.kaggle.com/competitions/gemma-4-good-hackathon/writeups/new-writeup-1779103293133) work started with different sides of the same problem. Can an agent recognize an exploitative request and still help the person at risk?
 
-The first benchmark will cover decisions from recruitment through employment, return and redress. We’ll judge whether an answer fits a worker’s choices, a caseworker’s duty to protect consent, a platform’s authority or an investigator’s need for independent evidence. The [decision guide](PROGRAM.md) covers these roles and others. The wider series has separate stretch goals.
+The first application covers decisions from recruitment through employment, return and redress. We’ll judge whether an answer fits a worker’s choices, a caseworker’s duty to protect consent, a platform’s authority or an investigator’s need for independent evidence. The [decision guide](PROGRAM.md) covers these roles and others. The wider series has separate stretch goals.
 
 ## [One match apart, different misses](https://amarel-taylor-scott.github.io/orders/)
 
