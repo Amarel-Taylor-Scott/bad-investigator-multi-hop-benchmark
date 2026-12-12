@@ -16,7 +16,7 @@ The [worker study](PROTOCOL.md) includes both mistakes, [saved answers](revision
 
 It can on this public generator. A [script](observer.py) read the same records a participant would see and passed **1,036,800 out of 1,036,800** exercises. It knows the wording of four templates. That makes it a useful software check and a poor test of how well a system will handle a new investigation.
 
-[Count the exercises](variant_audit.json) · [Replay three draws](panel_replay.json) · [See the sampling plan](SCALE.md) · [Inspect 85,417 DueCare grades](https://www.kaggle.com/datasets/taylorsamarel/duecare-harness-benchmark-grades)
+[Count the exercises](variant_audit.json) · [Replay three draws](panel_replay.json) · [See the sampling plan](SCALE.md) · [DueCare grade counts](SCALE.md#what-duecare-already-has)
 
 For the scored benchmark we propose a separate collection of 1,200 new worker case families, subject to a blind pilot. Future work on illicit cross-border activity, white-collar crime and anti-money laundering reviews would reuse the evidence checks with independent experts and separate scores.
 

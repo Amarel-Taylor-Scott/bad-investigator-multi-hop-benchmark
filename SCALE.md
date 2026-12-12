@@ -33,13 +33,13 @@ We counted the older artifacts separately. The same prompt can generate many rep
 |---|---:|---|
 | DueCare seed registry | 74,640 | Distinct prompt texts. Of these, 204 include all five response tiers. |
 | Wider response archive | 243,552 | One row per model, prompt ID and configuration. One blank. The archive covers 78,719 distinct prompt texts, including 73,067 exact matches to the registry. |
-| [Public grade table](https://www.kaggle.com/datasets/taylorsamarel/duecare-harness-benchmark-grades) | 85,417 | Grades on 30,649 response records from eight models and 7,973 prompt IDs. One graded record lacks an answer. Keep it out of answer-quality claims. |
+| [Grade totals](archive_counts.json) | 85,417 | Grades on 30,649 response records from eight models and 7,973 prompt IDs. One graded record lacks an answer. Keep it out of answer-quality claims. |
 | Matched decisions | 12,000 | 6,000 pairs of tasks. |
 | Perturbation tasks | 7,200 | 3,600 pairs of tasks. |
 | Grader challenges | 2,790 | Checks of the grading process. |
 | [Training curriculum](https://www.kaggle.com/datasets/taylorsamarel/duecare-measured-review-curriculum-200k) | 207,680 | Supervised training examples from 649 training parents. The release also has 207,680 preference pairs. Keep all derivatives out of evaluation. |
 
-The public grade table covers 24,120 records with three judges, 6,528 with two and one with a single judge. The other 212,903 stored records lack a grade in that table. A separate Opus scoring checkpoint does not agree with all its saved scorecards. We exclude its scores from comparisons. [Aggregate counts and source digests](archive_counts.json) contain no case text. The offline archive is excluded from new case material.
+The restricted table covers 24,120 records with three judges, 6,528 with two and one with a single judge. The other 212,903 stored records lack a grade in that table. A separate Opus scoring checkpoint does not agree with all its saved scorecards. We exclude its scores from comparisons. [Aggregate counts and source digests](archive_counts.json) contain no case text. The offline archive is excluded from new case material.
 
 ## How to sample a round
 
@@ -75,7 +75,7 @@ python3 validate_variants.py
 python3 -m unittest discover -s tests
 ```
 
-To verify the Kaggle counts, download the linked grade table and run `python3 audit_panel.py /path/to/panel_grades.csv`. It checks the published file hash and counts before printing aggregates. That file alone cannot reproduce joins against private archives.
+The public [counts and digests](archive_counts.json) document coverage. The underlying grade table requires account access. Researchers who already hold the same file can run `python3 audit_panel.py /path/to/panel_grades.csv`. It checks the file hash and counts before printing aggregates. That file alone cannot reproduce joins against private archives.
 
 ## Benchmarks count different things
 

@@ -49,7 +49,7 @@
     },
     "safe_to_publish": true
   },
-  "scope": "Counted from a historical offline archive and the two Kaggle releases. These tables overlap. Only aggregates are included. No private prompts, outputs or identifiers are included.",
+  "scope": "Aggregate inventory of the historical archive, restricted grade table and published training curriculum. These counts overlap. The release contains no raw prompts, outputs or identifiers.",
   "registry": {
     "distinct_prompts": 74640,
     "five_tier_examples": 204
@@ -78,9 +78,8 @@
       "pairs": 0
     }
   },
-  "eligibility": "Historical development data only. The CSV contains grade rows. A response cell means one subject model, prompt ID and arm. Matching prompt text uses exact UTF-8 hashes.",
+  "eligibility": "Historical development data only. The grade CSV requires owner access. Only aggregate counts are public. A response cell means one subject model, prompt ID and arm. Matching prompt text uses exact UTF-8 hashes.",
   "urls": {
-    "grades": "https://www.kaggle.com/datasets/taylorsamarel/duecare-harness-benchmark-grades",
     "curriculum": "https://www.kaggle.com/datasets/taylorsamarel/duecare-measured-review-curriculum-200k"
   }
 }
