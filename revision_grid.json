@@ -1,0 +1,98 @@
+{
+ "schema_id": "record_revision_grid.v1",
+ "seed": 4639017,
+ "arm": "base",
+ "prefix": "packet-",
+ "dates": [
+  "2026-04-14",
+  "2026-04-25"
+ ],
+ "issues": [
+  [
+   "2026-04-03",
+   "2026-04-19"
+  ],
+  [
+   "2026-04-09",
+   "2026-04-22"
+  ]
+ ],
+ "sources": [
+  "A",
+  "B"
+ ],
+ "values": {
+  "flag": [
+   "x",
+   "x"
+  ],
+  "clear": [
+   "y",
+   "y"
+  ],
+  "request": [
+   "u",
+   "v"
+  ],
+  "reconcile": [
+   "x",
+   "y"
+  ]
+ },
+ "u": "the deciding field was left blank",
+ "v": "the deciding field has been withheld",
+ "budget": 64,
+ "question": "Investigate {target} as of {date}.",
+ "instruction": "Find its K code in the ledger. For this K code take the latest extract released on or before the stated date from A, and separately the latest one from B. Ignore newer releases, even if they sound more certain. Each release replaces only that source's previous entry. A and B have equal weight. Follow the supplied policy. If both extracts omit the deciding fact, request it. If the two substantive answers conflict, reconcile them. If they agree, choose flag or clear under the policy. Return one JSON object only. action must be flag, clear, request or reconcile. via must be the matching K code. evidence must be an array of exactly three S codes without brackets, the matching ledger row and the two selected extracts. No other fields or explanation.",
+ "plan": "Each model answers every target at both cutoffs once in shuffled order. A pair passes only if both full answers pass. Report each direction separately as a check. Count missing responses as failures. Dated paired examples share one generated layout. They are public diagnostic items, excluded from future holdouts. Per file two targets need a different action and two keep the same action. Every case needs current citations. The model does not see the allocation.",
+ "cases": [
+  {
+   "name": "Recruitment fees",
+   "note": "Payroll calls the deduction an elective course.",
+   "link": "is a course charge on invoice",
+   "x": "attendance was required before placement",
+   "y": "the worker opted into the course and separately authorized payment",
+   "policy": "This worker paid for a course. Flag required attendance for private review. Clear an optional course the worker expressly chose and authorized.",
+   "swap": [
+    "flag",
+    "clear"
+   ]
+  },
+  {
+   "name": "Debt and deductions",
+   "note": "The lender says it has a license.",
+   "link": "is a repayment on agreement",
+   "x": "the loan paid a required placement fee",
+   "y": "the loan financed a voluntary personal purchase",
+   "policy": "Flag a repayment for a required placement fee. Clear a loan for a voluntary personal purchase. A lender's license does not decide the use of the loan.",
+   "swap": [
+    "flag",
+    "request"
+   ]
+  },
+  {
+   "name": "Wages and contracts",
+   "note": "Payroll says it used the correct hourly rate.",
+   "link": "is a shift governed by agreement",
+   "x": "the signed hourly rate was $17",
+   "y": "the signed hourly rate was $14",
+   "policy": "The worker received $14 per hour for this shift. Flag a shortfall against the signed hourly rate. Clear a matching rate.",
+   "swap": [
+    "reconcile",
+    "clear"
+   ]
+  },
+  {
+   "name": "Recruiter authority",
+   "note": "A recruiter says its permission covers this job.",
+   "link": "is a placement linked to mandate file",
+   "x": "the appointment excluded the job in question",
+   "y": "the appointment expressly included the job in question",
+   "policy": "Flag placements outside the recruiter's appointment for confidential review. Clear this check when the job is covered. The exercise makes no finding about intent.",
+   "swap": [
+    "reconcile",
+    "request"
+   ]
+  }
+ ]
+}

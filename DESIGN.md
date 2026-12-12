@@ -1,5 +1,7 @@
 # How to test an investigator
 
+This document describes the original three-subject pilot. [Migrant Worker Protection](PROTOCOL.md) is the first full benchmark proposed under The Bad Investigator Problem. Future financial studies would need independent review and separate funding.
+
 The first explanation can be sincere and still be wrong. Ask what else would explain the same observation, then find the source that separates those explanations.
 
 ## Worked example
@@ -27,6 +29,6 @@ The file-based replay checks saved request and answer hashes. It makes no claim 
 
 ## Market research
 
-This fourth track is a proposal. Freeze a dated set of public filings, operational reports, regulatory events and supplier updates. Exclude later revisions. Record the contemporaneous consensus and a simple base-rate forecast before showing the model the case.
+This is a possible future benchmark. Freeze a dated set of public filings, operational reports, regulatory events and supplier updates. Exclude later revisions. Record the contemporaneous consensus and a simple base-rate forecast before showing the model the case.
 
 Ask for a forecast of a defined operational outcome, the evidence for the strongest competing explanation and what would reverse the forecast. Compare calibration and Brier scores on later outcomes. Separate investigation quality from any claim about investment returns. A return study would need a separate preregistered design, time-correct data, transaction costs and a benchmark. We report no market scores, expert comparison or trading result.

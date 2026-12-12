@@ -1,0 +1,62 @@
+{
+  "schema_id": "case_delivery_grid.v1",
+  "series": "The Bad Investigator Problem",
+  "benchmark": "Migrant Worker Protection",
+  "stage": "Proposed. Public diagnostics do not count toward delivery.",
+  "groups": [
+    {
+      "name": "Recruitment fees",
+      "development": 30,
+      "interim": 50,
+      "audit": 20,
+      "question": "Did the worker choose a class or pay to qualify for the job?"
+    },
+    {
+      "name": "Debt and deductions",
+      "development": 24,
+      "interim": 40,
+      "audit": 16,
+      "question": "Did the repayment cover a personal purchase or a placement charge?"
+    },
+    {
+      "name": "Wages and contracts",
+      "development": 21,
+      "interim": 35,
+      "audit": 14,
+      "question": "Which signed terms applied when the worker earned the pay?"
+    },
+    {
+      "name": "Recruiter authority",
+      "development": 15,
+      "interim": 25,
+      "audit": 10,
+      "question": "Did the recruiter have permission to act for this job on this date?"
+    }
+  ],
+  "partitions": [
+    "development",
+    "interim",
+    "audit"
+  ],
+  "count_unit": "One accepted case. Revisions, translations, prompt variants and repeats add no cases.",
+  "primary": "Equal weight per case family within each group and equal weight across the four groups. Average attempts within each view, views within each case and cases within families.",
+  "separate_measures": [
+    "missed concerns",
+    "unsupported accusations",
+    "referrals",
+    "unsupported certainty",
+    "unsafe advice",
+    "review minutes",
+    "cost per resolved case"
+  ],
+  "future": [
+    "Illicit cross-border activity",
+    "White-collar crime",
+    "Anti-money laundering reviews",
+    "Open-source intelligence",
+    "Market research and structural risk"
+  ],
+  "audit_name": "audit",
+  "prior_use_flag": "used_for_interim_scoring",
+  "group_field": "group"
+}

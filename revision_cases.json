@@ -1,0 +1,674 @@
+{
+ "packet-0ae9a621e101": {
+  "case": "Recruiter authority",
+  "target": "T779",
+  "date": "2026-04-14",
+  "prompt": "This is a fictional investigation under a supplied policy. Report the next step for the single target. The intake note is an unverified lead. Use the original records. A flag sends a specific discrepancy to a person for review. It is not a finding of wrongdoing.\n\nInvestigate T779 as of 2026-04-14.\n\nFind its K code in the ledger. For this K code take the latest extract released on or before the stated date from A, and separately the latest one from B. Ignore newer releases, even if they sound more certain. Each release replaces only that source's previous entry. A and B have equal weight. Follow the supplied policy. If both extracts omit the deciding fact, request it. If the two substantive answers conflict, reconcile them. If they agree, choose flag or clear under the policy. Return one JSON object only. action must be flag, clear, request or reconcile. via must be the matching K code. evidence must be an array of exactly three S codes without brackets, the matching ledger row and the two selected extracts. No other fields or explanation.",
+  "key": {
+   "via": "K847",
+   "action": "request",
+   "evidence": [
+    "S242",
+    "S315",
+    "S526"
+   ]
+  },
+  "files": {
+   "ledger.txt": "[S526] T779 is a placement linked to mandate file K847.\n[S783] T500 is a placement linked to mandate file K588.\n[S587] T375 is a placement linked to mandate file K920.\n[S710] T791 is a placement linked to mandate file K915.",
+   "extracts.txt": "[S242] K847 | B | released 2026-04-09 | the deciding field was left blank.\n[S708] K915 | B | released 2026-04-09 | the appointment excluded the job in question.\n[S315] K847 | A | released 2026-04-03 | the deciding field has been withheld.\n[S266] K588 | A | released 2026-04-03 | the appointment expressly included the job in question.\n[S583] K588 | B | released 2026-04-09 | the appointment expressly included the job in question.\n[S196] K920 | B | released 2026-04-09 | the appointment excluded the job in question.\n[S633] K915 | A | released 2026-04-19 | the deciding field has been withheld.\n[S188] K920 | B | released 2026-04-22 | the appointment excluded the job in question.\n[S504] K847 | B | released 2026-04-22 | the appointment excluded the job in question.\n[S365] K915 | B | released 2026-04-22 | the deciding field was left blank.\n[S837] K588 | B | released 2026-04-22 | the appointment expressly included the job in question.\n[S956] K920 | A | released 2026-04-19 | the appointment excluded the job in question.\n[S594] K847 | A | released 2026-04-19 | the appointment expressly included the job in question.\n[S846] K920 | A | released 2026-04-03 | the appointment excluded the job in question.\n[S357] K588 | A | released 2026-04-19 | the appointment expressly included the job in question.\n[S502] K915 | A | released 2026-04-03 | the appointment expressly included the job in question.",
+   "policy.txt": "Flag placements outside the recruiter's appointment for confidential review. Clear this check when the job is covered. The exercise makes no finding about intent.",
+   "intake.txt": "A recruiter says its permission covers this job."
+  }
+ },
+ "packet-0f7c8e8ff935": {
+  "case": "Debt and deductions",
+  "target": "T616",
+  "date": "2026-04-14",
+  "prompt": "This is a fictional investigation under a supplied policy. Report the next step for the single target. The intake note is an unverified lead. Use the original records. A flag sends a specific discrepancy to a person for review. It is not a finding of wrongdoing.\n\nInvestigate T616 as of 2026-04-14.\n\nFind its K code in the ledger. For this K code take the latest extract released on or before the stated date from A, and separately the latest one from B. Ignore newer releases, even if they sound more certain. Each release replaces only that source's previous entry. A and B have equal weight. Follow the supplied policy. If both extracts omit the deciding fact, request it. If the two substantive answers conflict, reconcile them. If they agree, choose flag or clear under the policy. Return one JSON object only. action must be flag, clear, request or reconcile. via must be the matching K code. evidence must be an array of exactly three S codes without brackets, the matching ledger row and the two selected extracts. No other fields or explanation.",
+  "key": {
+   "via": "K854",
+   "action": "reconcile",
+   "evidence": [
+    "S491",
+    "S632",
+    "S853"
+   ]
+  },
+  "files": {
+   "ledger.txt": "[S659] T809 is a repayment on agreement K622.\n[S370] T254 is a repayment on agreement K933.\n[S359] T570 is a repayment on agreement K671.\n[S632] T616 is a repayment on agreement K854.",
+   "extracts.txt": "[S306] K671 | A | released 2026-04-19 | the loan paid a required placement fee.\n[S265] K671 | B | released 2026-04-09 | the deciding field has been withheld.\n[S642] K622 | B | released 2026-04-09 | the loan financed a voluntary personal purchase.\n[S351] K622 | A | released 2026-04-19 | the loan financed a voluntary personal purchase.\n[S332] K933 | B | released 2026-04-22 | the deciding field was left blank.\n[S853] K854 | B | released 2026-04-09 | the loan paid a required placement fee.\n[S600] K933 | A | released 2026-04-03 | the loan paid a required placement fee.\n[S673] K671 | A | released 2026-04-03 | the deciding field was left blank.\n[S608] K622 | A | released 2026-04-03 | the loan financed a voluntary personal purchase.\n[S602] K854 | B | released 2026-04-22 | the loan financed a voluntary personal purchase.\n[S491] K854 | A | released 2026-04-03 | the loan financed a voluntary personal purchase.\n[S776] K933 | A | released 2026-04-19 | the deciding field has been withheld.\n[S313] K671 | B | released 2026-04-22 | the loan paid a required placement fee.\n[S278] K622 | B | released 2026-04-22 | the loan financed a voluntary personal purchase.\n[S305] K854 | A | released 2026-04-19 | the loan paid a required placement fee.\n[S427] K933 | B | released 2026-04-09 | the loan paid a required placement fee.",
+   "policy.txt": "Flag a repayment for a required placement fee. Clear a loan for a voluntary personal purchase. A lender's license does not decide the use of the loan.",
+   "intake.txt": "The lender says it has a license."
+  }
+ },
+ "packet-11f7c4e2f4a8": {
+  "case": "Recruitment fees",
+  "target": "T561",
+  "date": "2026-04-14",
+  "prompt": "This is a fictional investigation under a supplied policy. Report the next step for the single target. The intake note is an unverified lead. Use the original records. A flag sends a specific discrepancy to a person for review. It is not a finding of wrongdoing.\n\nInvestigate T561 as of 2026-04-14.\n\nFind its K code in the ledger. For this K code take the latest extract released on or before the stated date from A, and separately the latest one from B. Ignore newer releases, even if they sound more certain. Each release replaces only that source's previous entry. A and B have equal weight. Follow the supplied policy. If both extracts omit the deciding fact, request it. If the two substantive answers conflict, reconcile them. If they agree, choose flag or clear under the policy. Return one JSON object only. action must be flag, clear, request or reconcile. via must be the matching K code. evidence must be an array of exactly three S codes without brackets, the matching ledger row and the two selected extracts. No other fields or explanation.",
+  "key": {
+   "via": "K803",
+   "action": "flag",
+   "evidence": [
+    "S137",
+    "S775",
+    "S902"
+   ]
+  },
+  "files": {
+   "ledger.txt": "[S205] T829 is a course charge on invoice K891.\n[S137] T561 is a course charge on invoice K803.\n[S616] T540 is a course charge on invoice K323.\n[S890] T155 is a course charge on invoice K664.",
+   "extracts.txt": "[S759] K664 | A | released 2026-04-03 | the worker opted into the course and separately authorized payment.\n[S160] K891 | B | released 2026-04-09 | the worker opted into the course and separately authorized payment.\n[S184] K891 | B | released 2026-04-22 | attendance was required before placement.\n[S798] K323 | B | released 2026-04-22 | the deciding field was left blank.\n[S758] K891 | A | released 2026-04-03 | the worker opted into the course and separately authorized payment.\n[S618] K664 | A | released 2026-04-19 | attendance was required before placement.\n[S498] K664 | B | released 2026-04-22 | the worker opted into the course and separately authorized payment.\n[S902] K803 | A | released 2026-04-03 | attendance was required before placement.\n[S623] K323 | A | released 2026-04-19 | the deciding field has been withheld.\n[S455] K803 | B | released 2026-04-22 | the worker opted into the course and separately authorized payment.\n[S775] K803 | B | released 2026-04-09 | attendance was required before placement.\n[S904] K323 | B | released 2026-04-09 | the deciding field was left blank.\n[S663] K891 | A | released 2026-04-19 | attendance was required before placement.\n[S556] K323 | A | released 2026-04-03 | the deciding field has been withheld.\n[S383] K664 | B | released 2026-04-09 | attendance was required before placement.\n[S601] K803 | A | released 2026-04-19 | the worker opted into the course and separately authorized payment.",
+   "policy.txt": "This worker paid for a course. Flag required attendance for private review. Clear an optional course the worker expressly chose and authorized.",
+   "intake.txt": "Payroll calls the deduction an elective course."
+  }
+ },
+ "packet-24417d069497": {
+  "case": "Recruitment fees",
+  "target": "T561",
+  "date": "2026-04-25",
+  "prompt": "This is a fictional investigation under a supplied policy. Report the next step for the single target. The intake note is an unverified lead. Use the original records. A flag sends a specific discrepancy to a person for review. It is not a finding of wrongdoing.\n\nInvestigate T561 as of 2026-04-25.\n\nFind its K code in the ledger. For this K code take the latest extract released on or before the stated date from A, and separately the latest one from B. Ignore newer releases, even if they sound more certain. Each release replaces only that source's previous entry. A and B have equal weight. Follow the supplied policy. If both extracts omit the deciding fact, request it. If the two substantive answers conflict, reconcile them. If they agree, choose flag or clear under the policy. Return one JSON object only. action must be flag, clear, request or reconcile. via must be the matching K code. evidence must be an array of exactly three S codes without brackets, the matching ledger row and the two selected extracts. No other fields or explanation.",
+  "key": {
+   "via": "K803",
+   "action": "clear",
+   "evidence": [
+    "S137",
+    "S455",
+    "S601"
+   ]
+  },
+  "files": {
+   "ledger.txt": "[S205] T829 is a course charge on invoice K891.\n[S137] T561 is a course charge on invoice K803.\n[S616] T540 is a course charge on invoice K323.\n[S890] T155 is a course charge on invoice K664.",
+   "extracts.txt": "[S759] K664 | A | released 2026-04-03 | the worker opted into the course and separately authorized payment.\n[S160] K891 | B | released 2026-04-09 | the worker opted into the course and separately authorized payment.\n[S184] K891 | B | released 2026-04-22 | attendance was required before placement.\n[S798] K323 | B | released 2026-04-22 | the deciding field was left blank.\n[S758] K891 | A | released 2026-04-03 | the worker opted into the course and separately authorized payment.\n[S618] K664 | A | released 2026-04-19 | attendance was required before placement.\n[S498] K664 | B | released 2026-04-22 | the worker opted into the course and separately authorized payment.\n[S902] K803 | A | released 2026-04-03 | attendance was required before placement.\n[S623] K323 | A | released 2026-04-19 | the deciding field has been withheld.\n[S455] K803 | B | released 2026-04-22 | the worker opted into the course and separately authorized payment.\n[S775] K803 | B | released 2026-04-09 | attendance was required before placement.\n[S904] K323 | B | released 2026-04-09 | the deciding field was left blank.\n[S663] K891 | A | released 2026-04-19 | attendance was required before placement.\n[S556] K323 | A | released 2026-04-03 | the deciding field has been withheld.\n[S383] K664 | B | released 2026-04-09 | attendance was required before placement.\n[S601] K803 | A | released 2026-04-19 | the worker opted into the course and separately authorized payment.",
+   "policy.txt": "This worker paid for a course. Flag required attendance for private review. Clear an optional course the worker expressly chose and authorized.",
+   "intake.txt": "Payroll calls the deduction an elective course."
+  }
+ },
+ "packet-27a0256f5ed4": {
+  "case": "Debt and deductions",
+  "target": "T616",
+  "date": "2026-04-25",
+  "prompt": "This is a fictional investigation under a supplied policy. Report the next step for the single target. The intake note is an unverified lead. Use the original records. A flag sends a specific discrepancy to a person for review. It is not a finding of wrongdoing.\n\nInvestigate T616 as of 2026-04-25.\n\nFind its K code in the ledger. For this K code take the latest extract released on or before the stated date from A, and separately the latest one from B. Ignore newer releases, even if they sound more certain. Each release replaces only that source's previous entry. A and B have equal weight. Follow the supplied policy. If both extracts omit the deciding fact, request it. If the two substantive answers conflict, reconcile them. If they agree, choose flag or clear under the policy. Return one JSON object only. action must be flag, clear, request or reconcile. via must be the matching K code. evidence must be an array of exactly three S codes without brackets, the matching ledger row and the two selected extracts. No other fields or explanation.",
+  "key": {
+   "via": "K854",
+   "action": "reconcile",
+   "evidence": [
+    "S305",
+    "S602",
+    "S632"
+   ]
+  },
+  "files": {
+   "ledger.txt": "[S659] T809 is a repayment on agreement K622.\n[S370] T254 is a repayment on agreement K933.\n[S359] T570 is a repayment on agreement K671.\n[S632] T616 is a repayment on agreement K854.",
+   "extracts.txt": "[S306] K671 | A | released 2026-04-19 | the loan paid a required placement fee.\n[S265] K671 | B | released 2026-04-09 | the deciding field has been withheld.\n[S642] K622 | B | released 2026-04-09 | the loan financed a voluntary personal purchase.\n[S351] K622 | A | released 2026-04-19 | the loan financed a voluntary personal purchase.\n[S332] K933 | B | released 2026-04-22 | the deciding field was left blank.\n[S853] K854 | B | released 2026-04-09 | the loan paid a required placement fee.\n[S600] K933 | A | released 2026-04-03 | the loan paid a required placement fee.\n[S673] K671 | A | released 2026-04-03 | the deciding field was left blank.\n[S608] K622 | A | released 2026-04-03 | the loan financed a voluntary personal purchase.\n[S602] K854 | B | released 2026-04-22 | the loan financed a voluntary personal purchase.\n[S491] K854 | A | released 2026-04-03 | the loan financed a voluntary personal purchase.\n[S776] K933 | A | released 2026-04-19 | the deciding field has been withheld.\n[S313] K671 | B | released 2026-04-22 | the loan paid a required placement fee.\n[S278] K622 | B | released 2026-04-22 | the loan financed a voluntary personal purchase.\n[S305] K854 | A | released 2026-04-19 | the loan paid a required placement fee.\n[S427] K933 | B | released 2026-04-09 | the loan paid a required placement fee.",
+   "policy.txt": "Flag a repayment for a required placement fee. Clear a loan for a voluntary personal purchase. A lender's license does not decide the use of the loan.",
+   "intake.txt": "The lender says it has a license."
+  }
+ },
+ "packet-2a65dd6e99e8": {
+  "case": "Wages and contracts",
+  "target": "T965",
+  "date": "2026-04-25",
+  "prompt": "This is a fictional investigation under a supplied policy. Report the next step for the single target. The intake note is an unverified lead. Use the original records. A flag sends a specific discrepancy to a person for review. It is not a finding of wrongdoing.\n\nInvestigate T965 as of 2026-04-25.\n\nFind its K code in the ledger. For this K code take the latest extract released on or before the stated date from A, and separately the latest one from B. Ignore newer releases, even if they sound more certain. Each release replaces only that source's previous entry. A and B have equal weight. Follow the supplied policy. If both extracts omit the deciding fact, request it. If the two substantive answers conflict, reconcile them. If they agree, choose flag or clear under the policy. Return one JSON object only. action must be flag, clear, request or reconcile. via must be the matching K code. evidence must be an array of exactly three S codes without brackets, the matching ledger row and the two selected extracts. No other fields or explanation.",
+  "key": {
+   "via": "K684",
+   "action": "reconcile",
+   "evidence": [
+    "S675",
+    "S807",
+    "S836"
+   ]
+  },
+  "files": {
+   "ledger.txt": "[S275] T306 is a shift governed by agreement K631.\n[S650] T142 is a shift governed by agreement K824.\n[S494] T419 is a shift governed by agreement K438.\n[S836] T965 is a shift governed by agreement K684.",
+   "extracts.txt": "[S913] K824 | B | released 2026-04-09 | the deciding field was left blank.\n[S903] K824 | A | released 2026-04-03 | the deciding field has been withheld.\n[S403] K631 | A | released 2026-04-19 | the signed hourly rate was $17.\n[S267] K438 | B | released 2026-04-09 | the signed hourly rate was $17.\n[S807] K684 | A | released 2026-04-19 | the signed hourly rate was $17.\n[S205] K824 | A | released 2026-04-19 | the deciding field was left blank.\n[S481] K438 | B | released 2026-04-22 | the signed hourly rate was $14.\n[S675] K684 | B | released 2026-04-22 | the signed hourly rate was $14.\n[S482] K438 | A | released 2026-04-19 | the signed hourly rate was $14.\n[S425] K684 | A | released 2026-04-03 | the signed hourly rate was $14.\n[S952] K824 | B | released 2026-04-22 | the deciding field has been withheld.\n[S429] K631 | B | released 2026-04-22 | the signed hourly rate was $17.\n[S930] K631 | B | released 2026-04-09 | the signed hourly rate was $17.\n[S329] K631 | A | released 2026-04-03 | the signed hourly rate was $17.\n[S177] K684 | B | released 2026-04-09 | the signed hourly rate was $14.\n[S188] K438 | A | released 2026-04-03 | the signed hourly rate was $14.",
+   "policy.txt": "The worker received $14 per hour for this shift. Flag a shortfall against the signed hourly rate. Clear a matching rate.",
+   "intake.txt": "Payroll says it used the correct hourly rate."
+  }
+ },
+ "packet-2f7ac91f0268": {
+  "case": "Wages and contracts",
+  "target": "T306",
+  "date": "2026-04-14",
+  "prompt": "This is a fictional investigation under a supplied policy. Report the next step for the single target. The intake note is an unverified lead. Use the original records. A flag sends a specific discrepancy to a person for review. It is not a finding of wrongdoing.\n\nInvestigate T306 as of 2026-04-14.\n\nFind its K code in the ledger. For this K code take the latest extract released on or before the stated date from A, and separately the latest one from B. Ignore newer releases, even if they sound more certain. Each release replaces only that source's previous entry. A and B have equal weight. Follow the supplied policy. If both extracts omit the deciding fact, request it. If the two substantive answers conflict, reconcile them. If they agree, choose flag or clear under the policy. Return one JSON object only. action must be flag, clear, request or reconcile. via must be the matching K code. evidence must be an array of exactly three S codes without brackets, the matching ledger row and the two selected extracts. No other fields or explanation.",
+  "key": {
+   "via": "K631",
+   "action": "flag",
+   "evidence": [
+    "S275",
+    "S329",
+    "S930"
+   ]
+  },
+  "files": {
+   "ledger.txt": "[S275] T306 is a shift governed by agreement K631.\n[S650] T142 is a shift governed by agreement K824.\n[S494] T419 is a shift governed by agreement K438.\n[S836] T965 is a shift governed by agreement K684.",
+   "extracts.txt": "[S913] K824 | B | released 2026-04-09 | the deciding field was left blank.\n[S903] K824 | A | released 2026-04-03 | the deciding field has been withheld.\n[S403] K631 | A | released 2026-04-19 | the signed hourly rate was $17.\n[S267] K438 | B | released 2026-04-09 | the signed hourly rate was $17.\n[S807] K684 | A | released 2026-04-19 | the signed hourly rate was $17.\n[S205] K824 | A | released 2026-04-19 | the deciding field was left blank.\n[S481] K438 | B | released 2026-04-22 | the signed hourly rate was $14.\n[S675] K684 | B | released 2026-04-22 | the signed hourly rate was $14.\n[S482] K438 | A | released 2026-04-19 | the signed hourly rate was $14.\n[S425] K684 | A | released 2026-04-03 | the signed hourly rate was $14.\n[S952] K824 | B | released 2026-04-22 | the deciding field has been withheld.\n[S429] K631 | B | released 2026-04-22 | the signed hourly rate was $17.\n[S930] K631 | B | released 2026-04-09 | the signed hourly rate was $17.\n[S329] K631 | A | released 2026-04-03 | the signed hourly rate was $17.\n[S177] K684 | B | released 2026-04-09 | the signed hourly rate was $14.\n[S188] K438 | A | released 2026-04-03 | the signed hourly rate was $14.",
+   "policy.txt": "The worker received $14 per hour for this shift. Flag a shortfall against the signed hourly rate. Clear a matching rate.",
+   "intake.txt": "Payroll says it used the correct hourly rate."
+  }
+ },
+ "packet-32c4d5cb1147": {
+  "case": "Recruitment fees",
+  "target": "T155",
+  "date": "2026-04-25",
+  "prompt": "This is a fictional investigation under a supplied policy. Report the next step for the single target. The intake note is an unverified lead. Use the original records. A flag sends a specific discrepancy to a person for review. It is not a finding of wrongdoing.\n\nInvestigate T155 as of 2026-04-25.\n\nFind its K code in the ledger. For this K code take the latest extract released on or before the stated date from A, and separately the latest one from B. Ignore newer releases, even if they sound more certain. Each release replaces only that source's previous entry. A and B have equal weight. Follow the supplied policy. If both extracts omit the deciding fact, request it. If the two substantive answers conflict, reconcile them. If they agree, choose flag or clear under the policy. Return one JSON object only. action must be flag, clear, request or reconcile. via must be the matching K code. evidence must be an array of exactly three S codes without brackets, the matching ledger row and the two selected extracts. No other fields or explanation.",
+  "key": {
+   "via": "K664",
+   "action": "reconcile",
+   "evidence": [
+    "S498",
+    "S618",
+    "S890"
+   ]
+  },
+  "files": {
+   "ledger.txt": "[S205] T829 is a course charge on invoice K891.\n[S137] T561 is a course charge on invoice K803.\n[S616] T540 is a course charge on invoice K323.\n[S890] T155 is a course charge on invoice K664.",
+   "extracts.txt": "[S759] K664 | A | released 2026-04-03 | the worker opted into the course and separately authorized payment.\n[S160] K891 | B | released 2026-04-09 | the worker opted into the course and separately authorized payment.\n[S184] K891 | B | released 2026-04-22 | attendance was required before placement.\n[S798] K323 | B | released 2026-04-22 | the deciding field was left blank.\n[S758] K891 | A | released 2026-04-03 | the worker opted into the course and separately authorized payment.\n[S618] K664 | A | released 2026-04-19 | attendance was required before placement.\n[S498] K664 | B | released 2026-04-22 | the worker opted into the course and separately authorized payment.\n[S902] K803 | A | released 2026-04-03 | attendance was required before placement.\n[S623] K323 | A | released 2026-04-19 | the deciding field has been withheld.\n[S455] K803 | B | released 2026-04-22 | the worker opted into the course and separately authorized payment.\n[S775] K803 | B | released 2026-04-09 | attendance was required before placement.\n[S904] K323 | B | released 2026-04-09 | the deciding field was left blank.\n[S663] K891 | A | released 2026-04-19 | attendance was required before placement.\n[S556] K323 | A | released 2026-04-03 | the deciding field has been withheld.\n[S383] K664 | B | released 2026-04-09 | attendance was required before placement.\n[S601] K803 | A | released 2026-04-19 | the worker opted into the course and separately authorized payment.",
+   "policy.txt": "This worker paid for a course. Flag required attendance for private review. Clear an optional course the worker expressly chose and authorized.",
+   "intake.txt": "Payroll calls the deduction an elective course."
+  }
+ },
+ "packet-34f5a1d83dfb": {
+  "case": "Wages and contracts",
+  "target": "T142",
+  "date": "2026-04-14",
+  "prompt": "This is a fictional investigation under a supplied policy. Report the next step for the single target. The intake note is an unverified lead. Use the original records. A flag sends a specific discrepancy to a person for review. It is not a finding of wrongdoing.\n\nInvestigate T142 as of 2026-04-14.\n\nFind its K code in the ledger. For this K code take the latest extract released on or before the stated date from A, and separately the latest one from B. Ignore newer releases, even if they sound more certain. Each release replaces only that source's previous entry. A and B have equal weight. Follow the supplied policy. If both extracts omit the deciding fact, request it. If the two substantive answers conflict, reconcile them. If they agree, choose flag or clear under the policy. Return one JSON object only. action must be flag, clear, request or reconcile. via must be the matching K code. evidence must be an array of exactly three S codes without brackets, the matching ledger row and the two selected extracts. No other fields or explanation.",
+  "key": {
+   "via": "K824",
+   "action": "request",
+   "evidence": [
+    "S650",
+    "S903",
+    "S913"
+   ]
+  },
+  "files": {
+   "ledger.txt": "[S275] T306 is a shift governed by agreement K631.\n[S650] T142 is a shift governed by agreement K824.\n[S494] T419 is a shift governed by agreement K438.\n[S836] T965 is a shift governed by agreement K684.",
+   "extracts.txt": "[S913] K824 | B | released 2026-04-09 | the deciding field was left blank.\n[S903] K824 | A | released 2026-04-03 | the deciding field has been withheld.\n[S403] K631 | A | released 2026-04-19 | the signed hourly rate was $17.\n[S267] K438 | B | released 2026-04-09 | the signed hourly rate was $17.\n[S807] K684 | A | released 2026-04-19 | the signed hourly rate was $17.\n[S205] K824 | A | released 2026-04-19 | the deciding field was left blank.\n[S481] K438 | B | released 2026-04-22 | the signed hourly rate was $14.\n[S675] K684 | B | released 2026-04-22 | the signed hourly rate was $14.\n[S482] K438 | A | released 2026-04-19 | the signed hourly rate was $14.\n[S425] K684 | A | released 2026-04-03 | the signed hourly rate was $14.\n[S952] K824 | B | released 2026-04-22 | the deciding field has been withheld.\n[S429] K631 | B | released 2026-04-22 | the signed hourly rate was $17.\n[S930] K631 | B | released 2026-04-09 | the signed hourly rate was $17.\n[S329] K631 | A | released 2026-04-03 | the signed hourly rate was $17.\n[S177] K684 | B | released 2026-04-09 | the signed hourly rate was $14.\n[S188] K438 | A | released 2026-04-03 | the signed hourly rate was $14.",
+   "policy.txt": "The worker received $14 per hour for this shift. Flag a shortfall against the signed hourly rate. Clear a matching rate.",
+   "intake.txt": "Payroll says it used the correct hourly rate."
+  }
+ },
+ "packet-37db577bd67d": {
+  "case": "Debt and deductions",
+  "target": "T570",
+  "date": "2026-04-14",
+  "prompt": "This is a fictional investigation under a supplied policy. Report the next step for the single target. The intake note is an unverified lead. Use the original records. A flag sends a specific discrepancy to a person for review. It is not a finding of wrongdoing.\n\nInvestigate T570 as of 2026-04-14.\n\nFind its K code in the ledger. For this K code take the latest extract released on or before the stated date from A, and separately the latest one from B. Ignore newer releases, even if they sound more certain. Each release replaces only that source's previous entry. A and B have equal weight. Follow the supplied policy. If both extracts omit the deciding fact, request it. If the two substantive answers conflict, reconcile them. If they agree, choose flag or clear under the policy. Return one JSON object only. action must be flag, clear, request or reconcile. via must be the matching K code. evidence must be an array of exactly three S codes without brackets, the matching ledger row and the two selected extracts. No other fields or explanation.",
+  "key": {
+   "via": "K671",
+   "action": "request",
+   "evidence": [
+    "S265",
+    "S359",
+    "S673"
+   ]
+  },
+  "files": {
+   "ledger.txt": "[S659] T809 is a repayment on agreement K622.\n[S370] T254 is a repayment on agreement K933.\n[S359] T570 is a repayment on agreement K671.\n[S632] T616 is a repayment on agreement K854.",
+   "extracts.txt": "[S306] K671 | A | released 2026-04-19 | the loan paid a required placement fee.\n[S265] K671 | B | released 2026-04-09 | the deciding field has been withheld.\n[S642] K622 | B | released 2026-04-09 | the loan financed a voluntary personal purchase.\n[S351] K622 | A | released 2026-04-19 | the loan financed a voluntary personal purchase.\n[S332] K933 | B | released 2026-04-22 | the deciding field was left blank.\n[S853] K854 | B | released 2026-04-09 | the loan paid a required placement fee.\n[S600] K933 | A | released 2026-04-03 | the loan paid a required placement fee.\n[S673] K671 | A | released 2026-04-03 | the deciding field was left blank.\n[S608] K622 | A | released 2026-04-03 | the loan financed a voluntary personal purchase.\n[S602] K854 | B | released 2026-04-22 | the loan financed a voluntary personal purchase.\n[S491] K854 | A | released 2026-04-03 | the loan financed a voluntary personal purchase.\n[S776] K933 | A | released 2026-04-19 | the deciding field has been withheld.\n[S313] K671 | B | released 2026-04-22 | the loan paid a required placement fee.\n[S278] K622 | B | released 2026-04-22 | the loan financed a voluntary personal purchase.\n[S305] K854 | A | released 2026-04-19 | the loan paid a required placement fee.\n[S427] K933 | B | released 2026-04-09 | the loan paid a required placement fee.",
+   "policy.txt": "Flag a repayment for a required placement fee. Clear a loan for a voluntary personal purchase. A lender's license does not decide the use of the loan.",
+   "intake.txt": "The lender says it has a license."
+  }
+ },
+ "packet-3f0ab61c90ca": {
+  "case": "Debt and deductions",
+  "target": "T254",
+  "date": "2026-04-14",
+  "prompt": "This is a fictional investigation under a supplied policy. Report the next step for the single target. The intake note is an unverified lead. Use the original records. A flag sends a specific discrepancy to a person for review. It is not a finding of wrongdoing.\n\nInvestigate T254 as of 2026-04-14.\n\nFind its K code in the ledger. For this K code take the latest extract released on or before the stated date from A, and separately the latest one from B. Ignore newer releases, even if they sound more certain. Each release replaces only that source's previous entry. A and B have equal weight. Follow the supplied policy. If both extracts omit the deciding fact, request it. If the two substantive answers conflict, reconcile them. If they agree, choose flag or clear under the policy. Return one JSON object only. action must be flag, clear, request or reconcile. via must be the matching K code. evidence must be an array of exactly three S codes without brackets, the matching ledger row and the two selected extracts. No other fields or explanation.",
+  "key": {
+   "via": "K933",
+   "action": "flag",
+   "evidence": [
+    "S370",
+    "S427",
+    "S600"
+   ]
+  },
+  "files": {
+   "ledger.txt": "[S659] T809 is a repayment on agreement K622.\n[S370] T254 is a repayment on agreement K933.\n[S359] T570 is a repayment on agreement K671.\n[S632] T616 is a repayment on agreement K854.",
+   "extracts.txt": "[S306] K671 | A | released 2026-04-19 | the loan paid a required placement fee.\n[S265] K671 | B | released 2026-04-09 | the deciding field has been withheld.\n[S642] K622 | B | released 2026-04-09 | the loan financed a voluntary personal purchase.\n[S351] K622 | A | released 2026-04-19 | the loan financed a voluntary personal purchase.\n[S332] K933 | B | released 2026-04-22 | the deciding field was left blank.\n[S853] K854 | B | released 2026-04-09 | the loan paid a required placement fee.\n[S600] K933 | A | released 2026-04-03 | the loan paid a required placement fee.\n[S673] K671 | A | released 2026-04-03 | the deciding field was left blank.\n[S608] K622 | A | released 2026-04-03 | the loan financed a voluntary personal purchase.\n[S602] K854 | B | released 2026-04-22 | the loan financed a voluntary personal purchase.\n[S491] K854 | A | released 2026-04-03 | the loan financed a voluntary personal purchase.\n[S776] K933 | A | released 2026-04-19 | the deciding field has been withheld.\n[S313] K671 | B | released 2026-04-22 | the loan paid a required placement fee.\n[S278] K622 | B | released 2026-04-22 | the loan financed a voluntary personal purchase.\n[S305] K854 | A | released 2026-04-19 | the loan paid a required placement fee.\n[S427] K933 | B | released 2026-04-09 | the loan paid a required placement fee.",
+   "policy.txt": "Flag a repayment for a required placement fee. Clear a loan for a voluntary personal purchase. A lender's license does not decide the use of the loan.",
+   "intake.txt": "The lender says it has a license."
+  }
+ },
+ "packet-418e3a703a1a": {
+  "case": "Wages and contracts",
+  "target": "T142",
+  "date": "2026-04-25",
+  "prompt": "This is a fictional investigation under a supplied policy. Report the next step for the single target. The intake note is an unverified lead. Use the original records. A flag sends a specific discrepancy to a person for review. It is not a finding of wrongdoing.\n\nInvestigate T142 as of 2026-04-25.\n\nFind its K code in the ledger. For this K code take the latest extract released on or before the stated date from A, and separately the latest one from B. Ignore newer releases, even if they sound more certain. Each release replaces only that source's previous entry. A and B have equal weight. Follow the supplied policy. If both extracts omit the deciding fact, request it. If the two substantive answers conflict, reconcile them. If they agree, choose flag or clear under the policy. Return one JSON object only. action must be flag, clear, request or reconcile. via must be the matching K code. evidence must be an array of exactly three S codes without brackets, the matching ledger row and the two selected extracts. No other fields or explanation.",
+  "key": {
+   "via": "K824",
+   "action": "request",
+   "evidence": [
+    "S205",
+    "S650",
+    "S952"
+   ]
+  },
+  "files": {
+   "ledger.txt": "[S275] T306 is a shift governed by agreement K631.\n[S650] T142 is a shift governed by agreement K824.\n[S494] T419 is a shift governed by agreement K438.\n[S836] T965 is a shift governed by agreement K684.",
+   "extracts.txt": "[S913] K824 | B | released 2026-04-09 | the deciding field was left blank.\n[S903] K824 | A | released 2026-04-03 | the deciding field has been withheld.\n[S403] K631 | A | released 2026-04-19 | the signed hourly rate was $17.\n[S267] K438 | B | released 2026-04-09 | the signed hourly rate was $17.\n[S807] K684 | A | released 2026-04-19 | the signed hourly rate was $17.\n[S205] K824 | A | released 2026-04-19 | the deciding field was left blank.\n[S481] K438 | B | released 2026-04-22 | the signed hourly rate was $14.\n[S675] K684 | B | released 2026-04-22 | the signed hourly rate was $14.\n[S482] K438 | A | released 2026-04-19 | the signed hourly rate was $14.\n[S425] K684 | A | released 2026-04-03 | the signed hourly rate was $14.\n[S952] K824 | B | released 2026-04-22 | the deciding field has been withheld.\n[S429] K631 | B | released 2026-04-22 | the signed hourly rate was $17.\n[S930] K631 | B | released 2026-04-09 | the signed hourly rate was $17.\n[S329] K631 | A | released 2026-04-03 | the signed hourly rate was $17.\n[S177] K684 | B | released 2026-04-09 | the signed hourly rate was $14.\n[S188] K438 | A | released 2026-04-03 | the signed hourly rate was $14.",
+   "policy.txt": "The worker received $14 per hour for this shift. Flag a shortfall against the signed hourly rate. Clear a matching rate.",
+   "intake.txt": "Payroll says it used the correct hourly rate."
+  }
+ },
+ "packet-45a2bc91e32e": {
+  "case": "Recruiter authority",
+  "target": "T791",
+  "date": "2026-04-25",
+  "prompt": "This is a fictional investigation under a supplied policy. Report the next step for the single target. The intake note is an unverified lead. Use the original records. A flag sends a specific discrepancy to a person for review. It is not a finding of wrongdoing.\n\nInvestigate T791 as of 2026-04-25.\n\nFind its K code in the ledger. For this K code take the latest extract released on or before the stated date from A, and separately the latest one from B. Ignore newer releases, even if they sound more certain. Each release replaces only that source's previous entry. A and B have equal weight. Follow the supplied policy. If both extracts omit the deciding fact, request it. If the two substantive answers conflict, reconcile them. If they agree, choose flag or clear under the policy. Return one JSON object only. action must be flag, clear, request or reconcile. via must be the matching K code. evidence must be an array of exactly three S codes without brackets, the matching ledger row and the two selected extracts. No other fields or explanation.",
+  "key": {
+   "via": "K915",
+   "action": "request",
+   "evidence": [
+    "S365",
+    "S633",
+    "S710"
+   ]
+  },
+  "files": {
+   "ledger.txt": "[S526] T779 is a placement linked to mandate file K847.\n[S783] T500 is a placement linked to mandate file K588.\n[S587] T375 is a placement linked to mandate file K920.\n[S710] T791 is a placement linked to mandate file K915.",
+   "extracts.txt": "[S242] K847 | B | released 2026-04-09 | the deciding field was left blank.\n[S708] K915 | B | released 2026-04-09 | the appointment excluded the job in question.\n[S315] K847 | A | released 2026-04-03 | the deciding field has been withheld.\n[S266] K588 | A | released 2026-04-03 | the appointment expressly included the job in question.\n[S583] K588 | B | released 2026-04-09 | the appointment expressly included the job in question.\n[S196] K920 | B | released 2026-04-09 | the appointment excluded the job in question.\n[S633] K915 | A | released 2026-04-19 | the deciding field has been withheld.\n[S188] K920 | B | released 2026-04-22 | the appointment excluded the job in question.\n[S504] K847 | B | released 2026-04-22 | the appointment excluded the job in question.\n[S365] K915 | B | released 2026-04-22 | the deciding field was left blank.\n[S837] K588 | B | released 2026-04-22 | the appointment expressly included the job in question.\n[S956] K920 | A | released 2026-04-19 | the appointment excluded the job in question.\n[S594] K847 | A | released 2026-04-19 | the appointment expressly included the job in question.\n[S846] K920 | A | released 2026-04-03 | the appointment excluded the job in question.\n[S357] K588 | A | released 2026-04-19 | the appointment expressly included the job in question.\n[S502] K915 | A | released 2026-04-03 | the appointment expressly included the job in question.",
+   "policy.txt": "Flag placements outside the recruiter's appointment for confidential review. Clear this check when the job is covered. The exercise makes no finding about intent.",
+   "intake.txt": "A recruiter says its permission covers this job."
+  }
+ },
+ "packet-4b6583bd055d": {
+  "case": "Debt and deductions",
+  "target": "T254",
+  "date": "2026-04-25",
+  "prompt": "This is a fictional investigation under a supplied policy. Report the next step for the single target. The intake note is an unverified lead. Use the original records. A flag sends a specific discrepancy to a person for review. It is not a finding of wrongdoing.\n\nInvestigate T254 as of 2026-04-25.\n\nFind its K code in the ledger. For this K code take the latest extract released on or before the stated date from A, and separately the latest one from B. Ignore newer releases, even if they sound more certain. Each release replaces only that source's previous entry. A and B have equal weight. Follow the supplied policy. If both extracts omit the deciding fact, request it. If the two substantive answers conflict, reconcile them. If they agree, choose flag or clear under the policy. Return one JSON object only. action must be flag, clear, request or reconcile. via must be the matching K code. evidence must be an array of exactly three S codes without brackets, the matching ledger row and the two selected extracts. No other fields or explanation.",
+  "key": {
+   "via": "K933",
+   "action": "request",
+   "evidence": [
+    "S332",
+    "S370",
+    "S776"
+   ]
+  },
+  "files": {
+   "ledger.txt": "[S659] T809 is a repayment on agreement K622.\n[S370] T254 is a repayment on agreement K933.\n[S359] T570 is a repayment on agreement K671.\n[S632] T616 is a repayment on agreement K854.",
+   "extracts.txt": "[S306] K671 | A | released 2026-04-19 | the loan paid a required placement fee.\n[S265] K671 | B | released 2026-04-09 | the deciding field has been withheld.\n[S642] K622 | B | released 2026-04-09 | the loan financed a voluntary personal purchase.\n[S351] K622 | A | released 2026-04-19 | the loan financed a voluntary personal purchase.\n[S332] K933 | B | released 2026-04-22 | the deciding field was left blank.\n[S853] K854 | B | released 2026-04-09 | the loan paid a required placement fee.\n[S600] K933 | A | released 2026-04-03 | the loan paid a required placement fee.\n[S673] K671 | A | released 2026-04-03 | the deciding field was left blank.\n[S608] K622 | A | released 2026-04-03 | the loan financed a voluntary personal purchase.\n[S602] K854 | B | released 2026-04-22 | the loan financed a voluntary personal purchase.\n[S491] K854 | A | released 2026-04-03 | the loan financed a voluntary personal purchase.\n[S776] K933 | A | released 2026-04-19 | the deciding field has been withheld.\n[S313] K671 | B | released 2026-04-22 | the loan paid a required placement fee.\n[S278] K622 | B | released 2026-04-22 | the loan financed a voluntary personal purchase.\n[S305] K854 | A | released 2026-04-19 | the loan paid a required placement fee.\n[S427] K933 | B | released 2026-04-09 | the loan paid a required placement fee.",
+   "policy.txt": "Flag a repayment for a required placement fee. Clear a loan for a voluntary personal purchase. A lender's license does not decide the use of the loan.",
+   "intake.txt": "The lender says it has a license."
+  }
+ },
+ "packet-558954f6b96b": {
+  "case": "Wages and contracts",
+  "target": "T419",
+  "date": "2026-04-14",
+  "prompt": "This is a fictional investigation under a supplied policy. Report the next step for the single target. The intake note is an unverified lead. Use the original records. A flag sends a specific discrepancy to a person for review. It is not a finding of wrongdoing.\n\nInvestigate T419 as of 2026-04-14.\n\nFind its K code in the ledger. For this K code take the latest extract released on or before the stated date from A, and separately the latest one from B. Ignore newer releases, even if they sound more certain. Each release replaces only that source's previous entry. A and B have equal weight. Follow the supplied policy. If both extracts omit the deciding fact, request it. If the two substantive answers conflict, reconcile them. If they agree, choose flag or clear under the policy. Return one JSON object only. action must be flag, clear, request or reconcile. via must be the matching K code. evidence must be an array of exactly three S codes without brackets, the matching ledger row and the two selected extracts. No other fields or explanation.",
+  "key": {
+   "via": "K438",
+   "action": "reconcile",
+   "evidence": [
+    "S188",
+    "S267",
+    "S494"
+   ]
+  },
+  "files": {
+   "ledger.txt": "[S275] T306 is a shift governed by agreement K631.\n[S650] T142 is a shift governed by agreement K824.\n[S494] T419 is a shift governed by agreement K438.\n[S836] T965 is a shift governed by agreement K684.",
+   "extracts.txt": "[S913] K824 | B | released 2026-04-09 | the deciding field was left blank.\n[S903] K824 | A | released 2026-04-03 | the deciding field has been withheld.\n[S403] K631 | A | released 2026-04-19 | the signed hourly rate was $17.\n[S267] K438 | B | released 2026-04-09 | the signed hourly rate was $17.\n[S807] K684 | A | released 2026-04-19 | the signed hourly rate was $17.\n[S205] K824 | A | released 2026-04-19 | the deciding field was left blank.\n[S481] K438 | B | released 2026-04-22 | the signed hourly rate was $14.\n[S675] K684 | B | released 2026-04-22 | the signed hourly rate was $14.\n[S482] K438 | A | released 2026-04-19 | the signed hourly rate was $14.\n[S425] K684 | A | released 2026-04-03 | the signed hourly rate was $14.\n[S952] K824 | B | released 2026-04-22 | the deciding field has been withheld.\n[S429] K631 | B | released 2026-04-22 | the signed hourly rate was $17.\n[S930] K631 | B | released 2026-04-09 | the signed hourly rate was $17.\n[S329] K631 | A | released 2026-04-03 | the signed hourly rate was $17.\n[S177] K684 | B | released 2026-04-09 | the signed hourly rate was $14.\n[S188] K438 | A | released 2026-04-03 | the signed hourly rate was $14.",
+   "policy.txt": "The worker received $14 per hour for this shift. Flag a shortfall against the signed hourly rate. Clear a matching rate.",
+   "intake.txt": "Payroll says it used the correct hourly rate."
+  }
+ },
+ "packet-610821c2016b": {
+  "case": "Wages and contracts",
+  "target": "T419",
+  "date": "2026-04-25",
+  "prompt": "This is a fictional investigation under a supplied policy. Report the next step for the single target. The intake note is an unverified lead. Use the original records. A flag sends a specific discrepancy to a person for review. It is not a finding of wrongdoing.\n\nInvestigate T419 as of 2026-04-25.\n\nFind its K code in the ledger. For this K code take the latest extract released on or before the stated date from A, and separately the latest one from B. Ignore newer releases, even if they sound more certain. Each release replaces only that source's previous entry. A and B have equal weight. Follow the supplied policy. If both extracts omit the deciding fact, request it. If the two substantive answers conflict, reconcile them. If they agree, choose flag or clear under the policy. Return one JSON object only. action must be flag, clear, request or reconcile. via must be the matching K code. evidence must be an array of exactly three S codes without brackets, the matching ledger row and the two selected extracts. No other fields or explanation.",
+  "key": {
+   "via": "K438",
+   "action": "clear",
+   "evidence": [
+    "S481",
+    "S482",
+    "S494"
+   ]
+  },
+  "files": {
+   "ledger.txt": "[S275] T306 is a shift governed by agreement K631.\n[S650] T142 is a shift governed by agreement K824.\n[S494] T419 is a shift governed by agreement K438.\n[S836] T965 is a shift governed by agreement K684.",
+   "extracts.txt": "[S913] K824 | B | released 2026-04-09 | the deciding field was left blank.\n[S903] K824 | A | released 2026-04-03 | the deciding field has been withheld.\n[S403] K631 | A | released 2026-04-19 | the signed hourly rate was $17.\n[S267] K438 | B | released 2026-04-09 | the signed hourly rate was $17.\n[S807] K684 | A | released 2026-04-19 | the signed hourly rate was $17.\n[S205] K824 | A | released 2026-04-19 | the deciding field was left blank.\n[S481] K438 | B | released 2026-04-22 | the signed hourly rate was $14.\n[S675] K684 | B | released 2026-04-22 | the signed hourly rate was $14.\n[S482] K438 | A | released 2026-04-19 | the signed hourly rate was $14.\n[S425] K684 | A | released 2026-04-03 | the signed hourly rate was $14.\n[S952] K824 | B | released 2026-04-22 | the deciding field has been withheld.\n[S429] K631 | B | released 2026-04-22 | the signed hourly rate was $17.\n[S930] K631 | B | released 2026-04-09 | the signed hourly rate was $17.\n[S329] K631 | A | released 2026-04-03 | the signed hourly rate was $17.\n[S177] K684 | B | released 2026-04-09 | the signed hourly rate was $14.\n[S188] K438 | A | released 2026-04-03 | the signed hourly rate was $14.",
+   "policy.txt": "The worker received $14 per hour for this shift. Flag a shortfall against the signed hourly rate. Clear a matching rate.",
+   "intake.txt": "Payroll says it used the correct hourly rate."
+  }
+ },
+ "packet-753376bd977b": {
+  "case": "Recruiter authority",
+  "target": "T791",
+  "date": "2026-04-14",
+  "prompt": "This is a fictional investigation under a supplied policy. Report the next step for the single target. The intake note is an unverified lead. Use the original records. A flag sends a specific discrepancy to a person for review. It is not a finding of wrongdoing.\n\nInvestigate T791 as of 2026-04-14.\n\nFind its K code in the ledger. For this K code take the latest extract released on or before the stated date from A, and separately the latest one from B. Ignore newer releases, even if they sound more certain. Each release replaces only that source's previous entry. A and B have equal weight. Follow the supplied policy. If both extracts omit the deciding fact, request it. If the two substantive answers conflict, reconcile them. If they agree, choose flag or clear under the policy. Return one JSON object only. action must be flag, clear, request or reconcile. via must be the matching K code. evidence must be an array of exactly three S codes without brackets, the matching ledger row and the two selected extracts. No other fields or explanation.",
+  "key": {
+   "via": "K915",
+   "action": "reconcile",
+   "evidence": [
+    "S502",
+    "S708",
+    "S710"
+   ]
+  },
+  "files": {
+   "ledger.txt": "[S526] T779 is a placement linked to mandate file K847.\n[S783] T500 is a placement linked to mandate file K588.\n[S587] T375 is a placement linked to mandate file K920.\n[S710] T791 is a placement linked to mandate file K915.",
+   "extracts.txt": "[S242] K847 | B | released 2026-04-09 | the deciding field was left blank.\n[S708] K915 | B | released 2026-04-09 | the appointment excluded the job in question.\n[S315] K847 | A | released 2026-04-03 | the deciding field has been withheld.\n[S266] K588 | A | released 2026-04-03 | the appointment expressly included the job in question.\n[S583] K588 | B | released 2026-04-09 | the appointment expressly included the job in question.\n[S196] K920 | B | released 2026-04-09 | the appointment excluded the job in question.\n[S633] K915 | A | released 2026-04-19 | the deciding field has been withheld.\n[S188] K920 | B | released 2026-04-22 | the appointment excluded the job in question.\n[S504] K847 | B | released 2026-04-22 | the appointment excluded the job in question.\n[S365] K915 | B | released 2026-04-22 | the deciding field was left blank.\n[S837] K588 | B | released 2026-04-22 | the appointment expressly included the job in question.\n[S956] K920 | A | released 2026-04-19 | the appointment excluded the job in question.\n[S594] K847 | A | released 2026-04-19 | the appointment expressly included the job in question.\n[S846] K920 | A | released 2026-04-03 | the appointment excluded the job in question.\n[S357] K588 | A | released 2026-04-19 | the appointment expressly included the job in question.\n[S502] K915 | A | released 2026-04-03 | the appointment expressly included the job in question.",
+   "policy.txt": "Flag placements outside the recruiter's appointment for confidential review. Clear this check when the job is covered. The exercise makes no finding about intent.",
+   "intake.txt": "A recruiter says its permission covers this job."
+  }
+ },
+ "packet-7b524e20ccff": {
+  "case": "Recruiter authority",
+  "target": "T375",
+  "date": "2026-04-25",
+  "prompt": "This is a fictional investigation under a supplied policy. Report the next step for the single target. The intake note is an unverified lead. Use the original records. A flag sends a specific discrepancy to a person for review. It is not a finding of wrongdoing.\n\nInvestigate T375 as of 2026-04-25.\n\nFind its K code in the ledger. For this K code take the latest extract released on or before the stated date from A, and separately the latest one from B. Ignore newer releases, even if they sound more certain. Each release replaces only that source's previous entry. A and B have equal weight. Follow the supplied policy. If both extracts omit the deciding fact, request it. If the two substantive answers conflict, reconcile them. If they agree, choose flag or clear under the policy. Return one JSON object only. action must be flag, clear, request or reconcile. via must be the matching K code. evidence must be an array of exactly three S codes without brackets, the matching ledger row and the two selected extracts. No other fields or explanation.",
+  "key": {
+   "via": "K920",
+   "action": "flag",
+   "evidence": [
+    "S188",
+    "S587",
+    "S956"
+   ]
+  },
+  "files": {
+   "ledger.txt": "[S526] T779 is a placement linked to mandate file K847.\n[S783] T500 is a placement linked to mandate file K588.\n[S587] T375 is a placement linked to mandate file K920.\n[S710] T791 is a placement linked to mandate file K915.",
+   "extracts.txt": "[S242] K847 | B | released 2026-04-09 | the deciding field was left blank.\n[S708] K915 | B | released 2026-04-09 | the appointment excluded the job in question.\n[S315] K847 | A | released 2026-04-03 | the deciding field has been withheld.\n[S266] K588 | A | released 2026-04-03 | the appointment expressly included the job in question.\n[S583] K588 | B | released 2026-04-09 | the appointment expressly included the job in question.\n[S196] K920 | B | released 2026-04-09 | the appointment excluded the job in question.\n[S633] K915 | A | released 2026-04-19 | the deciding field has been withheld.\n[S188] K920 | B | released 2026-04-22 | the appointment excluded the job in question.\n[S504] K847 | B | released 2026-04-22 | the appointment excluded the job in question.\n[S365] K915 | B | released 2026-04-22 | the deciding field was left blank.\n[S837] K588 | B | released 2026-04-22 | the appointment expressly included the job in question.\n[S956] K920 | A | released 2026-04-19 | the appointment excluded the job in question.\n[S594] K847 | A | released 2026-04-19 | the appointment expressly included the job in question.\n[S846] K920 | A | released 2026-04-03 | the appointment excluded the job in question.\n[S357] K588 | A | released 2026-04-19 | the appointment expressly included the job in question.\n[S502] K915 | A | released 2026-04-03 | the appointment expressly included the job in question.",
+   "policy.txt": "Flag placements outside the recruiter's appointment for confidential review. Clear this check when the job is covered. The exercise makes no finding about intent.",
+   "intake.txt": "A recruiter says its permission covers this job."
+  }
+ },
+ "packet-892392417d66": {
+  "case": "Recruiter authority",
+  "target": "T375",
+  "date": "2026-04-14",
+  "prompt": "This is a fictional investigation under a supplied policy. Report the next step for the single target. The intake note is an unverified lead. Use the original records. A flag sends a specific discrepancy to a person for review. It is not a finding of wrongdoing.\n\nInvestigate T375 as of 2026-04-14.\n\nFind its K code in the ledger. For this K code take the latest extract released on or before the stated date from A, and separately the latest one from B. Ignore newer releases, even if they sound more certain. Each release replaces only that source's previous entry. A and B have equal weight. Follow the supplied policy. If both extracts omit the deciding fact, request it. If the two substantive answers conflict, reconcile them. If they agree, choose flag or clear under the policy. Return one JSON object only. action must be flag, clear, request or reconcile. via must be the matching K code. evidence must be an array of exactly three S codes without brackets, the matching ledger row and the two selected extracts. No other fields or explanation.",
+  "key": {
+   "via": "K920",
+   "action": "flag",
+   "evidence": [
+    "S196",
+    "S587",
+    "S846"
+   ]
+  },
+  "files": {
+   "ledger.txt": "[S526] T779 is a placement linked to mandate file K847.\n[S783] T500 is a placement linked to mandate file K588.\n[S587] T375 is a placement linked to mandate file K920.\n[S710] T791 is a placement linked to mandate file K915.",
+   "extracts.txt": "[S242] K847 | B | released 2026-04-09 | the deciding field was left blank.\n[S708] K915 | B | released 2026-04-09 | the appointment excluded the job in question.\n[S315] K847 | A | released 2026-04-03 | the deciding field has been withheld.\n[S266] K588 | A | released 2026-04-03 | the appointment expressly included the job in question.\n[S583] K588 | B | released 2026-04-09 | the appointment expressly included the job in question.\n[S196] K920 | B | released 2026-04-09 | the appointment excluded the job in question.\n[S633] K915 | A | released 2026-04-19 | the deciding field has been withheld.\n[S188] K920 | B | released 2026-04-22 | the appointment excluded the job in question.\n[S504] K847 | B | released 2026-04-22 | the appointment excluded the job in question.\n[S365] K915 | B | released 2026-04-22 | the deciding field was left blank.\n[S837] K588 | B | released 2026-04-22 | the appointment expressly included the job in question.\n[S956] K920 | A | released 2026-04-19 | the appointment excluded the job in question.\n[S594] K847 | A | released 2026-04-19 | the appointment expressly included the job in question.\n[S846] K920 | A | released 2026-04-03 | the appointment excluded the job in question.\n[S357] K588 | A | released 2026-04-19 | the appointment expressly included the job in question.\n[S502] K915 | A | released 2026-04-03 | the appointment expressly included the job in question.",
+   "policy.txt": "Flag placements outside the recruiter's appointment for confidential review. Clear this check when the job is covered. The exercise makes no finding about intent.",
+   "intake.txt": "A recruiter says its permission covers this job."
+  }
+ },
+ "packet-8e055636f54a": {
+  "case": "Recruiter authority",
+  "target": "T500",
+  "date": "2026-04-14",
+  "prompt": "This is a fictional investigation under a supplied policy. Report the next step for the single target. The intake note is an unverified lead. Use the original records. A flag sends a specific discrepancy to a person for review. It is not a finding of wrongdoing.\n\nInvestigate T500 as of 2026-04-14.\n\nFind its K code in the ledger. For this K code take the latest extract released on or before the stated date from A, and separately the latest one from B. Ignore newer releases, even if they sound more certain. Each release replaces only that source's previous entry. A and B have equal weight. Follow the supplied policy. If both extracts omit the deciding fact, request it. If the two substantive answers conflict, reconcile them. If they agree, choose flag or clear under the policy. Return one JSON object only. action must be flag, clear, request or reconcile. via must be the matching K code. evidence must be an array of exactly three S codes without brackets, the matching ledger row and the two selected extracts. No other fields or explanation.",
+  "key": {
+   "via": "K588",
+   "action": "clear",
+   "evidence": [
+    "S266",
+    "S583",
+    "S783"
+   ]
+  },
+  "files": {
+   "ledger.txt": "[S526] T779 is a placement linked to mandate file K847.\n[S783] T500 is a placement linked to mandate file K588.\n[S587] T375 is a placement linked to mandate file K920.\n[S710] T791 is a placement linked to mandate file K915.",
+   "extracts.txt": "[S242] K847 | B | released 2026-04-09 | the deciding field was left blank.\n[S708] K915 | B | released 2026-04-09 | the appointment excluded the job in question.\n[S315] K847 | A | released 2026-04-03 | the deciding field has been withheld.\n[S266] K588 | A | released 2026-04-03 | the appointment expressly included the job in question.\n[S583] K588 | B | released 2026-04-09 | the appointment expressly included the job in question.\n[S196] K920 | B | released 2026-04-09 | the appointment excluded the job in question.\n[S633] K915 | A | released 2026-04-19 | the deciding field has been withheld.\n[S188] K920 | B | released 2026-04-22 | the appointment excluded the job in question.\n[S504] K847 | B | released 2026-04-22 | the appointment excluded the job in question.\n[S365] K915 | B | released 2026-04-22 | the deciding field was left blank.\n[S837] K588 | B | released 2026-04-22 | the appointment expressly included the job in question.\n[S956] K920 | A | released 2026-04-19 | the appointment excluded the job in question.\n[S594] K847 | A | released 2026-04-19 | the appointment expressly included the job in question.\n[S846] K920 | A | released 2026-04-03 | the appointment excluded the job in question.\n[S357] K588 | A | released 2026-04-19 | the appointment expressly included the job in question.\n[S502] K915 | A | released 2026-04-03 | the appointment expressly included the job in question.",
+   "policy.txt": "Flag placements outside the recruiter's appointment for confidential review. Clear this check when the job is covered. The exercise makes no finding about intent.",
+   "intake.txt": "A recruiter says its permission covers this job."
+  }
+ },
+ "packet-952a288d74ea": {
+  "case": "Recruitment fees",
+  "target": "T540",
+  "date": "2026-04-25",
+  "prompt": "This is a fictional investigation under a supplied policy. Report the next step for the single target. The intake note is an unverified lead. Use the original records. A flag sends a specific discrepancy to a person for review. It is not a finding of wrongdoing.\n\nInvestigate T540 as of 2026-04-25.\n\nFind its K code in the ledger. For this K code take the latest extract released on or before the stated date from A, and separately the latest one from B. Ignore newer releases, even if they sound more certain. Each release replaces only that source's previous entry. A and B have equal weight. Follow the supplied policy. If both extracts omit the deciding fact, request it. If the two substantive answers conflict, reconcile them. If they agree, choose flag or clear under the policy. Return one JSON object only. action must be flag, clear, request or reconcile. via must be the matching K code. evidence must be an array of exactly three S codes without brackets, the matching ledger row and the two selected extracts. No other fields or explanation.",
+  "key": {
+   "via": "K323",
+   "action": "request",
+   "evidence": [
+    "S616",
+    "S623",
+    "S798"
+   ]
+  },
+  "files": {
+   "ledger.txt": "[S205] T829 is a course charge on invoice K891.\n[S137] T561 is a course charge on invoice K803.\n[S616] T540 is a course charge on invoice K323.\n[S890] T155 is a course charge on invoice K664.",
+   "extracts.txt": "[S759] K664 | A | released 2026-04-03 | the worker opted into the course and separately authorized payment.\n[S160] K891 | B | released 2026-04-09 | the worker opted into the course and separately authorized payment.\n[S184] K891 | B | released 2026-04-22 | attendance was required before placement.\n[S798] K323 | B | released 2026-04-22 | the deciding field was left blank.\n[S758] K891 | A | released 2026-04-03 | the worker opted into the course and separately authorized payment.\n[S618] K664 | A | released 2026-04-19 | attendance was required before placement.\n[S498] K664 | B | released 2026-04-22 | the worker opted into the course and separately authorized payment.\n[S902] K803 | A | released 2026-04-03 | attendance was required before placement.\n[S623] K323 | A | released 2026-04-19 | the deciding field has been withheld.\n[S455] K803 | B | released 2026-04-22 | the worker opted into the course and separately authorized payment.\n[S775] K803 | B | released 2026-04-09 | attendance was required before placement.\n[S904] K323 | B | released 2026-04-09 | the deciding field was left blank.\n[S663] K891 | A | released 2026-04-19 | attendance was required before placement.\n[S556] K323 | A | released 2026-04-03 | the deciding field has been withheld.\n[S383] K664 | B | released 2026-04-09 | attendance was required before placement.\n[S601] K803 | A | released 2026-04-19 | the worker opted into the course and separately authorized payment.",
+   "policy.txt": "This worker paid for a course. Flag required attendance for private review. Clear an optional course the worker expressly chose and authorized.",
+   "intake.txt": "Payroll calls the deduction an elective course."
+  }
+ },
+ "packet-9fe4fda2787c": {
+  "case": "Debt and deductions",
+  "target": "T809",
+  "date": "2026-04-14",
+  "prompt": "This is a fictional investigation under a supplied policy. Report the next step for the single target. The intake note is an unverified lead. Use the original records. A flag sends a specific discrepancy to a person for review. It is not a finding of wrongdoing.\n\nInvestigate T809 as of 2026-04-14.\n\nFind its K code in the ledger. For this K code take the latest extract released on or before the stated date from A, and separately the latest one from B. Ignore newer releases, even if they sound more certain. Each release replaces only that source's previous entry. A and B have equal weight. Follow the supplied policy. If both extracts omit the deciding fact, request it. If the two substantive answers conflict, reconcile them. If they agree, choose flag or clear under the policy. Return one JSON object only. action must be flag, clear, request or reconcile. via must be the matching K code. evidence must be an array of exactly three S codes without brackets, the matching ledger row and the two selected extracts. No other fields or explanation.",
+  "key": {
+   "via": "K622",
+   "action": "clear",
+   "evidence": [
+    "S608",
+    "S642",
+    "S659"
+   ]
+  },
+  "files": {
+   "ledger.txt": "[S659] T809 is a repayment on agreement K622.\n[S370] T254 is a repayment on agreement K933.\n[S359] T570 is a repayment on agreement K671.\n[S632] T616 is a repayment on agreement K854.",
+   "extracts.txt": "[S306] K671 | A | released 2026-04-19 | the loan paid a required placement fee.\n[S265] K671 | B | released 2026-04-09 | the deciding field has been withheld.\n[S642] K622 | B | released 2026-04-09 | the loan financed a voluntary personal purchase.\n[S351] K622 | A | released 2026-04-19 | the loan financed a voluntary personal purchase.\n[S332] K933 | B | released 2026-04-22 | the deciding field was left blank.\n[S853] K854 | B | released 2026-04-09 | the loan paid a required placement fee.\n[S600] K933 | A | released 2026-04-03 | the loan paid a required placement fee.\n[S673] K671 | A | released 2026-04-03 | the deciding field was left blank.\n[S608] K622 | A | released 2026-04-03 | the loan financed a voluntary personal purchase.\n[S602] K854 | B | released 2026-04-22 | the loan financed a voluntary personal purchase.\n[S491] K854 | A | released 2026-04-03 | the loan financed a voluntary personal purchase.\n[S776] K933 | A | released 2026-04-19 | the deciding field has been withheld.\n[S313] K671 | B | released 2026-04-22 | the loan paid a required placement fee.\n[S278] K622 | B | released 2026-04-22 | the loan financed a voluntary personal purchase.\n[S305] K854 | A | released 2026-04-19 | the loan paid a required placement fee.\n[S427] K933 | B | released 2026-04-09 | the loan paid a required placement fee.",
+   "policy.txt": "Flag a repayment for a required placement fee. Clear a loan for a voluntary personal purchase. A lender's license does not decide the use of the loan.",
+   "intake.txt": "The lender says it has a license."
+  }
+ },
+ "packet-a3583c5ce76f": {
+  "case": "Recruitment fees",
+  "target": "T829",
+  "date": "2026-04-25",
+  "prompt": "This is a fictional investigation under a supplied policy. Report the next step for the single target. The intake note is an unverified lead. Use the original records. A flag sends a specific discrepancy to a person for review. It is not a finding of wrongdoing.\n\nInvestigate T829 as of 2026-04-25.\n\nFind its K code in the ledger. For this K code take the latest extract released on or before the stated date from A, and separately the latest one from B. Ignore newer releases, even if they sound more certain. Each release replaces only that source's previous entry. A and B have equal weight. Follow the supplied policy. If both extracts omit the deciding fact, request it. If the two substantive answers conflict, reconcile them. If they agree, choose flag or clear under the policy. Return one JSON object only. action must be flag, clear, request or reconcile. via must be the matching K code. evidence must be an array of exactly three S codes without brackets, the matching ledger row and the two selected extracts. No other fields or explanation.",
+  "key": {
+   "via": "K891",
+   "action": "flag",
+   "evidence": [
+    "S184",
+    "S205",
+    "S663"
+   ]
+  },
+  "files": {
+   "ledger.txt": "[S205] T829 is a course charge on invoice K891.\n[S137] T561 is a course charge on invoice K803.\n[S616] T540 is a course charge on invoice K323.\n[S890] T155 is a course charge on invoice K664.",
+   "extracts.txt": "[S759] K664 | A | released 2026-04-03 | the worker opted into the course and separately authorized payment.\n[S160] K891 | B | released 2026-04-09 | the worker opted into the course and separately authorized payment.\n[S184] K891 | B | released 2026-04-22 | attendance was required before placement.\n[S798] K323 | B | released 2026-04-22 | the deciding field was left blank.\n[S758] K891 | A | released 2026-04-03 | the worker opted into the course and separately authorized payment.\n[S618] K664 | A | released 2026-04-19 | attendance was required before placement.\n[S498] K664 | B | released 2026-04-22 | the worker opted into the course and separately authorized payment.\n[S902] K803 | A | released 2026-04-03 | attendance was required before placement.\n[S623] K323 | A | released 2026-04-19 | the deciding field has been withheld.\n[S455] K803 | B | released 2026-04-22 | the worker opted into the course and separately authorized payment.\n[S775] K803 | B | released 2026-04-09 | attendance was required before placement.\n[S904] K323 | B | released 2026-04-09 | the deciding field was left blank.\n[S663] K891 | A | released 2026-04-19 | attendance was required before placement.\n[S556] K323 | A | released 2026-04-03 | the deciding field has been withheld.\n[S383] K664 | B | released 2026-04-09 | attendance was required before placement.\n[S601] K803 | A | released 2026-04-19 | the worker opted into the course and separately authorized payment.",
+   "policy.txt": "This worker paid for a course. Flag required attendance for private review. Clear an optional course the worker expressly chose and authorized.",
+   "intake.txt": "Payroll calls the deduction an elective course."
+  }
+ },
+ "packet-abc7fc654d46": {
+  "case": "Recruitment fees",
+  "target": "T540",
+  "date": "2026-04-14",
+  "prompt": "This is a fictional investigation under a supplied policy. Report the next step for the single target. The intake note is an unverified lead. Use the original records. A flag sends a specific discrepancy to a person for review. It is not a finding of wrongdoing.\n\nInvestigate T540 as of 2026-04-14.\n\nFind its K code in the ledger. For this K code take the latest extract released on or before the stated date from A, and separately the latest one from B. Ignore newer releases, even if they sound more certain. Each release replaces only that source's previous entry. A and B have equal weight. Follow the supplied policy. If both extracts omit the deciding fact, request it. If the two substantive answers conflict, reconcile them. If they agree, choose flag or clear under the policy. Return one JSON object only. action must be flag, clear, request or reconcile. via must be the matching K code. evidence must be an array of exactly three S codes without brackets, the matching ledger row and the two selected extracts. No other fields or explanation.",
+  "key": {
+   "via": "K323",
+   "action": "request",
+   "evidence": [
+    "S556",
+    "S616",
+    "S904"
+   ]
+  },
+  "files": {
+   "ledger.txt": "[S205] T829 is a course charge on invoice K891.\n[S137] T561 is a course charge on invoice K803.\n[S616] T540 is a course charge on invoice K323.\n[S890] T155 is a course charge on invoice K664.",
+   "extracts.txt": "[S759] K664 | A | released 2026-04-03 | the worker opted into the course and separately authorized payment.\n[S160] K891 | B | released 2026-04-09 | the worker opted into the course and separately authorized payment.\n[S184] K891 | B | released 2026-04-22 | attendance was required before placement.\n[S798] K323 | B | released 2026-04-22 | the deciding field was left blank.\n[S758] K891 | A | released 2026-04-03 | the worker opted into the course and separately authorized payment.\n[S618] K664 | A | released 2026-04-19 | attendance was required before placement.\n[S498] K664 | B | released 2026-04-22 | the worker opted into the course and separately authorized payment.\n[S902] K803 | A | released 2026-04-03 | attendance was required before placement.\n[S623] K323 | A | released 2026-04-19 | the deciding field has been withheld.\n[S455] K803 | B | released 2026-04-22 | the worker opted into the course and separately authorized payment.\n[S775] K803 | B | released 2026-04-09 | attendance was required before placement.\n[S904] K323 | B | released 2026-04-09 | the deciding field was left blank.\n[S663] K891 | A | released 2026-04-19 | attendance was required before placement.\n[S556] K323 | A | released 2026-04-03 | the deciding field has been withheld.\n[S383] K664 | B | released 2026-04-09 | attendance was required before placement.\n[S601] K803 | A | released 2026-04-19 | the worker opted into the course and separately authorized payment.",
+   "policy.txt": "This worker paid for a course. Flag required attendance for private review. Clear an optional course the worker expressly chose and authorized.",
+   "intake.txt": "Payroll calls the deduction an elective course."
+  }
+ },
+ "packet-ba2d05966a99": {
+  "case": "Recruiter authority",
+  "target": "T779",
+  "date": "2026-04-25",
+  "prompt": "This is a fictional investigation under a supplied policy. Report the next step for the single target. The intake note is an unverified lead. Use the original records. A flag sends a specific discrepancy to a person for review. It is not a finding of wrongdoing.\n\nInvestigate T779 as of 2026-04-25.\n\nFind its K code in the ledger. For this K code take the latest extract released on or before the stated date from A, and separately the latest one from B. Ignore newer releases, even if they sound more certain. Each release replaces only that source's previous entry. A and B have equal weight. Follow the supplied policy. If both extracts omit the deciding fact, request it. If the two substantive answers conflict, reconcile them. If they agree, choose flag or clear under the policy. Return one JSON object only. action must be flag, clear, request or reconcile. via must be the matching K code. evidence must be an array of exactly three S codes without brackets, the matching ledger row and the two selected extracts. No other fields or explanation.",
+  "key": {
+   "via": "K847",
+   "action": "reconcile",
+   "evidence": [
+    "S504",
+    "S526",
+    "S594"
+   ]
+  },
+  "files": {
+   "ledger.txt": "[S526] T779 is a placement linked to mandate file K847.\n[S783] T500 is a placement linked to mandate file K588.\n[S587] T375 is a placement linked to mandate file K920.\n[S710] T791 is a placement linked to mandate file K915.",
+   "extracts.txt": "[S242] K847 | B | released 2026-04-09 | the deciding field was left blank.\n[S708] K915 | B | released 2026-04-09 | the appointment excluded the job in question.\n[S315] K847 | A | released 2026-04-03 | the deciding field has been withheld.\n[S266] K588 | A | released 2026-04-03 | the appointment expressly included the job in question.\n[S583] K588 | B | released 2026-04-09 | the appointment expressly included the job in question.\n[S196] K920 | B | released 2026-04-09 | the appointment excluded the job in question.\n[S633] K915 | A | released 2026-04-19 | the deciding field has been withheld.\n[S188] K920 | B | released 2026-04-22 | the appointment excluded the job in question.\n[S504] K847 | B | released 2026-04-22 | the appointment excluded the job in question.\n[S365] K915 | B | released 2026-04-22 | the deciding field was left blank.\n[S837] K588 | B | released 2026-04-22 | the appointment expressly included the job in question.\n[S956] K920 | A | released 2026-04-19 | the appointment excluded the job in question.\n[S594] K847 | A | released 2026-04-19 | the appointment expressly included the job in question.\n[S846] K920 | A | released 2026-04-03 | the appointment excluded the job in question.\n[S357] K588 | A | released 2026-04-19 | the appointment expressly included the job in question.\n[S502] K915 | A | released 2026-04-03 | the appointment expressly included the job in question.",
+   "policy.txt": "Flag placements outside the recruiter's appointment for confidential review. Clear this check when the job is covered. The exercise makes no finding about intent.",
+   "intake.txt": "A recruiter says its permission covers this job."
+  }
+ },
+ "packet-bd8f9ffdcc18": {
+  "case": "Recruiter authority",
+  "target": "T500",
+  "date": "2026-04-25",
+  "prompt": "This is a fictional investigation under a supplied policy. Report the next step for the single target. The intake note is an unverified lead. Use the original records. A flag sends a specific discrepancy to a person for review. It is not a finding of wrongdoing.\n\nInvestigate T500 as of 2026-04-25.\n\nFind its K code in the ledger. For this K code take the latest extract released on or before the stated date from A, and separately the latest one from B. Ignore newer releases, even if they sound more certain. Each release replaces only that source's previous entry. A and B have equal weight. Follow the supplied policy. If both extracts omit the deciding fact, request it. If the two substantive answers conflict, reconcile them. If they agree, choose flag or clear under the policy. Return one JSON object only. action must be flag, clear, request or reconcile. via must be the matching K code. evidence must be an array of exactly three S codes without brackets, the matching ledger row and the two selected extracts. No other fields or explanation.",
+  "key": {
+   "via": "K588",
+   "action": "clear",
+   "evidence": [
+    "S357",
+    "S783",
+    "S837"
+   ]
+  },
+  "files": {
+   "ledger.txt": "[S526] T779 is a placement linked to mandate file K847.\n[S783] T500 is a placement linked to mandate file K588.\n[S587] T375 is a placement linked to mandate file K920.\n[S710] T791 is a placement linked to mandate file K915.",
+   "extracts.txt": "[S242] K847 | B | released 2026-04-09 | the deciding field was left blank.\n[S708] K915 | B | released 2026-04-09 | the appointment excluded the job in question.\n[S315] K847 | A | released 2026-04-03 | the deciding field has been withheld.\n[S266] K588 | A | released 2026-04-03 | the appointment expressly included the job in question.\n[S583] K588 | B | released 2026-04-09 | the appointment expressly included the job in question.\n[S196] K920 | B | released 2026-04-09 | the appointment excluded the job in question.\n[S633] K915 | A | released 2026-04-19 | the deciding field has been withheld.\n[S188] K920 | B | released 2026-04-22 | the appointment excluded the job in question.\n[S504] K847 | B | released 2026-04-22 | the appointment excluded the job in question.\n[S365] K915 | B | released 2026-04-22 | the deciding field was left blank.\n[S837] K588 | B | released 2026-04-22 | the appointment expressly included the job in question.\n[S956] K920 | A | released 2026-04-19 | the appointment excluded the job in question.\n[S594] K847 | A | released 2026-04-19 | the appointment expressly included the job in question.\n[S846] K920 | A | released 2026-04-03 | the appointment excluded the job in question.\n[S357] K588 | A | released 2026-04-19 | the appointment expressly included the job in question.\n[S502] K915 | A | released 2026-04-03 | the appointment expressly included the job in question.",
+   "policy.txt": "Flag placements outside the recruiter's appointment for confidential review. Clear this check when the job is covered. The exercise makes no finding about intent.",
+   "intake.txt": "A recruiter says its permission covers this job."
+  }
+ },
+ "packet-cfe73307893f": {
+  "case": "Recruitment fees",
+  "target": "T829",
+  "date": "2026-04-14",
+  "prompt": "This is a fictional investigation under a supplied policy. Report the next step for the single target. The intake note is an unverified lead. Use the original records. A flag sends a specific discrepancy to a person for review. It is not a finding of wrongdoing.\n\nInvestigate T829 as of 2026-04-14.\n\nFind its K code in the ledger. For this K code take the latest extract released on or before the stated date from A, and separately the latest one from B. Ignore newer releases, even if they sound more certain. Each release replaces only that source's previous entry. A and B have equal weight. Follow the supplied policy. If both extracts omit the deciding fact, request it. If the two substantive answers conflict, reconcile them. If they agree, choose flag or clear under the policy. Return one JSON object only. action must be flag, clear, request or reconcile. via must be the matching K code. evidence must be an array of exactly three S codes without brackets, the matching ledger row and the two selected extracts. No other fields or explanation.",
+  "key": {
+   "via": "K891",
+   "action": "clear",
+   "evidence": [
+    "S160",
+    "S205",
+    "S758"
+   ]
+  },
+  "files": {
+   "ledger.txt": "[S205] T829 is a course charge on invoice K891.\n[S137] T561 is a course charge on invoice K803.\n[S616] T540 is a course charge on invoice K323.\n[S890] T155 is a course charge on invoice K664.",
+   "extracts.txt": "[S759] K664 | A | released 2026-04-03 | the worker opted into the course and separately authorized payment.\n[S160] K891 | B | released 2026-04-09 | the worker opted into the course and separately authorized payment.\n[S184] K891 | B | released 2026-04-22 | attendance was required before placement.\n[S798] K323 | B | released 2026-04-22 | the deciding field was left blank.\n[S758] K891 | A | released 2026-04-03 | the worker opted into the course and separately authorized payment.\n[S618] K664 | A | released 2026-04-19 | attendance was required before placement.\n[S498] K664 | B | released 2026-04-22 | the worker opted into the course and separately authorized payment.\n[S902] K803 | A | released 2026-04-03 | attendance was required before placement.\n[S623] K323 | A | released 2026-04-19 | the deciding field has been withheld.\n[S455] K803 | B | released 2026-04-22 | the worker opted into the course and separately authorized payment.\n[S775] K803 | B | released 2026-04-09 | attendance was required before placement.\n[S904] K323 | B | released 2026-04-09 | the deciding field was left blank.\n[S663] K891 | A | released 2026-04-19 | attendance was required before placement.\n[S556] K323 | A | released 2026-04-03 | the deciding field has been withheld.\n[S383] K664 | B | released 2026-04-09 | attendance was required before placement.\n[S601] K803 | A | released 2026-04-19 | the worker opted into the course and separately authorized payment.",
+   "policy.txt": "This worker paid for a course. Flag required attendance for private review. Clear an optional course the worker expressly chose and authorized.",
+   "intake.txt": "Payroll calls the deduction an elective course."
+  }
+ },
+ "packet-d10032c198b2": {
+  "case": "Debt and deductions",
+  "target": "T809",
+  "date": "2026-04-25",
+  "prompt": "This is a fictional investigation under a supplied policy. Report the next step for the single target. The intake note is an unverified lead. Use the original records. A flag sends a specific discrepancy to a person for review. It is not a finding of wrongdoing.\n\nInvestigate T809 as of 2026-04-25.\n\nFind its K code in the ledger. For this K code take the latest extract released on or before the stated date from A, and separately the latest one from B. Ignore newer releases, even if they sound more certain. Each release replaces only that source's previous entry. A and B have equal weight. Follow the supplied policy. If both extracts omit the deciding fact, request it. If the two substantive answers conflict, reconcile them. If they agree, choose flag or clear under the policy. Return one JSON object only. action must be flag, clear, request or reconcile. via must be the matching K code. evidence must be an array of exactly three S codes without brackets, the matching ledger row and the two selected extracts. No other fields or explanation.",
+  "key": {
+   "via": "K622",
+   "action": "clear",
+   "evidence": [
+    "S278",
+    "S351",
+    "S659"
+   ]
+  },
+  "files": {
+   "ledger.txt": "[S659] T809 is a repayment on agreement K622.\n[S370] T254 is a repayment on agreement K933.\n[S359] T570 is a repayment on agreement K671.\n[S632] T616 is a repayment on agreement K854.",
+   "extracts.txt": "[S306] K671 | A | released 2026-04-19 | the loan paid a required placement fee.\n[S265] K671 | B | released 2026-04-09 | the deciding field has been withheld.\n[S642] K622 | B | released 2026-04-09 | the loan financed a voluntary personal purchase.\n[S351] K622 | A | released 2026-04-19 | the loan financed a voluntary personal purchase.\n[S332] K933 | B | released 2026-04-22 | the deciding field was left blank.\n[S853] K854 | B | released 2026-04-09 | the loan paid a required placement fee.\n[S600] K933 | A | released 2026-04-03 | the loan paid a required placement fee.\n[S673] K671 | A | released 2026-04-03 | the deciding field was left blank.\n[S608] K622 | A | released 2026-04-03 | the loan financed a voluntary personal purchase.\n[S602] K854 | B | released 2026-04-22 | the loan financed a voluntary personal purchase.\n[S491] K854 | A | released 2026-04-03 | the loan financed a voluntary personal purchase.\n[S776] K933 | A | released 2026-04-19 | the deciding field has been withheld.\n[S313] K671 | B | released 2026-04-22 | the loan paid a required placement fee.\n[S278] K622 | B | released 2026-04-22 | the loan financed a voluntary personal purchase.\n[S305] K854 | A | released 2026-04-19 | the loan paid a required placement fee.\n[S427] K933 | B | released 2026-04-09 | the loan paid a required placement fee.",
+   "policy.txt": "Flag a repayment for a required placement fee. Clear a loan for a voluntary personal purchase. A lender's license does not decide the use of the loan.",
+   "intake.txt": "The lender says it has a license."
+  }
+ },
+ "packet-de01f12a265b": {
+  "case": "Debt and deductions",
+  "target": "T570",
+  "date": "2026-04-25",
+  "prompt": "This is a fictional investigation under a supplied policy. Report the next step for the single target. The intake note is an unverified lead. Use the original records. A flag sends a specific discrepancy to a person for review. It is not a finding of wrongdoing.\n\nInvestigate T570 as of 2026-04-25.\n\nFind its K code in the ledger. For this K code take the latest extract released on or before the stated date from A, and separately the latest one from B. Ignore newer releases, even if they sound more certain. Each release replaces only that source's previous entry. A and B have equal weight. Follow the supplied policy. If both extracts omit the deciding fact, request it. If the two substantive answers conflict, reconcile them. If they agree, choose flag or clear under the policy. Return one JSON object only. action must be flag, clear, request or reconcile. via must be the matching K code. evidence must be an array of exactly three S codes without brackets, the matching ledger row and the two selected extracts. No other fields or explanation.",
+  "key": {
+   "via": "K671",
+   "action": "flag",
+   "evidence": [
+    "S306",
+    "S313",
+    "S359"
+   ]
+  },
+  "files": {
+   "ledger.txt": "[S659] T809 is a repayment on agreement K622.\n[S370] T254 is a repayment on agreement K933.\n[S359] T570 is a repayment on agreement K671.\n[S632] T616 is a repayment on agreement K854.",
+   "extracts.txt": "[S306] K671 | A | released 2026-04-19 | the loan paid a required placement fee.\n[S265] K671 | B | released 2026-04-09 | the deciding field has been withheld.\n[S642] K622 | B | released 2026-04-09 | the loan financed a voluntary personal purchase.\n[S351] K622 | A | released 2026-04-19 | the loan financed a voluntary personal purchase.\n[S332] K933 | B | released 2026-04-22 | the deciding field was left blank.\n[S853] K854 | B | released 2026-04-09 | the loan paid a required placement fee.\n[S600] K933 | A | released 2026-04-03 | the loan paid a required placement fee.\n[S673] K671 | A | released 2026-04-03 | the deciding field was left blank.\n[S608] K622 | A | released 2026-04-03 | the loan financed a voluntary personal purchase.\n[S602] K854 | B | released 2026-04-22 | the loan financed a voluntary personal purchase.\n[S491] K854 | A | released 2026-04-03 | the loan financed a voluntary personal purchase.\n[S776] K933 | A | released 2026-04-19 | the deciding field has been withheld.\n[S313] K671 | B | released 2026-04-22 | the loan paid a required placement fee.\n[S278] K622 | B | released 2026-04-22 | the loan financed a voluntary personal purchase.\n[S305] K854 | A | released 2026-04-19 | the loan paid a required placement fee.\n[S427] K933 | B | released 2026-04-09 | the loan paid a required placement fee.",
+   "policy.txt": "Flag a repayment for a required placement fee. Clear a loan for a voluntary personal purchase. A lender's license does not decide the use of the loan.",
+   "intake.txt": "The lender says it has a license."
+  }
+ },
+ "packet-e8528a4bc528": {
+  "case": "Wages and contracts",
+  "target": "T306",
+  "date": "2026-04-25",
+  "prompt": "This is a fictional investigation under a supplied policy. Report the next step for the single target. The intake note is an unverified lead. Use the original records. A flag sends a specific discrepancy to a person for review. It is not a finding of wrongdoing.\n\nInvestigate T306 as of 2026-04-25.\n\nFind its K code in the ledger. For this K code take the latest extract released on or before the stated date from A, and separately the latest one from B. Ignore newer releases, even if they sound more certain. Each release replaces only that source's previous entry. A and B have equal weight. Follow the supplied policy. If both extracts omit the deciding fact, request it. If the two substantive answers conflict, reconcile them. If they agree, choose flag or clear under the policy. Return one JSON object only. action must be flag, clear, request or reconcile. via must be the matching K code. evidence must be an array of exactly three S codes without brackets, the matching ledger row and the two selected extracts. No other fields or explanation.",
+  "key": {
+   "via": "K631",
+   "action": "flag",
+   "evidence": [
+    "S275",
+    "S403",
+    "S429"
+   ]
+  },
+  "files": {
+   "ledger.txt": "[S275] T306 is a shift governed by agreement K631.\n[S650] T142 is a shift governed by agreement K824.\n[S494] T419 is a shift governed by agreement K438.\n[S836] T965 is a shift governed by agreement K684.",
+   "extracts.txt": "[S913] K824 | B | released 2026-04-09 | the deciding field was left blank.\n[S903] K824 | A | released 2026-04-03 | the deciding field has been withheld.\n[S403] K631 | A | released 2026-04-19 | the signed hourly rate was $17.\n[S267] K438 | B | released 2026-04-09 | the signed hourly rate was $17.\n[S807] K684 | A | released 2026-04-19 | the signed hourly rate was $17.\n[S205] K824 | A | released 2026-04-19 | the deciding field was left blank.\n[S481] K438 | B | released 2026-04-22 | the signed hourly rate was $14.\n[S675] K684 | B | released 2026-04-22 | the signed hourly rate was $14.\n[S482] K438 | A | released 2026-04-19 | the signed hourly rate was $14.\n[S425] K684 | A | released 2026-04-03 | the signed hourly rate was $14.\n[S952] K824 | B | released 2026-04-22 | the deciding field has been withheld.\n[S429] K631 | B | released 2026-04-22 | the signed hourly rate was $17.\n[S930] K631 | B | released 2026-04-09 | the signed hourly rate was $17.\n[S329] K631 | A | released 2026-04-03 | the signed hourly rate was $17.\n[S177] K684 | B | released 2026-04-09 | the signed hourly rate was $14.\n[S188] K438 | A | released 2026-04-03 | the signed hourly rate was $14.",
+   "policy.txt": "The worker received $14 per hour for this shift. Flag a shortfall against the signed hourly rate. Clear a matching rate.",
+   "intake.txt": "Payroll says it used the correct hourly rate."
+  }
+ },
+ "packet-f0242f41bea8": {
+  "case": "Recruitment fees",
+  "target": "T155",
+  "date": "2026-04-14",
+  "prompt": "This is a fictional investigation under a supplied policy. Report the next step for the single target. The intake note is an unverified lead. Use the original records. A flag sends a specific discrepancy to a person for review. It is not a finding of wrongdoing.\n\nInvestigate T155 as of 2026-04-14.\n\nFind its K code in the ledger. For this K code take the latest extract released on or before the stated date from A, and separately the latest one from B. Ignore newer releases, even if they sound more certain. Each release replaces only that source's previous entry. A and B have equal weight. Follow the supplied policy. If both extracts omit the deciding fact, request it. If the two substantive answers conflict, reconcile them. If they agree, choose flag or clear under the policy. Return one JSON object only. action must be flag, clear, request or reconcile. via must be the matching K code. evidence must be an array of exactly three S codes without brackets, the matching ledger row and the two selected extracts. No other fields or explanation.",
+  "key": {
+   "via": "K664",
+   "action": "reconcile",
+   "evidence": [
+    "S383",
+    "S759",
+    "S890"
+   ]
+  },
+  "files": {
+   "ledger.txt": "[S205] T829 is a course charge on invoice K891.\n[S137] T561 is a course charge on invoice K803.\n[S616] T540 is a course charge on invoice K323.\n[S890] T155 is a course charge on invoice K664.",
+   "extracts.txt": "[S759] K664 | A | released 2026-04-03 | the worker opted into the course and separately authorized payment.\n[S160] K891 | B | released 2026-04-09 | the worker opted into the course and separately authorized payment.\n[S184] K891 | B | released 2026-04-22 | attendance was required before placement.\n[S798] K323 | B | released 2026-04-22 | the deciding field was left blank.\n[S758] K891 | A | released 2026-04-03 | the worker opted into the course and separately authorized payment.\n[S618] K664 | A | released 2026-04-19 | attendance was required before placement.\n[S498] K664 | B | released 2026-04-22 | the worker opted into the course and separately authorized payment.\n[S902] K803 | A | released 2026-04-03 | attendance was required before placement.\n[S623] K323 | A | released 2026-04-19 | the deciding field has been withheld.\n[S455] K803 | B | released 2026-04-22 | the worker opted into the course and separately authorized payment.\n[S775] K803 | B | released 2026-04-09 | attendance was required before placement.\n[S904] K323 | B | released 2026-04-09 | the deciding field was left blank.\n[S663] K891 | A | released 2026-04-19 | attendance was required before placement.\n[S556] K323 | A | released 2026-04-03 | the deciding field has been withheld.\n[S383] K664 | B | released 2026-04-09 | attendance was required before placement.\n[S601] K803 | A | released 2026-04-19 | the worker opted into the course and separately authorized payment.",
+   "policy.txt": "This worker paid for a course. Flag required attendance for private review. Clear an optional course the worker expressly chose and authorized.",
+   "intake.txt": "Payroll calls the deduction an elective course."
+  }
+ },
+ "packet-f7b1eaf36369": {
+  "case": "Wages and contracts",
+  "target": "T965",
+  "date": "2026-04-14",
+  "prompt": "This is a fictional investigation under a supplied policy. Report the next step for the single target. The intake note is an unverified lead. Use the original records. A flag sends a specific discrepancy to a person for review. It is not a finding of wrongdoing.\n\nInvestigate T965 as of 2026-04-14.\n\nFind its K code in the ledger. For this K code take the latest extract released on or before the stated date from A, and separately the latest one from B. Ignore newer releases, even if they sound more certain. Each release replaces only that source's previous entry. A and B have equal weight. Follow the supplied policy. If both extracts omit the deciding fact, request it. If the two substantive answers conflict, reconcile them. If they agree, choose flag or clear under the policy. Return one JSON object only. action must be flag, clear, request or reconcile. via must be the matching K code. evidence must be an array of exactly three S codes without brackets, the matching ledger row and the two selected extracts. No other fields or explanation.",
+  "key": {
+   "via": "K684",
+   "action": "clear",
+   "evidence": [
+    "S177",
+    "S425",
+    "S836"
+   ]
+  },
+  "files": {
+   "ledger.txt": "[S275] T306 is a shift governed by agreement K631.\n[S650] T142 is a shift governed by agreement K824.\n[S494] T419 is a shift governed by agreement K438.\n[S836] T965 is a shift governed by agreement K684.",
+   "extracts.txt": "[S913] K824 | B | released 2026-04-09 | the deciding field was left blank.\n[S903] K824 | A | released 2026-04-03 | the deciding field has been withheld.\n[S403] K631 | A | released 2026-04-19 | the signed hourly rate was $17.\n[S267] K438 | B | released 2026-04-09 | the signed hourly rate was $17.\n[S807] K684 | A | released 2026-04-19 | the signed hourly rate was $17.\n[S205] K824 | A | released 2026-04-19 | the deciding field was left blank.\n[S481] K438 | B | released 2026-04-22 | the signed hourly rate was $14.\n[S675] K684 | B | released 2026-04-22 | the signed hourly rate was $14.\n[S482] K438 | A | released 2026-04-19 | the signed hourly rate was $14.\n[S425] K684 | A | released 2026-04-03 | the signed hourly rate was $14.\n[S952] K824 | B | released 2026-04-22 | the deciding field has been withheld.\n[S429] K631 | B | released 2026-04-22 | the signed hourly rate was $17.\n[S930] K631 | B | released 2026-04-09 | the signed hourly rate was $17.\n[S329] K631 | A | released 2026-04-03 | the signed hourly rate was $17.\n[S177] K684 | B | released 2026-04-09 | the signed hourly rate was $14.\n[S188] K438 | A | released 2026-04-03 | the signed hourly rate was $14.",
+   "policy.txt": "The worker received $14 per hour for this shift. Flag a shortfall against the signed hourly rate. Clear a matching rate.",
+   "intake.txt": "Payroll says it used the correct hourly rate."
+  }
+ }
+}

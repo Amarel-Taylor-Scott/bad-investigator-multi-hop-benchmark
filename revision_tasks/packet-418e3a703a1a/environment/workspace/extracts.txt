@@ -1,0 +1,16 @@
+[S913] K824 | B | released 2026-04-09 | the deciding field was left blank.
+[S903] K824 | A | released 2026-04-03 | the deciding field has been withheld.
+[S403] K631 | A | released 2026-04-19 | the signed hourly rate was $17.
+[S267] K438 | B | released 2026-04-09 | the signed hourly rate was $17.
+[S807] K684 | A | released 2026-04-19 | the signed hourly rate was $17.
+[S205] K824 | A | released 2026-04-19 | the deciding field was left blank.
+[S481] K438 | B | released 2026-04-22 | the signed hourly rate was $14.
+[S675] K684 | B | released 2026-04-22 | the signed hourly rate was $14.
+[S482] K438 | A | released 2026-04-19 | the signed hourly rate was $14.
+[S425] K684 | A | released 2026-04-03 | the signed hourly rate was $14.
+[S952] K824 | B | released 2026-04-22 | the deciding field has been withheld.
+[S429] K631 | B | released 2026-04-22 | the signed hourly rate was $17.
+[S930] K631 | B | released 2026-04-09 | the signed hourly rate was $17.
+[S329] K631 | A | released 2026-04-03 | the signed hourly rate was $17.
+[S177] K684 | B | released 2026-04-09 | the signed hourly rate was $14.
+[S188] K438 | A | released 2026-04-03 | the signed hourly rate was $14.

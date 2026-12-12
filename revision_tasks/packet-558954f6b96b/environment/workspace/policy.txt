@@ -1,0 +1,1 @@
+The worker received $14 per hour for this shift. Flag a shortfall against the signed hourly rate. Clear a matching rate.

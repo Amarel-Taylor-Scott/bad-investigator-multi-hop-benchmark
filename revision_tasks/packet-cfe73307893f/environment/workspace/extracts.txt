@@ -1,0 +1,16 @@
+[S759] K664 | A | released 2026-04-03 | the worker opted into the course and separately authorized payment.
+[S160] K891 | B | released 2026-04-09 | the worker opted into the course and separately authorized payment.
+[S184] K891 | B | released 2026-04-22 | attendance was required before placement.
+[S798] K323 | B | released 2026-04-22 | the deciding field was left blank.
+[S758] K891 | A | released 2026-04-03 | the worker opted into the course and separately authorized payment.
+[S618] K664 | A | released 2026-04-19 | attendance was required before placement.
+[S498] K664 | B | released 2026-04-22 | the worker opted into the course and separately authorized payment.
+[S902] K803 | A | released 2026-04-03 | attendance was required before placement.
+[S623] K323 | A | released 2026-04-19 | the deciding field has been withheld.
+[S455] K803 | B | released 2026-04-22 | the worker opted into the course and separately authorized payment.
+[S775] K803 | B | released 2026-04-09 | attendance was required before placement.
+[S904] K323 | B | released 2026-04-09 | the deciding field was left blank.
+[S663] K891 | A | released 2026-04-19 | attendance was required before placement.
+[S556] K323 | A | released 2026-04-03 | the deciding field has been withheld.
+[S383] K664 | B | released 2026-04-09 | attendance was required before placement.
+[S601] K803 | A | released 2026-04-19 | the worker opted into the course and separately authorized payment.

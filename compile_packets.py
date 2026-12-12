@@ -8,9 +8,9 @@ def put(path,text,script=False):
     path.write_text(text.strip()+'\n')
     if script:path.chmod(path.stat().st_mode|stat.S_IXUSR|stat.S_IXGRP|stat.S_IXOTH)
 
-def compile_packets(out):
+def compile_packets(out,items=None):
     cfg=spec['controls']
-    for slug,d in build().items():
+    for slug,d in (build() if items is None else items).items():
         directory=out/slug
         dst='/app/output/'+spec['output_file']
         put(directory/'task.toml',f'''schema_version = "1.0"

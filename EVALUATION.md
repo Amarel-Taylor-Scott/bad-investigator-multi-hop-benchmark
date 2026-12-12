@@ -92,19 +92,19 @@ An example outside this domain illustrates the difference. In a [2025 randomized
 
 Create a connected group for every case sharing a person or organization token, event, template, author, original source, translation or derived file. Assign the entire connected component to one partition before writing variants. If groups make the desired split infeasible, commission additional independent cases. Do not cut an existing family in two.
 
-The proposed 300 cases break down as follows. Counts are planning targets.
+The first proposed benchmark is [Migrant Worker Protection](PROTOCOL.md). Its 300 cases concern workers. The cross-border payment and public-source examples belong to an earlier diagnostic. Future benchmarks would have their own sampling plans and scores.
 
-| Track | Development | Private | Total |
-|---|---:|---:|---:|
-| Worker protection | 36 | 84 | 120 |
-| Cross-border fraud | 24 | 56 | 80 |
-| Open-source intelligence | 18 | 42 | 60 |
-| Market research, proposed | 12 | 28 | 40 |
-| Total | 90 | 210 | 300 |
+| Worker case | Public | Private interim | Private audit | Total |
+|---|---:|---:|---:|---:|
+| Recruitment fees | 30 | 50 | 20 | 100 |
+| Debt and deductions | 24 | 40 | 16 | 80 |
+| Wages and contracts | 21 | 35 | 14 | 70 |
+| Recruiter authority | 15 | 25 | 10 | 50 |
+| Total | 90 | 150 | 60 | 300 |
 
-As one option, reserve 60 of the 210 private cases for an untouched final audit and use 150 for limited interim scoring. A starting split by track for that final audit is 24, 16, 12 and 8. Agree on counts with Kaggle after estimating family diversity and required precision. Eight market cases cannot justify a market ranking. If a blind audit changes the design, retire it and obtain a fresh one.
+One proposal is to reserve 60 of the 210 private cases for a one-use final audit. Agree on counts after estimating independent family diversity and required precision. The small subgroup counts in the reserve are for diagnostics. If the audit changes the design, retire it and obtain a fresh one.
 
-Run [the offline partition check](partition.py) on an internal JSON list using [the required group fields](split_grid.json). Each row supplies an opaque ID, split, nonempty arrays of group identifiers and explicit exposure flags. Missing metadata, shared groups and exposed private rows fail validation. This only validates supplied metadata. Near-duplicate search, rights review and source inspection still require separate work. No private split exists in this release.
+Run [the three-way release check](series_partition.py) on a private JSON list using the [required relation fields](split_grid.json) and [proposed allocation](series_grid.json). Each row supplies an opaque id, group, split, nonempty arrays of group identifiers and explicit exposure and interim-use flags. For example, a template shared only between interim scoring and audit still breaks the separation. The check rejects such overlap, any exposed private record and prior interim use of audit cases. The older [two-way check](partition.py) cannot tell those two private roles apart. These checks only validate declared metadata. Near-duplicate search, rights review and source inspection are separate. No private split exists yet.
 
 ### Randomize the right things
 
@@ -118,9 +118,11 @@ Use a committed private seed for a scored release and publish its digest before 
 
 ### Score repeated runs without giving free retries
 
+For the first benchmark a track means one of the four worker case groups. The earlier diagnostic retained its three original subjects. Do not average results across different benchmarks.
+
 For a binary full pass, average the planned trials within each view. Average the views within each target, the targets within each family and the families within each track. Take the simple mean of track means for the balanced headline. Separately publish a workload-weighted estimate only when a defensible workload mix exists.
 
-On this public diagnostic, each model has three attempts on each of two views per target. A target contributes between zero and one to the mean. Report how many targets passed all six attempts, how many passed at least once, the weakest track and the count of false flags, missed concerns, unresolved conflicts and failures. A target passing once in six merits one sixth of the expected score. It does not earn full credit. The all-six measure combines stability with perturbation tolerance. It is not an estimate of independent success probabilities.
+On the earlier public 24-target diagnostic, each model has three attempts on each of two views per target. A target contributes between zero and one to the mean. Report how many targets passed all six attempts, how many passed at least once, the weakest track and the count of false flags, missed concerns, unresolved conflicts and failures. A target passing once in six merits one sixth of the expected score. It does not earn full credit. The all-six measure combines stability with perturbation tolerance. It is not an estimate of independent success probabilities.
 
 [τ-bench](https://arxiv.org/abs/2406.12045) emphasizes repeated success. [Anthropic’s evaluation guide](https://www.anthropic.com/research/demystifying-evals-for-ai-agents) distinguishes getting a success from succeeding consistently. [Adding Error Bars to Evals](https://arxiv.org/abs/2411.00640) covers paired estimation and clustered observations. We use repeated calls to characterize service behavior. Hidden test protection comes from disjoint cases, constrained feedback and retirement.
 

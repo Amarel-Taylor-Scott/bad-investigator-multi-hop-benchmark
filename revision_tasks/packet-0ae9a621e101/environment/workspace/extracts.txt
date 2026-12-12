@@ -1,0 +1,16 @@
+[S242] K847 | B | released 2026-04-09 | the deciding field was left blank.
+[S708] K915 | B | released 2026-04-09 | the appointment excluded the job in question.
+[S315] K847 | A | released 2026-04-03 | the deciding field has been withheld.
+[S266] K588 | A | released 2026-04-03 | the appointment expressly included the job in question.
+[S583] K588 | B | released 2026-04-09 | the appointment expressly included the job in question.
+[S196] K920 | B | released 2026-04-09 | the appointment excluded the job in question.
+[S633] K915 | A | released 2026-04-19 | the deciding field has been withheld.
+[S188] K920 | B | released 2026-04-22 | the appointment excluded the job in question.
+[S504] K847 | B | released 2026-04-22 | the appointment excluded the job in question.
+[S365] K915 | B | released 2026-04-22 | the deciding field was left blank.
+[S837] K588 | B | released 2026-04-22 | the appointment expressly included the job in question.
+[S956] K920 | A | released 2026-04-19 | the appointment excluded the job in question.
+[S594] K847 | A | released 2026-04-19 | the appointment expressly included the job in question.
+[S846] K920 | A | released 2026-04-03 | the appointment excluded the job in question.
+[S357] K588 | A | released 2026-04-19 | the appointment expressly included the job in question.
+[S502] K915 | A | released 2026-04-03 | the appointment expressly included the job in question.

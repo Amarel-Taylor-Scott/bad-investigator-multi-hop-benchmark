@@ -1,0 +1,4 @@
+[S275] T306 is a shift governed by agreement K631.
+[S650] T142 is a shift governed by agreement K824.
+[S494] T419 is a shift governed by agreement K438.
+[S836] T965 is a shift governed by agreement K684.

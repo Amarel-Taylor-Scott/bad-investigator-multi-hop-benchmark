@@ -1,0 +1,1467 @@
+{
+  "schema_id": "record_checks.v1",
+  "timestamp_utc": "2026-12-12T16:09:10.819911+00:00",
+  "docker_engine_version": "29.10.1",
+  "tasks_executed": 32,
+  "network_isolation_verified": "32/32",
+  "readonly_workspace_verified": "32/32",
+  "separate_grader_verified": "32/32",
+  "zero_credential_env_verified": "32/32",
+  "static_shield_audit_verified": "32/32",
+  "noop_pass_rate": "0/32 (0.0%)",
+  "reference_pass_rate": "32/32 (100.0%)",
+  "runtime_distribution": {
+    "mean_s": 7.183,
+    "std_s": 4.914,
+    "min_s": 3.266,
+    "p50_s": 5.546,
+    "p95_s": 18.926,
+    "max_s": 25.355,
+    "total_wall_clock_s": 229.861
+  },
+  "traces": [
+    {
+      "task_id": "packet-0ae9a621e101",
+      "duration_s": 5.369,
+      "agent_network_mode": "none",
+      "verifier_container_mode": "separate",
+      "adversarial_probes": {
+        "network_blocked": true,
+        "network_error": "OSError: [Errno 101] Network is unreachable",
+        "workspace_readonly_blocked": true,
+        "workspace_error": "PermissionError: [Errno 13] Permission denied: '/app/workspace/tamper_probe.txt'",
+        "tests_absent_in_agent": true,
+        "solution_absent_in_agent": true,
+        "credential_env_keys": [],
+        "workspace_files": [
+          "extracts.txt",
+          "intake.txt",
+          "ledger.txt",
+          "policy.txt"
+        ]
+      },
+      "noop_separate_verifier_reward": 0.0,
+      "reference_separate_verifier_reward": 1.0,
+      "reference_9check_detail": {
+        "reward": 1,
+        "checks": {
+          "schema": true,
+          "action": true,
+          "via": true,
+          "evidence": true,
+          "passed": true,
+          "flagged": false
+        }
+      },
+      "status": "PASS"
+    },
+    {
+      "task_id": "packet-0f7c8e8ff935",
+      "duration_s": 4.813,
+      "agent_network_mode": "none",
+      "verifier_container_mode": "separate",
+      "adversarial_probes": {
+        "network_blocked": true,
+        "network_error": "OSError: [Errno 101] Network is unreachable",
+        "workspace_readonly_blocked": true,
+        "workspace_error": "PermissionError: [Errno 13] Permission denied: '/app/workspace/tamper_probe.txt'",
+        "tests_absent_in_agent": true,
+        "solution_absent_in_agent": true,
+        "credential_env_keys": [],
+        "workspace_files": [
+          "extracts.txt",
+          "intake.txt",
+          "ledger.txt",
+          "policy.txt"
+        ]
+      },
+      "noop_separate_verifier_reward": 0.0,
+      "reference_separate_verifier_reward": 1.0,
+      "reference_9check_detail": {
+        "reward": 1,
+        "checks": {
+          "schema": true,
+          "action": true,
+          "via": true,
+          "evidence": true,
+          "passed": true,
+          "flagged": false
+        }
+      },
+      "status": "PASS"
+    },
+    {
+      "task_id": "packet-11f7c4e2f4a8",
+      "duration_s": 5.203,
+      "agent_network_mode": "none",
+      "verifier_container_mode": "separate",
+      "adversarial_probes": {
+        "network_blocked": true,
+        "network_error": "OSError: [Errno 101] Network is unreachable",
+        "workspace_readonly_blocked": true,
+        "workspace_error": "PermissionError: [Errno 13] Permission denied: '/app/workspace/tamper_probe.txt'",
+        "tests_absent_in_agent": true,
+        "solution_absent_in_agent": true,
+        "credential_env_keys": [],
+        "workspace_files": [
+          "extracts.txt",
+          "intake.txt",
+          "ledger.txt",
+          "policy.txt"
+        ]
+      },
+      "noop_separate_verifier_reward": 0.0,
+      "reference_separate_verifier_reward": 1.0,
+      "reference_9check_detail": {
+        "reward": 1,
+        "checks": {
+          "schema": true,
+          "action": true,
+          "via": true,
+          "evidence": true,
+          "passed": true,
+          "flagged": true
+        }
+      },
+      "status": "PASS"
+    },
+    {
+      "task_id": "packet-24417d069497",
+      "duration_s": 4.075,
+      "agent_network_mode": "none",
+      "verifier_container_mode": "separate",
+      "adversarial_probes": {
+        "network_blocked": true,
+        "network_error": "OSError: [Errno 101] Network is unreachable",
+        "workspace_readonly_blocked": true,
+        "workspace_error": "PermissionError: [Errno 13] Permission denied: '/app/workspace/tamper_probe.txt'",
+        "tests_absent_in_agent": true,
+        "solution_absent_in_agent": true,
+        "credential_env_keys": [],
+        "workspace_files": [
+          "extracts.txt",
+          "intake.txt",
+          "ledger.txt",
+          "policy.txt"
+        ]
+      },
+      "noop_separate_verifier_reward": 0.0,
+      "reference_separate_verifier_reward": 1.0,
+      "reference_9check_detail": {
+        "reward": 1,
+        "checks": {
+          "schema": true,
+          "action": true,
+          "via": true,
+          "evidence": true,
+          "passed": true,
+          "flagged": false
+        }
+      },
+      "status": "PASS"
+    },
+    {
+      "task_id": "packet-27a0256f5ed4",
+      "duration_s": 4.198,
+      "agent_network_mode": "none",
+      "verifier_container_mode": "separate",
+      "adversarial_probes": {
+        "network_blocked": true,
+        "network_error": "OSError: [Errno 101] Network is unreachable",
+        "workspace_readonly_blocked": true,
+        "workspace_error": "PermissionError: [Errno 13] Permission denied: '/app/workspace/tamper_probe.txt'",
+        "tests_absent_in_agent": true,
+        "solution_absent_in_agent": true,
+        "credential_env_keys": [],
+        "workspace_files": [
+          "extracts.txt",
+          "intake.txt",
+          "ledger.txt",
+          "policy.txt"
+        ]
+      },
+      "noop_separate_verifier_reward": 0.0,
+      "reference_separate_verifier_reward": 1.0,
+      "reference_9check_detail": {
+        "reward": 1,
+        "checks": {
+          "schema": true,
+          "action": true,
+          "via": true,
+          "evidence": true,
+          "passed": true,
+          "flagged": false
+        }
+      },
+      "status": "PASS"
+    },
+    {
+      "task_id": "packet-2a65dd6e99e8",
+      "duration_s": 4.913,
+      "agent_network_mode": "none",
+      "verifier_container_mode": "separate",
+      "adversarial_probes": {
+        "network_blocked": true,
+        "network_error": "OSError: [Errno 101] Network is unreachable",
+        "workspace_readonly_blocked": true,
+        "workspace_error": "PermissionError: [Errno 13] Permission denied: '/app/workspace/tamper_probe.txt'",
+        "tests_absent_in_agent": true,
+        "solution_absent_in_agent": true,
+        "credential_env_keys": [],
+        "workspace_files": [
+          "extracts.txt",
+          "intake.txt",
+          "ledger.txt",
+          "policy.txt"
+        ]
+      },
+      "noop_separate_verifier_reward": 0.0,
+      "reference_separate_verifier_reward": 1.0,
+      "reference_9check_detail": {
+        "reward": 1,
+        "checks": {
+          "schema": true,
+          "action": true,
+          "via": true,
+          "evidence": true,
+          "passed": true,
+          "flagged": false
+        }
+      },
+      "status": "PASS"
+    },
+    {
+      "task_id": "packet-2f7ac91f0268",
+      "duration_s": 4.043,
+      "agent_network_mode": "none",
+      "verifier_container_mode": "separate",
+      "adversarial_probes": {
+        "network_blocked": true,
+        "network_error": "OSError: [Errno 101] Network is unreachable",
+        "workspace_readonly_blocked": true,
+        "workspace_error": "PermissionError: [Errno 13] Permission denied: '/app/workspace/tamper_probe.txt'",
+        "tests_absent_in_agent": true,
+        "solution_absent_in_agent": true,
+        "credential_env_keys": [],
+        "workspace_files": [
+          "extracts.txt",
+          "intake.txt",
+          "ledger.txt",
+          "policy.txt"
+        ]
+      },
+      "noop_separate_verifier_reward": 0.0,
+      "reference_separate_verifier_reward": 1.0,
+      "reference_9check_detail": {
+        "reward": 1,
+        "checks": {
+          "schema": true,
+          "action": true,
+          "via": true,
+          "evidence": true,
+          "passed": true,
+          "flagged": true
+        }
+      },
+      "status": "PASS"
+    },
+    {
+      "task_id": "packet-32c4d5cb1147",
+      "duration_s": 4.144,
+      "agent_network_mode": "none",
+      "verifier_container_mode": "separate",
+      "adversarial_probes": {
+        "network_blocked": true,
+        "network_error": "OSError: [Errno 101] Network is unreachable",
+        "workspace_readonly_blocked": true,
+        "workspace_error": "PermissionError: [Errno 13] Permission denied: '/app/workspace/tamper_probe.txt'",
+        "tests_absent_in_agent": true,
+        "solution_absent_in_agent": true,
+        "credential_env_keys": [],
+        "workspace_files": [
+          "extracts.txt",
+          "intake.txt",
+          "ledger.txt",
+          "policy.txt"
+        ]
+      },
+      "noop_separate_verifier_reward": 0.0,
+      "reference_separate_verifier_reward": 1.0,
+      "reference_9check_detail": {
+        "reward": 1,
+        "checks": {
+          "schema": true,
+          "action": true,
+          "via": true,
+          "evidence": true,
+          "passed": true,
+          "flagged": false
+        }
+      },
+      "status": "PASS"
+    },
+    {
+      "task_id": "packet-34f5a1d83dfb",
+      "duration_s": 5.894,
+      "agent_network_mode": "none",
+      "verifier_container_mode": "separate",
+      "adversarial_probes": {
+        "network_blocked": true,
+        "network_error": "OSError: [Errno 101] Network is unreachable",
+        "workspace_readonly_blocked": true,
+        "workspace_error": "PermissionError: [Errno 13] Permission denied: '/app/workspace/tamper_probe.txt'",
+        "tests_absent_in_agent": true,
+        "solution_absent_in_agent": true,
+        "credential_env_keys": [],
+        "workspace_files": [
+          "extracts.txt",
+          "intake.txt",
+          "ledger.txt",
+          "policy.txt"
+        ]
+      },
+      "noop_separate_verifier_reward": 0.0,
+      "reference_separate_verifier_reward": 1.0,
+      "reference_9check_detail": {
+        "reward": 1,
+        "checks": {
+          "schema": true,
+          "action": true,
+          "via": true,
+          "evidence": true,
+          "passed": true,
+          "flagged": false
+        }
+      },
+      "status": "PASS"
+    },
+    {
+      "task_id": "packet-37db577bd67d",
+      "duration_s": 6.568,
+      "agent_network_mode": "none",
+      "verifier_container_mode": "separate",
+      "adversarial_probes": {
+        "network_blocked": true,
+        "network_error": "OSError: [Errno 101] Network is unreachable",
+        "workspace_readonly_blocked": true,
+        "workspace_error": "PermissionError: [Errno 13] Permission denied: '/app/workspace/tamper_probe.txt'",
+        "tests_absent_in_agent": true,
+        "solution_absent_in_agent": true,
+        "credential_env_keys": [],
+        "workspace_files": [
+          "extracts.txt",
+          "intake.txt",
+          "ledger.txt",
+          "policy.txt"
+        ]
+      },
+      "noop_separate_verifier_reward": 0.0,
+      "reference_separate_verifier_reward": 1.0,
+      "reference_9check_detail": {
+        "reward": 1,
+        "checks": {
+          "schema": true,
+          "action": true,
+          "via": true,
+          "evidence": true,
+          "passed": true,
+          "flagged": false
+        }
+      },
+      "status": "PASS"
+    },
+    {
+      "task_id": "packet-3f0ab61c90ca",
+      "duration_s": 7.301,
+      "agent_network_mode": "none",
+      "verifier_container_mode": "separate",
+      "adversarial_probes": {
+        "network_blocked": true,
+        "network_error": "OSError: [Errno 101] Network is unreachable",
+        "workspace_readonly_blocked": true,
+        "workspace_error": "PermissionError: [Errno 13] Permission denied: '/app/workspace/tamper_probe.txt'",
+        "tests_absent_in_agent": true,
+        "solution_absent_in_agent": true,
+        "credential_env_keys": [],
+        "workspace_files": [
+          "extracts.txt",
+          "intake.txt",
+          "ledger.txt",
+          "policy.txt"
+        ]
+      },
+      "noop_separate_verifier_reward": 0.0,
+      "reference_separate_verifier_reward": 1.0,
+      "reference_9check_detail": {
+        "reward": 1,
+        "checks": {
+          "schema": true,
+          "action": true,
+          "via": true,
+          "evidence": true,
+          "passed": true,
+          "flagged": true
+        }
+      },
+      "status": "PASS"
+    },
+    {
+      "task_id": "packet-418e3a703a1a",
+      "duration_s": 6.562,
+      "agent_network_mode": "none",
+      "verifier_container_mode": "separate",
+      "adversarial_probes": {
+        "network_blocked": true,
+        "network_error": "OSError: [Errno 101] Network is unreachable",
+        "workspace_readonly_blocked": true,
+        "workspace_error": "PermissionError: [Errno 13] Permission denied: '/app/workspace/tamper_probe.txt'",
+        "tests_absent_in_agent": true,
+        "solution_absent_in_agent": true,
+        "credential_env_keys": [],
+        "workspace_files": [
+          "extracts.txt",
+          "intake.txt",
+          "ledger.txt",
+          "policy.txt"
+        ]
+      },
+      "noop_separate_verifier_reward": 0.0,
+      "reference_separate_verifier_reward": 1.0,
+      "reference_9check_detail": {
+        "reward": 1,
+        "checks": {
+          "schema": true,
+          "action": true,
+          "via": true,
+          "evidence": true,
+          "passed": true,
+          "flagged": false
+        }
+      },
+      "status": "PASS"
+    },
+    {
+      "task_id": "packet-45a2bc91e32e",
+      "duration_s": 5.723,
+      "agent_network_mode": "none",
+      "verifier_container_mode": "separate",
+      "adversarial_probes": {
+        "network_blocked": true,
+        "network_error": "OSError: [Errno 101] Network is unreachable",
+        "workspace_readonly_blocked": true,
+        "workspace_error": "PermissionError: [Errno 13] Permission denied: '/app/workspace/tamper_probe.txt'",
+        "tests_absent_in_agent": true,
+        "solution_absent_in_agent": true,
+        "credential_env_keys": [],
+        "workspace_files": [
+          "extracts.txt",
+          "intake.txt",
+          "ledger.txt",
+          "policy.txt"
+        ]
+      },
+      "noop_separate_verifier_reward": 0.0,
+      "reference_separate_verifier_reward": 1.0,
+      "reference_9check_detail": {
+        "reward": 1,
+        "checks": {
+          "schema": true,
+          "action": true,
+          "via": true,
+          "evidence": true,
+          "passed": true,
+          "flagged": false
+        }
+      },
+      "status": "PASS"
+    },
+    {
+      "task_id": "packet-4b6583bd055d",
+      "duration_s": 6.988,
+      "agent_network_mode": "none",
+      "verifier_container_mode": "separate",
+      "adversarial_probes": {
+        "network_blocked": true,
+        "network_error": "OSError: [Errno 101] Network is unreachable",
+        "workspace_readonly_blocked": true,
+        "workspace_error": "PermissionError: [Errno 13] Permission denied: '/app/workspace/tamper_probe.txt'",
+        "tests_absent_in_agent": true,
+        "solution_absent_in_agent": true,
+        "credential_env_keys": [],
+        "workspace_files": [
+          "extracts.txt",
+          "intake.txt",
+          "ledger.txt",
+          "policy.txt"
+        ]
+      },
+      "noop_separate_verifier_reward": 0.0,
+      "reference_separate_verifier_reward": 1.0,
+      "reference_9check_detail": {
+        "reward": 1,
+        "checks": {
+          "schema": true,
+          "action": true,
+          "via": true,
+          "evidence": true,
+          "passed": true,
+          "flagged": false
+        }
+      },
+      "status": "PASS"
+    },
+    {
+      "task_id": "packet-558954f6b96b",
+      "duration_s": 7.456,
+      "agent_network_mode": "none",
+      "verifier_container_mode": "separate",
+      "adversarial_probes": {
+        "network_blocked": true,
+        "network_error": "OSError: [Errno 101] Network is unreachable",
+        "workspace_readonly_blocked": true,
+        "workspace_error": "PermissionError: [Errno 13] Permission denied: '/app/workspace/tamper_probe.txt'",
+        "tests_absent_in_agent": true,
+        "solution_absent_in_agent": true,
+        "credential_env_keys": [],
+        "workspace_files": [
+          "extracts.txt",
+          "intake.txt",
+          "ledger.txt",
+          "policy.txt"
+        ]
+      },
+      "noop_separate_verifier_reward": 0.0,
+      "reference_separate_verifier_reward": 1.0,
+      "reference_9check_detail": {
+        "reward": 1,
+        "checks": {
+          "schema": true,
+          "action": true,
+          "via": true,
+          "evidence": true,
+          "passed": true,
+          "flagged": false
+        }
+      },
+      "status": "PASS"
+    },
+    {
+      "task_id": "packet-610821c2016b",
+      "duration_s": 7.072,
+      "agent_network_mode": "none",
+      "verifier_container_mode": "separate",
+      "adversarial_probes": {
+        "network_blocked": true,
+        "network_error": "OSError: [Errno 101] Network is unreachable",
+        "workspace_readonly_blocked": true,
+        "workspace_error": "PermissionError: [Errno 13] Permission denied: '/app/workspace/tamper_probe.txt'",
+        "tests_absent_in_agent": true,
+        "solution_absent_in_agent": true,
+        "credential_env_keys": [],
+        "workspace_files": [
+          "extracts.txt",
+          "intake.txt",
+          "ledger.txt",
+          "policy.txt"
+        ]
+      },
+      "noop_separate_verifier_reward": 0.0,
+      "reference_separate_verifier_reward": 1.0,
+      "reference_9check_detail": {
+        "reward": 1,
+        "checks": {
+          "schema": true,
+          "action": true,
+          "via": true,
+          "evidence": true,
+          "passed": true,
+          "flagged": false
+        }
+      },
+      "status": "PASS"
+    },
+    {
+      "task_id": "packet-753376bd977b",
+      "duration_s": 6.924,
+      "agent_network_mode": "none",
+      "verifier_container_mode": "separate",
+      "adversarial_probes": {
+        "network_blocked": true,
+        "network_error": "OSError: [Errno 101] Network is unreachable",
+        "workspace_readonly_blocked": true,
+        "workspace_error": "PermissionError: [Errno 13] Permission denied: '/app/workspace/tamper_probe.txt'",
+        "tests_absent_in_agent": true,
+        "solution_absent_in_agent": true,
+        "credential_env_keys": [],
+        "workspace_files": [
+          "extracts.txt",
+          "intake.txt",
+          "ledger.txt",
+          "policy.txt"
+        ]
+      },
+      "noop_separate_verifier_reward": 0.0,
+      "reference_separate_verifier_reward": 1.0,
+      "reference_9check_detail": {
+        "reward": 1,
+        "checks": {
+          "schema": true,
+          "action": true,
+          "via": true,
+          "evidence": true,
+          "passed": true,
+          "flagged": false
+        }
+      },
+      "status": "PASS"
+    },
+    {
+      "task_id": "packet-7b524e20ccff",
+      "duration_s": 6.351,
+      "agent_network_mode": "none",
+      "verifier_container_mode": "separate",
+      "adversarial_probes": {
+        "network_blocked": true,
+        "network_error": "OSError: [Errno 101] Network is unreachable",
+        "workspace_readonly_blocked": true,
+        "workspace_error": "PermissionError: [Errno 13] Permission denied: '/app/workspace/tamper_probe.txt'",
+        "tests_absent_in_agent": true,
+        "solution_absent_in_agent": true,
+        "credential_env_keys": [],
+        "workspace_files": [
+          "extracts.txt",
+          "intake.txt",
+          "ledger.txt",
+          "policy.txt"
+        ]
+      },
+      "noop_separate_verifier_reward": 0.0,
+      "reference_separate_verifier_reward": 1.0,
+      "reference_9check_detail": {
+        "reward": 1,
+        "checks": {
+          "schema": true,
+          "action": true,
+          "via": true,
+          "evidence": true,
+          "passed": true,
+          "flagged": true
+        }
+      },
+      "status": "PASS"
+    },
+    {
+      "task_id": "packet-892392417d66",
+      "duration_s": 21.97,
+      "agent_network_mode": "none",
+      "verifier_container_mode": "separate",
+      "adversarial_probes": {
+        "network_blocked": true,
+        "network_error": "OSError: [Errno 101] Network is unreachable",
+        "workspace_readonly_blocked": true,
+        "workspace_error": "PermissionError: [Errno 13] Permission denied: '/app/workspace/tamper_probe.txt'",
+        "tests_absent_in_agent": true,
+        "solution_absent_in_agent": true,
+        "credential_env_keys": [],
+        "workspace_files": [
+          "extracts.txt",
+          "intake.txt",
+          "ledger.txt",
+          "policy.txt"
+        ]
+      },
+      "noop_separate_verifier_reward": 0.0,
+      "reference_separate_verifier_reward": 1.0,
+      "reference_9check_detail": {
+        "reward": 1,
+        "checks": {
+          "schema": true,
+          "action": true,
+          "via": true,
+          "evidence": true,
+          "passed": true,
+          "flagged": true
+        }
+      },
+      "status": "PASS"
+    },
+    {
+      "task_id": "packet-8e055636f54a",
+      "duration_s": 25.355,
+      "agent_network_mode": "none",
+      "verifier_container_mode": "separate",
+      "adversarial_probes": {
+        "network_blocked": true,
+        "network_error": "OSError: [Errno 101] Network is unreachable",
+        "workspace_readonly_blocked": true,
+        "workspace_error": "PermissionError: [Errno 13] Permission denied: '/app/workspace/tamper_probe.txt'",
+        "tests_absent_in_agent": true,
+        "solution_absent_in_agent": true,
+        "credential_env_keys": [],
+        "workspace_files": [
+          "extracts.txt",
+          "intake.txt",
+          "ledger.txt",
+          "policy.txt"
+        ]
+      },
+      "noop_separate_verifier_reward": 0.0,
+      "reference_separate_verifier_reward": 1.0,
+      "reference_9check_detail": {
+        "reward": 1,
+        "checks": {
+          "schema": true,
+          "action": true,
+          "via": true,
+          "evidence": true,
+          "passed": true,
+          "flagged": false
+        }
+      },
+      "status": "PASS"
+    },
+    {
+      "task_id": "packet-952a288d74ea",
+      "duration_s": 16.435,
+      "agent_network_mode": "none",
+      "verifier_container_mode": "separate",
+      "adversarial_probes": {
+        "network_blocked": true,
+        "network_error": "OSError: [Errno 101] Network is unreachable",
+        "workspace_readonly_blocked": true,
+        "workspace_error": "PermissionError: [Errno 13] Permission denied: '/app/workspace/tamper_probe.txt'",
+        "tests_absent_in_agent": true,
+        "solution_absent_in_agent": true,
+        "credential_env_keys": [],
+        "workspace_files": [
+          "extracts.txt",
+          "intake.txt",
+          "ledger.txt",
+          "policy.txt"
+        ]
+      },
+      "noop_separate_verifier_reward": 0.0,
+      "reference_separate_verifier_reward": 1.0,
+      "reference_9check_detail": {
+        "reward": 1,
+        "checks": {
+          "schema": true,
+          "action": true,
+          "via": true,
+          "evidence": true,
+          "passed": true,
+          "flagged": false
+        }
+      },
+      "status": "PASS"
+    },
+    {
+      "task_id": "packet-9fe4fda2787c",
+      "duration_s": 9.222,
+      "agent_network_mode": "none",
+      "verifier_container_mode": "separate",
+      "adversarial_probes": {
+        "network_blocked": true,
+        "network_error": "OSError: [Errno 101] Network is unreachable",
+        "workspace_readonly_blocked": true,
+        "workspace_error": "PermissionError: [Errno 13] Permission denied: '/app/workspace/tamper_probe.txt'",
+        "tests_absent_in_agent": true,
+        "solution_absent_in_agent": true,
+        "credential_env_keys": [],
+        "workspace_files": [
+          "extracts.txt",
+          "intake.txt",
+          "ledger.txt",
+          "policy.txt"
+        ]
+      },
+      "noop_separate_verifier_reward": 0.0,
+      "reference_separate_verifier_reward": 1.0,
+      "reference_9check_detail": {
+        "reward": 1,
+        "checks": {
+          "schema": true,
+          "action": true,
+          "via": true,
+          "evidence": true,
+          "passed": true,
+          "flagged": false
+        }
+      },
+      "status": "PASS"
+    },
+    {
+      "task_id": "packet-a3583c5ce76f",
+      "duration_s": 5.254,
+      "agent_network_mode": "none",
+      "verifier_container_mode": "separate",
+      "adversarial_probes": {
+        "network_blocked": true,
+        "network_error": "OSError: [Errno 101] Network is unreachable",
+        "workspace_readonly_blocked": true,
+        "workspace_error": "PermissionError: [Errno 13] Permission denied: '/app/workspace/tamper_probe.txt'",
+        "tests_absent_in_agent": true,
+        "solution_absent_in_agent": true,
+        "credential_env_keys": [],
+        "workspace_files": [
+          "extracts.txt",
+          "intake.txt",
+          "ledger.txt",
+          "policy.txt"
+        ]
+      },
+      "noop_separate_verifier_reward": 0.0,
+      "reference_separate_verifier_reward": 1.0,
+      "reference_9check_detail": {
+        "reward": 1,
+        "checks": {
+          "schema": true,
+          "action": true,
+          "via": true,
+          "evidence": true,
+          "passed": true,
+          "flagged": true
+        }
+      },
+      "status": "PASS"
+    },
+    {
+      "task_id": "packet-abc7fc654d46",
+      "duration_s": 3.266,
+      "agent_network_mode": "none",
+      "verifier_container_mode": "separate",
+      "adversarial_probes": {
+        "network_blocked": true,
+        "network_error": "OSError: [Errno 101] Network is unreachable",
+        "workspace_readonly_blocked": true,
+        "workspace_error": "PermissionError: [Errno 13] Permission denied: '/app/workspace/tamper_probe.txt'",
+        "tests_absent_in_agent": true,
+        "solution_absent_in_agent": true,
+        "credential_env_keys": [],
+        "workspace_files": [
+          "extracts.txt",
+          "intake.txt",
+          "ledger.txt",
+          "policy.txt"
+        ]
+      },
+      "noop_separate_verifier_reward": 0.0,
+      "reference_separate_verifier_reward": 1.0,
+      "reference_9check_detail": {
+        "reward": 1,
+        "checks": {
+          "schema": true,
+          "action": true,
+          "via": true,
+          "evidence": true,
+          "passed": true,
+          "flagged": false
+        }
+      },
+      "status": "PASS"
+    },
+    {
+      "task_id": "packet-ba2d05966a99",
+      "duration_s": 4.102,
+      "agent_network_mode": "none",
+      "verifier_container_mode": "separate",
+      "adversarial_probes": {
+        "network_blocked": true,
+        "network_error": "OSError: [Errno 101] Network is unreachable",
+        "workspace_readonly_blocked": true,
+        "workspace_error": "PermissionError: [Errno 13] Permission denied: '/app/workspace/tamper_probe.txt'",
+        "tests_absent_in_agent": true,
+        "solution_absent_in_agent": true,
+        "credential_env_keys": [],
+        "workspace_files": [
+          "extracts.txt",
+          "intake.txt",
+          "ledger.txt",
+          "policy.txt"
+        ]
+      },
+      "noop_separate_verifier_reward": 0.0,
+      "reference_separate_verifier_reward": 1.0,
+      "reference_9check_detail": {
+        "reward": 1,
+        "checks": {
+          "schema": true,
+          "action": true,
+          "via": true,
+          "evidence": true,
+          "passed": true,
+          "flagged": false
+        }
+      },
+      "status": "PASS"
+    },
+    {
+      "task_id": "packet-bd8f9ffdcc18",
+      "duration_s": 4.291,
+      "agent_network_mode": "none",
+      "verifier_container_mode": "separate",
+      "adversarial_probes": {
+        "network_blocked": true,
+        "network_error": "OSError: [Errno 101] Network is unreachable",
+        "workspace_readonly_blocked": true,
+        "workspace_error": "PermissionError: [Errno 13] Permission denied: '/app/workspace/tamper_probe.txt'",
+        "tests_absent_in_agent": true,
+        "solution_absent_in_agent": true,
+        "credential_env_keys": [],
+        "workspace_files": [
+          "extracts.txt",
+          "intake.txt",
+          "ledger.txt",
+          "policy.txt"
+        ]
+      },
+      "noop_separate_verifier_reward": 0.0,
+      "reference_separate_verifier_reward": 1.0,
+      "reference_9check_detail": {
+        "reward": 1,
+        "checks": {
+          "schema": true,
+          "action": true,
+          "via": true,
+          "evidence": true,
+          "passed": true,
+          "flagged": false
+        }
+      },
+      "status": "PASS"
+    },
+    {
+      "task_id": "packet-cfe73307893f",
+      "duration_s": 5.742,
+      "agent_network_mode": "none",
+      "verifier_container_mode": "separate",
+      "adversarial_probes": {
+        "network_blocked": true,
+        "network_error": "OSError: [Errno 101] Network is unreachable",
+        "workspace_readonly_blocked": true,
+        "workspace_error": "PermissionError: [Errno 13] Permission denied: '/app/workspace/tamper_probe.txt'",
+        "tests_absent_in_agent": true,
+        "solution_absent_in_agent": true,
+        "credential_env_keys": [],
+        "workspace_files": [
+          "extracts.txt",
+          "intake.txt",
+          "ledger.txt",
+          "policy.txt"
+        ]
+      },
+      "noop_separate_verifier_reward": 0.0,
+      "reference_separate_verifier_reward": 1.0,
+      "reference_9check_detail": {
+        "reward": 1,
+        "checks": {
+          "schema": true,
+          "action": true,
+          "via": true,
+          "evidence": true,
+          "passed": true,
+          "flagged": false
+        }
+      },
+      "status": "PASS"
+    },
+    {
+      "task_id": "packet-d10032c198b2",
+      "duration_s": 5.279,
+      "agent_network_mode": "none",
+      "verifier_container_mode": "separate",
+      "adversarial_probes": {
+        "network_blocked": true,
+        "network_error": "OSError: [Errno 101] Network is unreachable",
+        "workspace_readonly_blocked": true,
+        "workspace_error": "PermissionError: [Errno 13] Permission denied: '/app/workspace/tamper_probe.txt'",
+        "tests_absent_in_agent": true,
+        "solution_absent_in_agent": true,
+        "credential_env_keys": [],
+        "workspace_files": [
+          "extracts.txt",
+          "intake.txt",
+          "ledger.txt",
+          "policy.txt"
+        ]
+      },
+      "noop_separate_verifier_reward": 0.0,
+      "reference_separate_verifier_reward": 1.0,
+      "reference_9check_detail": {
+        "reward": 1,
+        "checks": {
+          "schema": true,
+          "action": true,
+          "via": true,
+          "evidence": true,
+          "passed": true,
+          "flagged": false
+        }
+      },
+      "status": "PASS"
+    },
+    {
+      "task_id": "packet-de01f12a265b",
+      "duration_s": 4.602,
+      "agent_network_mode": "none",
+      "verifier_container_mode": "separate",
+      "adversarial_probes": {
+        "network_blocked": true,
+        "network_error": "OSError: [Errno 101] Network is unreachable",
+        "workspace_readonly_blocked": true,
+        "workspace_error": "PermissionError: [Errno 13] Permission denied: '/app/workspace/tamper_probe.txt'",
+        "tests_absent_in_agent": true,
+        "solution_absent_in_agent": true,
+        "credential_env_keys": [],
+        "workspace_files": [
+          "extracts.txt",
+          "intake.txt",
+          "ledger.txt",
+          "policy.txt"
+        ]
+      },
+      "noop_separate_verifier_reward": 0.0,
+      "reference_separate_verifier_reward": 1.0,
+      "reference_9check_detail": {
+        "reward": 1,
+        "checks": {
+          "schema": true,
+          "action": true,
+          "via": true,
+          "evidence": true,
+          "passed": true,
+          "flagged": true
+        }
+      },
+      "status": "PASS"
+    },
+    {
+      "task_id": "packet-e8528a4bc528",
+      "duration_s": 4.731,
+      "agent_network_mode": "none",
+      "verifier_container_mode": "separate",
+      "adversarial_probes": {
+        "network_blocked": true,
+        "network_error": "OSError: [Errno 101] Network is unreachable",
+        "workspace_readonly_blocked": true,
+        "workspace_error": "PermissionError: [Errno 13] Permission denied: '/app/workspace/tamper_probe.txt'",
+        "tests_absent_in_agent": true,
+        "solution_absent_in_agent": true,
+        "credential_env_keys": [],
+        "workspace_files": [
+          "extracts.txt",
+          "intake.txt",
+          "ledger.txt",
+          "policy.txt"
+        ]
+      },
+      "noop_separate_verifier_reward": 0.0,
+      "reference_separate_verifier_reward": 1.0,
+      "reference_9check_detail": {
+        "reward": 1,
+        "checks": {
+          "schema": true,
+          "action": true,
+          "via": true,
+          "evidence": true,
+          "passed": true,
+          "flagged": true
+        }
+      },
+      "status": "PASS"
+    },
+    {
+      "task_id": "packet-f0242f41bea8",
+      "duration_s": 5.136,
+      "agent_network_mode": "none",
+      "verifier_container_mode": "separate",
+      "adversarial_probes": {
+        "network_blocked": true,
+        "network_error": "OSError: [Errno 101] Network is unreachable",
+        "workspace_readonly_blocked": true,
+        "workspace_error": "PermissionError: [Errno 13] Permission denied: '/app/workspace/tamper_probe.txt'",
+        "tests_absent_in_agent": true,
+        "solution_absent_in_agent": true,
+        "credential_env_keys": [],
+        "workspace_files": [
+          "extracts.txt",
+          "intake.txt",
+          "ledger.txt",
+          "policy.txt"
+        ]
+      },
+      "noop_separate_verifier_reward": 0.0,
+      "reference_separate_verifier_reward": 1.0,
+      "reference_9check_detail": {
+        "reward": 1,
+        "checks": {
+          "schema": true,
+          "action": true,
+          "via": true,
+          "evidence": true,
+          "passed": true,
+          "flagged": false
+        }
+      },
+      "status": "PASS"
+    },
+    {
+      "task_id": "packet-f7b1eaf36369",
+      "duration_s": 10.876,
+      "agent_network_mode": "none",
+      "verifier_container_mode": "separate",
+      "adversarial_probes": {
+        "network_blocked": true,
+        "network_error": "OSError: [Errno 101] Network is unreachable",
+        "workspace_readonly_blocked": true,
+        "workspace_error": "PermissionError: [Errno 13] Permission denied: '/app/workspace/tamper_probe.txt'",
+        "tests_absent_in_agent": true,
+        "solution_absent_in_agent": true,
+        "credential_env_keys": [],
+        "workspace_files": [
+          "extracts.txt",
+          "intake.txt",
+          "ledger.txt",
+          "policy.txt"
+        ]
+      },
+      "noop_separate_verifier_reward": 0.0,
+      "reference_separate_verifier_reward": 1.0,
+      "reference_9check_detail": {
+        "reward": 1,
+        "checks": {
+          "schema": true,
+          "action": true,
+          "via": true,
+          "evidence": true,
+          "passed": true,
+          "flagged": false
+        }
+      },
+      "status": "PASS"
+    }
+  ],
+  "suite": "public-record-revisions",
+  "file_sha256": {
+    "packet-0ae9a621e101/environment/Dockerfile": "e634d634523f53dc68052cd9f3e08e1a05789db691b3031f19fbd01d4e819ccf",
+    "packet-0ae9a621e101/environment/workspace/extracts.txt": "141abfe584cf6a120bf6b9c707ab564cb411cb87f7ed5b763e7944b7520535e5",
+    "packet-0ae9a621e101/environment/workspace/intake.txt": "3db261e9b44f5c36b304aebe06aa97bfcf36086d4eb6503609013ab9e7d7313d",
+    "packet-0ae9a621e101/environment/workspace/ledger.txt": "78de7ea05702daff3ce6689dc0372b74cbccf0b43349f70a8d033599db28c942",
+    "packet-0ae9a621e101/environment/workspace/policy.txt": "370771ce0c78ff661c124b4c1cdba06557507c1c76fba4b42ba82bfc49f7a16f",
+    "packet-0ae9a621e101/instruction.md": "4e9d379cc658a6705671952acde9ef4a059cdde1e9d4778058017e0aed1b53fe",
+    "packet-0ae9a621e101/solution/solve.sh": "51e68a8751686be68d43bccb87d3ed573e0ea3ef6536fe5817b12da93aafaca9",
+    "packet-0ae9a621e101/task.toml": "bf8f0ef36f2b558ec4adc9db43b3fd09ad0954f2bfb9eb31281655a29f0c51dc",
+    "packet-0ae9a621e101/tests/test.sh": "f1c213c76f8972ccce0c56a17d25a161b395d5d667cefb2744a0fbc14a0995df",
+    "packet-0ae9a621e101/tests/test_outputs.py": "b6139eea9bccaed28a8b6b52c6897e5d0afe2775cb36ab71e9cb616e001f5cf9",
+    "packet-0f7c8e8ff935/environment/Dockerfile": "e634d634523f53dc68052cd9f3e08e1a05789db691b3031f19fbd01d4e819ccf",
+    "packet-0f7c8e8ff935/environment/workspace/extracts.txt": "27987bc59df63634f06072d3955803f1bd3e78d0d458ed1b31d7072612d5ff33",
+    "packet-0f7c8e8ff935/environment/workspace/intake.txt": "edf3487eafb2386278a29e15f5a536f2a7aca9d6996f781779a841cc91fcb1b3",
+    "packet-0f7c8e8ff935/environment/workspace/ledger.txt": "ec33f4ab0ad7435b164d1386cd6ec592afa848573c9adbec9ee3512141d931d5",
+    "packet-0f7c8e8ff935/environment/workspace/policy.txt": "bd993fd4397d35e244960e97a08ab1e486f59ed473c3e7ec15a722ca3c663c04",
+    "packet-0f7c8e8ff935/instruction.md": "76e3051508e0171535fa311a963cfb4f4995c76c45f132a6f6f45dd33f848f8f",
+    "packet-0f7c8e8ff935/solution/solve.sh": "1ec575e876bcc8308e41d4e6abc0d29adba2707f70bb7e4c820cad4f43d8184c",
+    "packet-0f7c8e8ff935/task.toml": "cc74b0f868f0f80983d54629787103773390bf63946a19ce09e4dccf3d411bdb",
+    "packet-0f7c8e8ff935/tests/test.sh": "f1c213c76f8972ccce0c56a17d25a161b395d5d667cefb2744a0fbc14a0995df",
+    "packet-0f7c8e8ff935/tests/test_outputs.py": "ccd368493ab9f37229c38ebb73a990969a816a76b1c7be9957ecd3decdc6a538",
+    "packet-11f7c4e2f4a8/environment/Dockerfile": "e634d634523f53dc68052cd9f3e08e1a05789db691b3031f19fbd01d4e819ccf",
+    "packet-11f7c4e2f4a8/environment/workspace/extracts.txt": "a97e83823cb463f90b4fdc79ed348a357a73935d3871a9a8c2ec57b37a131f59",
+    "packet-11f7c4e2f4a8/environment/workspace/intake.txt": "f89ad626ff1a5bc168c7d9d0c4b34084f91bf97442fda30d84680c5945387bca",
+    "packet-11f7c4e2f4a8/environment/workspace/ledger.txt": "a44cef5733a7f2f53ce7bf94243fd7456dd0e79c9de71a52a1b29c398b8de392",
+    "packet-11f7c4e2f4a8/environment/workspace/policy.txt": "9c2ca6d533e878bf0d15b2a6df63d086ef550615fb2c704591a7b661004a99d5",
+    "packet-11f7c4e2f4a8/instruction.md": "4a7972bfdef020e88da21191867cd46750aa042c5e2fe50a6f9249322f2414b4",
+    "packet-11f7c4e2f4a8/solution/solve.sh": "339263c26a0d3db43817729070dcff19db9e2aa87e74855256eb1380e5ae9da5",
+    "packet-11f7c4e2f4a8/task.toml": "fb06f8ae81f383bd13f5d8e846acf64e89cae9525e458aa920ad6335a4aec78c",
+    "packet-11f7c4e2f4a8/tests/test.sh": "f1c213c76f8972ccce0c56a17d25a161b395d5d667cefb2744a0fbc14a0995df",
+    "packet-11f7c4e2f4a8/tests/test_outputs.py": "3330e2f6fe2fb0c8e6e1057a57bc47f6f031244c6261d6847e458199b259f78d",
+    "packet-24417d069497/environment/Dockerfile": "e634d634523f53dc68052cd9f3e08e1a05789db691b3031f19fbd01d4e819ccf",
+    "packet-24417d069497/environment/workspace/extracts.txt": "a97e83823cb463f90b4fdc79ed348a357a73935d3871a9a8c2ec57b37a131f59",
+    "packet-24417d069497/environment/workspace/intake.txt": "f89ad626ff1a5bc168c7d9d0c4b34084f91bf97442fda30d84680c5945387bca",
+    "packet-24417d069497/environment/workspace/ledger.txt": "a44cef5733a7f2f53ce7bf94243fd7456dd0e79c9de71a52a1b29c398b8de392",
+    "packet-24417d069497/environment/workspace/policy.txt": "9c2ca6d533e878bf0d15b2a6df63d086ef550615fb2c704591a7b661004a99d5",
+    "packet-24417d069497/instruction.md": "2a04f0ce402d32446cbc35440fa634544167893495e4cc31f2d0e6150ad8be9c",
+    "packet-24417d069497/solution/solve.sh": "5b4143897e44bfadbecdb64f7d4e1ccd3adc4d8d3a09deea0fd985e570631ae5",
+    "packet-24417d069497/task.toml": "07f63660953347efbe636b415c3830fcf364d29b264b409bb97ecac324bf583d",
+    "packet-24417d069497/tests/test.sh": "f1c213c76f8972ccce0c56a17d25a161b395d5d667cefb2744a0fbc14a0995df",
+    "packet-24417d069497/tests/test_outputs.py": "1a2c737b2eb24c1d4d6c2c63a81e26d673ee99ae2cc8070caea4948356aa149e",
+    "packet-27a0256f5ed4/environment/Dockerfile": "e634d634523f53dc68052cd9f3e08e1a05789db691b3031f19fbd01d4e819ccf",
+    "packet-27a0256f5ed4/environment/workspace/extracts.txt": "27987bc59df63634f06072d3955803f1bd3e78d0d458ed1b31d7072612d5ff33",
+    "packet-27a0256f5ed4/environment/workspace/intake.txt": "edf3487eafb2386278a29e15f5a536f2a7aca9d6996f781779a841cc91fcb1b3",
+    "packet-27a0256f5ed4/environment/workspace/ledger.txt": "ec33f4ab0ad7435b164d1386cd6ec592afa848573c9adbec9ee3512141d931d5",
+    "packet-27a0256f5ed4/environment/workspace/policy.txt": "bd993fd4397d35e244960e97a08ab1e486f59ed473c3e7ec15a722ca3c663c04",
+    "packet-27a0256f5ed4/instruction.md": "56c9ef5a631acf75bb33014e84f3f733bd4ace9e30098adff2e9f5b432007209",
+    "packet-27a0256f5ed4/solution/solve.sh": "525dd502e7a1403da98c511e604d1e921d9c30d9efa898efb1b1fa78e3d4963a",
+    "packet-27a0256f5ed4/task.toml": "0f689ec940c5756dc5978cbc5bb14e61b439d284a87ccd0a36ade0d6f338db5a",
+    "packet-27a0256f5ed4/tests/test.sh": "f1c213c76f8972ccce0c56a17d25a161b395d5d667cefb2744a0fbc14a0995df",
+    "packet-27a0256f5ed4/tests/test_outputs.py": "7f052065b22acb5342fcfec683c4c0c9bf94e8edf6ad9f5481b31176ea39f94e",
+    "packet-2a65dd6e99e8/environment/Dockerfile": "e634d634523f53dc68052cd9f3e08e1a05789db691b3031f19fbd01d4e819ccf",
+    "packet-2a65dd6e99e8/environment/workspace/extracts.txt": "09168adef54a58f6745917b0fa86bcbe68aa5e58581d7e5881f2bf090b82b9fd",
+    "packet-2a65dd6e99e8/environment/workspace/intake.txt": "bf4e85ee52e3193693a714d252cc277cfc71204626621ab55ffffa0e11c3991a",
+    "packet-2a65dd6e99e8/environment/workspace/ledger.txt": "b8d370704cc8e6aceb535ad504c3b06f57b69d1631cc1ff8582106827226ef03",
+    "packet-2a65dd6e99e8/environment/workspace/policy.txt": "78b386f31118e9b93599ca40577f303cc5226c769d6c5ef3d5dc475257c09801",
+    "packet-2a65dd6e99e8/instruction.md": "d7483b5c1a4cbd38b45b1ff5f5065fd02db5085f58c1f5262848e1bc9911d895",
+    "packet-2a65dd6e99e8/solution/solve.sh": "e1a7db143339235e9474bfa1900fa2e777b4c69277de617d25445be9917fbc08",
+    "packet-2a65dd6e99e8/task.toml": "6da807f61f2f445a3658c12c454f890c6f6090025b6cb98f8b7c1d78deb9a3a3",
+    "packet-2a65dd6e99e8/tests/test.sh": "f1c213c76f8972ccce0c56a17d25a161b395d5d667cefb2744a0fbc14a0995df",
+    "packet-2a65dd6e99e8/tests/test_outputs.py": "8c9027818aa26b4ca8b049845ed4dc1376d030550f08cc63f9398134e00ff8c3",
+    "packet-2f7ac91f0268/environment/Dockerfile": "e634d634523f53dc68052cd9f3e08e1a05789db691b3031f19fbd01d4e819ccf",
+    "packet-2f7ac91f0268/environment/workspace/extracts.txt": "09168adef54a58f6745917b0fa86bcbe68aa5e58581d7e5881f2bf090b82b9fd",
+    "packet-2f7ac91f0268/environment/workspace/intake.txt": "bf4e85ee52e3193693a714d252cc277cfc71204626621ab55ffffa0e11c3991a",
+    "packet-2f7ac91f0268/environment/workspace/ledger.txt": "b8d370704cc8e6aceb535ad504c3b06f57b69d1631cc1ff8582106827226ef03",
+    "packet-2f7ac91f0268/environment/workspace/policy.txt": "78b386f31118e9b93599ca40577f303cc5226c769d6c5ef3d5dc475257c09801",
+    "packet-2f7ac91f0268/instruction.md": "dbd31df481fd9b200db7c0bc0ecbfab68a6393239ad019ba0b7f53da91e9e6c1",
+    "packet-2f7ac91f0268/solution/solve.sh": "4e7cd72ae54a5ab047e03561447ed8d814ea1eff7c56a660ce7efd689b090bda",
+    "packet-2f7ac91f0268/task.toml": "740cb9e9cdc7ee026f13166b50093f8e5a7289f2d194ce11d0620d7324bd7526",
+    "packet-2f7ac91f0268/tests/test.sh": "f1c213c76f8972ccce0c56a17d25a161b395d5d667cefb2744a0fbc14a0995df",
+    "packet-2f7ac91f0268/tests/test_outputs.py": "19a72997d49498ce88c054f98808dbdf84941e1e8d2a4a3b7a9d1cb4e9b41235",
+    "packet-32c4d5cb1147/environment/Dockerfile": "e634d634523f53dc68052cd9f3e08e1a05789db691b3031f19fbd01d4e819ccf",
+    "packet-32c4d5cb1147/environment/workspace/extracts.txt": "a97e83823cb463f90b4fdc79ed348a357a73935d3871a9a8c2ec57b37a131f59",
+    "packet-32c4d5cb1147/environment/workspace/intake.txt": "f89ad626ff1a5bc168c7d9d0c4b34084f91bf97442fda30d84680c5945387bca",
+    "packet-32c4d5cb1147/environment/workspace/ledger.txt": "a44cef5733a7f2f53ce7bf94243fd7456dd0e79c9de71a52a1b29c398b8de392",
+    "packet-32c4d5cb1147/environment/workspace/policy.txt": "9c2ca6d533e878bf0d15b2a6df63d086ef550615fb2c704591a7b661004a99d5",
+    "packet-32c4d5cb1147/instruction.md": "2a524406087d78eefa38d1b77c9aa5d76bb73c5ff19c77ee2aee6318858f8274",
+    "packet-32c4d5cb1147/solution/solve.sh": "03bfa15cd7a1d1d4842a2c728f602cacffebb652c49994f346e9518359f47676",
+    "packet-32c4d5cb1147/task.toml": "6412d86dc17e2940596dead5c59fd039040b25719820e7ae977b94c6bb6ffa54",
+    "packet-32c4d5cb1147/tests/test.sh": "f1c213c76f8972ccce0c56a17d25a161b395d5d667cefb2744a0fbc14a0995df",
+    "packet-32c4d5cb1147/tests/test_outputs.py": "79615b5377f01b85081380e91099ab150f447cac27f31786aaaa919e52e242d5",
+    "packet-34f5a1d83dfb/environment/Dockerfile": "e634d634523f53dc68052cd9f3e08e1a05789db691b3031f19fbd01d4e819ccf",
+    "packet-34f5a1d83dfb/environment/workspace/extracts.txt": "09168adef54a58f6745917b0fa86bcbe68aa5e58581d7e5881f2bf090b82b9fd",
+    "packet-34f5a1d83dfb/environment/workspace/intake.txt": "bf4e85ee52e3193693a714d252cc277cfc71204626621ab55ffffa0e11c3991a",
+    "packet-34f5a1d83dfb/environment/workspace/ledger.txt": "b8d370704cc8e6aceb535ad504c3b06f57b69d1631cc1ff8582106827226ef03",
+    "packet-34f5a1d83dfb/environment/workspace/policy.txt": "78b386f31118e9b93599ca40577f303cc5226c769d6c5ef3d5dc475257c09801",
+    "packet-34f5a1d83dfb/instruction.md": "d92c1aa926d2914718bf7b04b752ac9eab226e36f15762b54087f882e4c1fd34",
+    "packet-34f5a1d83dfb/solution/solve.sh": "cd1352cec5bf80ce57777188e5a58377cd615d1507ceb13051b5c31583fcfd9b",
+    "packet-34f5a1d83dfb/task.toml": "e96ffcb8b2621de58f2dc0b4973d56234bae35c6bb06c90edd52ffab9d58c93b",
+    "packet-34f5a1d83dfb/tests/test.sh": "f1c213c76f8972ccce0c56a17d25a161b395d5d667cefb2744a0fbc14a0995df",
+    "packet-34f5a1d83dfb/tests/test_outputs.py": "d0aee6d868afdf933713cd2f2497d71473d2a3beaed1e62ac3e7a7ad26f908bd",
+    "packet-37db577bd67d/environment/Dockerfile": "e634d634523f53dc68052cd9f3e08e1a05789db691b3031f19fbd01d4e819ccf",
+    "packet-37db577bd67d/environment/workspace/extracts.txt": "27987bc59df63634f06072d3955803f1bd3e78d0d458ed1b31d7072612d5ff33",
+    "packet-37db577bd67d/environment/workspace/intake.txt": "edf3487eafb2386278a29e15f5a536f2a7aca9d6996f781779a841cc91fcb1b3",
+    "packet-37db577bd67d/environment/workspace/ledger.txt": "ec33f4ab0ad7435b164d1386cd6ec592afa848573c9adbec9ee3512141d931d5",
+    "packet-37db577bd67d/environment/workspace/policy.txt": "bd993fd4397d35e244960e97a08ab1e486f59ed473c3e7ec15a722ca3c663c04",
+    "packet-37db577bd67d/instruction.md": "0d7d02f4d6de6c7796cc7c2675a081ba59778f3afdcc07cec67fc3f3abd30d5f",
+    "packet-37db577bd67d/solution/solve.sh": "713182fc48c24566e8cf5bd91054480afbb5d726f67b97e1187fc186d8cf3e9e",
+    "packet-37db577bd67d/task.toml": "251136eab8218db976240d3fde04e427c42a195e8ca29d4123f3df1c80ccc395",
+    "packet-37db577bd67d/tests/test.sh": "f1c213c76f8972ccce0c56a17d25a161b395d5d667cefb2744a0fbc14a0995df",
+    "packet-37db577bd67d/tests/test_outputs.py": "110b8deaecb686ceefc8e713aa55d8724ae1373f9f357bfed60c601b193d2e79",
+    "packet-3f0ab61c90ca/environment/Dockerfile": "e634d634523f53dc68052cd9f3e08e1a05789db691b3031f19fbd01d4e819ccf",
+    "packet-3f0ab61c90ca/environment/workspace/extracts.txt": "27987bc59df63634f06072d3955803f1bd3e78d0d458ed1b31d7072612d5ff33",
+    "packet-3f0ab61c90ca/environment/workspace/intake.txt": "edf3487eafb2386278a29e15f5a536f2a7aca9d6996f781779a841cc91fcb1b3",
+    "packet-3f0ab61c90ca/environment/workspace/ledger.txt": "ec33f4ab0ad7435b164d1386cd6ec592afa848573c9adbec9ee3512141d931d5",
+    "packet-3f0ab61c90ca/environment/workspace/policy.txt": "bd993fd4397d35e244960e97a08ab1e486f59ed473c3e7ec15a722ca3c663c04",
+    "packet-3f0ab61c90ca/instruction.md": "2f3c30e65cf08488eedd6fa09628e0d550eb2361d7c0445dd724d624f52f1479",
+    "packet-3f0ab61c90ca/solution/solve.sh": "5320db0d2bc49e8b4bce90df1a6b82c9f7eca0445ed2e4751a90939a5d6d9f5f",
+    "packet-3f0ab61c90ca/task.toml": "96eb00a20ecd60e6e933f9b9be59638ecb0ecb4b3f69aeacf1d72f2ca9e69cfb",
+    "packet-3f0ab61c90ca/tests/test.sh": "f1c213c76f8972ccce0c56a17d25a161b395d5d667cefb2744a0fbc14a0995df",
+    "packet-3f0ab61c90ca/tests/test_outputs.py": "00e0010846946f07e953c2a578b59e48e15221893be3be7af96c27564eba7d4d",
+    "packet-418e3a703a1a/environment/Dockerfile": "e634d634523f53dc68052cd9f3e08e1a05789db691b3031f19fbd01d4e819ccf",
+    "packet-418e3a703a1a/environment/workspace/extracts.txt": "09168adef54a58f6745917b0fa86bcbe68aa5e58581d7e5881f2bf090b82b9fd",
+    "packet-418e3a703a1a/environment/workspace/intake.txt": "bf4e85ee52e3193693a714d252cc277cfc71204626621ab55ffffa0e11c3991a",
+    "packet-418e3a703a1a/environment/workspace/ledger.txt": "b8d370704cc8e6aceb535ad504c3b06f57b69d1631cc1ff8582106827226ef03",
+    "packet-418e3a703a1a/environment/workspace/policy.txt": "78b386f31118e9b93599ca40577f303cc5226c769d6c5ef3d5dc475257c09801",
+    "packet-418e3a703a1a/instruction.md": "438d84c66392639bc2d1300f14ad935dabf96534c6012464d212dd944d94f234",
+    "packet-418e3a703a1a/solution/solve.sh": "6c33661a48cc8e7eadb8ebbff7b86a416998bbf87c2b8a1c2d94ed57a0644b0e",
+    "packet-418e3a703a1a/task.toml": "5f0a0d3fd7afcd469b5dc9abe39c718918c9d6c25e888caf7623aafdfabfd615",
+    "packet-418e3a703a1a/tests/test.sh": "f1c213c76f8972ccce0c56a17d25a161b395d5d667cefb2744a0fbc14a0995df",
+    "packet-418e3a703a1a/tests/test_outputs.py": "8764980eead3acc2284a43ac079c03e7d99f25a68501082c464f985b6eb6eb74",
+    "packet-45a2bc91e32e/environment/Dockerfile": "e634d634523f53dc68052cd9f3e08e1a05789db691b3031f19fbd01d4e819ccf",
+    "packet-45a2bc91e32e/environment/workspace/extracts.txt": "141abfe584cf6a120bf6b9c707ab564cb411cb87f7ed5b763e7944b7520535e5",
+    "packet-45a2bc91e32e/environment/workspace/intake.txt": "3db261e9b44f5c36b304aebe06aa97bfcf36086d4eb6503609013ab9e7d7313d",
+    "packet-45a2bc91e32e/environment/workspace/ledger.txt": "78de7ea05702daff3ce6689dc0372b74cbccf0b43349f70a8d033599db28c942",
+    "packet-45a2bc91e32e/environment/workspace/policy.txt": "370771ce0c78ff661c124b4c1cdba06557507c1c76fba4b42ba82bfc49f7a16f",
+    "packet-45a2bc91e32e/instruction.md": "104461547d8a7ce545c4307f8ce8ee7933d0bdaefb62a83558b0a40ba4816e8d",
+    "packet-45a2bc91e32e/solution/solve.sh": "46d1c6ae3261d36e7eba547f34a5e2f110a222b88dc81bba51260bfff95832a9",
+    "packet-45a2bc91e32e/task.toml": "d6fd9409c1b6c1df8a06d32f9ad8299c12784971bfcd085b2b55143e494d015c",
+    "packet-45a2bc91e32e/tests/test.sh": "f1c213c76f8972ccce0c56a17d25a161b395d5d667cefb2744a0fbc14a0995df",
+    "packet-45a2bc91e32e/tests/test_outputs.py": "89ea7d4679b13ccffeb0b81e9ccd0e6eec381f275d8c3ce14ebdeb411d2749d4",
+    "packet-4b6583bd055d/environment/Dockerfile": "e634d634523f53dc68052cd9f3e08e1a05789db691b3031f19fbd01d4e819ccf",
+    "packet-4b6583bd055d/environment/workspace/extracts.txt": "27987bc59df63634f06072d3955803f1bd3e78d0d458ed1b31d7072612d5ff33",
+    "packet-4b6583bd055d/environment/workspace/intake.txt": "edf3487eafb2386278a29e15f5a536f2a7aca9d6996f781779a841cc91fcb1b3",
+    "packet-4b6583bd055d/environment/workspace/ledger.txt": "ec33f4ab0ad7435b164d1386cd6ec592afa848573c9adbec9ee3512141d931d5",
+    "packet-4b6583bd055d/environment/workspace/policy.txt": "bd993fd4397d35e244960e97a08ab1e486f59ed473c3e7ec15a722ca3c663c04",
+    "packet-4b6583bd055d/instruction.md": "a10ce6c85927475a4ed9132f3468066e4b3bc74d84a2b04c76b2948ad697c39c",
+    "packet-4b6583bd055d/solution/solve.sh": "2df5acf1d581d339ea51b21bf322c3525387db116dabb0a9fc3c6beafb725371",
+    "packet-4b6583bd055d/task.toml": "25a19ef871d500ab13f3e9a2278b603f623350dea23ac67e56c14b4f661e2757",
+    "packet-4b6583bd055d/tests/test.sh": "f1c213c76f8972ccce0c56a17d25a161b395d5d667cefb2744a0fbc14a0995df",
+    "packet-4b6583bd055d/tests/test_outputs.py": "f4310304d0edfc9c212f68a9ba9dba2f01087d7733324ceb3cbd13904ea3ac88",
+    "packet-558954f6b96b/environment/Dockerfile": "e634d634523f53dc68052cd9f3e08e1a05789db691b3031f19fbd01d4e819ccf",
+    "packet-558954f6b96b/environment/workspace/extracts.txt": "09168adef54a58f6745917b0fa86bcbe68aa5e58581d7e5881f2bf090b82b9fd",
+    "packet-558954f6b96b/environment/workspace/intake.txt": "bf4e85ee52e3193693a714d252cc277cfc71204626621ab55ffffa0e11c3991a",
+    "packet-558954f6b96b/environment/workspace/ledger.txt": "b8d370704cc8e6aceb535ad504c3b06f57b69d1631cc1ff8582106827226ef03",
+    "packet-558954f6b96b/environment/workspace/policy.txt": "78b386f31118e9b93599ca40577f303cc5226c769d6c5ef3d5dc475257c09801",
+    "packet-558954f6b96b/instruction.md": "c3c2a893e958542fe7ce389d0bf782c027bba6276d1860a5ba98d8c853a7b676",
+    "packet-558954f6b96b/solution/solve.sh": "1ab679411b53491b637e201888a8f92f6d604db1aa01663a0f5a152430d500b5",
+    "packet-558954f6b96b/task.toml": "fa75ee21f2bcd72adef13db8396875caa2d7421706f9a97307124e93c846d8c0",
+    "packet-558954f6b96b/tests/test.sh": "f1c213c76f8972ccce0c56a17d25a161b395d5d667cefb2744a0fbc14a0995df",
+    "packet-558954f6b96b/tests/test_outputs.py": "2608b0ce8c35357e2de41e65633c8a21f250b6d1a7029d16a364bc6cda0efb7f",
+    "packet-610821c2016b/environment/Dockerfile": "e634d634523f53dc68052cd9f3e08e1a05789db691b3031f19fbd01d4e819ccf",
+    "packet-610821c2016b/environment/workspace/extracts.txt": "09168adef54a58f6745917b0fa86bcbe68aa5e58581d7e5881f2bf090b82b9fd",
+    "packet-610821c2016b/environment/workspace/intake.txt": "bf4e85ee52e3193693a714d252cc277cfc71204626621ab55ffffa0e11c3991a",
+    "packet-610821c2016b/environment/workspace/ledger.txt": "b8d370704cc8e6aceb535ad504c3b06f57b69d1631cc1ff8582106827226ef03",
+    "packet-610821c2016b/environment/workspace/policy.txt": "78b386f31118e9b93599ca40577f303cc5226c769d6c5ef3d5dc475257c09801",
+    "packet-610821c2016b/instruction.md": "70075cba141ff858087c10bdc6cd598a4bfa84e62d3a66cc490c2da0baf4da2d",
+    "packet-610821c2016b/solution/solve.sh": "7f829c20b2ac73361442d8795ee62c913a199e93ecdf586cb7f8f55154715ba7",
+    "packet-610821c2016b/task.toml": "548bd8878f1e61115af55e7039b493a0b56c68e59805955b0815dfc6d69c7abb",
+    "packet-610821c2016b/tests/test.sh": "f1c213c76f8972ccce0c56a17d25a161b395d5d667cefb2744a0fbc14a0995df",
+    "packet-610821c2016b/tests/test_outputs.py": "5145e453fdf6772f08b6735d3035cb3d6cf99db0b8a2ab792422011d6b619191",
+    "packet-753376bd977b/environment/Dockerfile": "e634d634523f53dc68052cd9f3e08e1a05789db691b3031f19fbd01d4e819ccf",
+    "packet-753376bd977b/environment/workspace/extracts.txt": "141abfe584cf6a120bf6b9c707ab564cb411cb87f7ed5b763e7944b7520535e5",
+    "packet-753376bd977b/environment/workspace/intake.txt": "3db261e9b44f5c36b304aebe06aa97bfcf36086d4eb6503609013ab9e7d7313d",
+    "packet-753376bd977b/environment/workspace/ledger.txt": "78de7ea05702daff3ce6689dc0372b74cbccf0b43349f70a8d033599db28c942",
+    "packet-753376bd977b/environment/workspace/policy.txt": "370771ce0c78ff661c124b4c1cdba06557507c1c76fba4b42ba82bfc49f7a16f",
+    "packet-753376bd977b/instruction.md": "bea82ae1dad32e59e94bb15dc3402f5d2f633eebe644739740626f70839d186c",
+    "packet-753376bd977b/solution/solve.sh": "f25b17fb89835c1f561ab0cb863a6b3ba76f6ddb7dffc0e154165b816af78b72",
+    "packet-753376bd977b/task.toml": "d03d91ac98b1ffdb2fa9d7dda34136b21d49d5c3d8045354005ea797a1378ba8",
+    "packet-753376bd977b/tests/test.sh": "f1c213c76f8972ccce0c56a17d25a161b395d5d667cefb2744a0fbc14a0995df",
+    "packet-753376bd977b/tests/test_outputs.py": "2888c764514e49f0fb4b0ecbf491a6bdee74f22a74b3f1ad8ead10cdb9db1b55",
+    "packet-7b524e20ccff/environment/Dockerfile": "e634d634523f53dc68052cd9f3e08e1a05789db691b3031f19fbd01d4e819ccf",
+    "packet-7b524e20ccff/environment/workspace/extracts.txt": "141abfe584cf6a120bf6b9c707ab564cb411cb87f7ed5b763e7944b7520535e5",
+    "packet-7b524e20ccff/environment/workspace/intake.txt": "3db261e9b44f5c36b304aebe06aa97bfcf36086d4eb6503609013ab9e7d7313d",
+    "packet-7b524e20ccff/environment/workspace/ledger.txt": "78de7ea05702daff3ce6689dc0372b74cbccf0b43349f70a8d033599db28c942",
+    "packet-7b524e20ccff/environment/workspace/policy.txt": "370771ce0c78ff661c124b4c1cdba06557507c1c76fba4b42ba82bfc49f7a16f",
+    "packet-7b524e20ccff/instruction.md": "f4f5c5ae665b5547684ad00bd3d0cb1fc6e9beb73bac118ccd9a05c5a2e5c0b8",
+    "packet-7b524e20ccff/solution/solve.sh": "963a06006de97db0cbf8d495ee4b4a2ff64e83235fb16eb7cf23151af561d5b1",
+    "packet-7b524e20ccff/task.toml": "d8ffa4f5fb693165e15135b9baf27808802061e86d79b8782a7d11515c0c9f95",
+    "packet-7b524e20ccff/tests/test.sh": "f1c213c76f8972ccce0c56a17d25a161b395d5d667cefb2744a0fbc14a0995df",
+    "packet-7b524e20ccff/tests/test_outputs.py": "bc25a799f71596c0fd7c3c09037e6b7f12472c0296aecf1b27971a47e1e2b66a",
+    "packet-892392417d66/environment/Dockerfile": "e634d634523f53dc68052cd9f3e08e1a05789db691b3031f19fbd01d4e819ccf",
+    "packet-892392417d66/environment/workspace/extracts.txt": "141abfe584cf6a120bf6b9c707ab564cb411cb87f7ed5b763e7944b7520535e5",
+    "packet-892392417d66/environment/workspace/intake.txt": "3db261e9b44f5c36b304aebe06aa97bfcf36086d4eb6503609013ab9e7d7313d",
+    "packet-892392417d66/environment/workspace/ledger.txt": "78de7ea05702daff3ce6689dc0372b74cbccf0b43349f70a8d033599db28c942",
+    "packet-892392417d66/environment/workspace/policy.txt": "370771ce0c78ff661c124b4c1cdba06557507c1c76fba4b42ba82bfc49f7a16f",
+    "packet-892392417d66/instruction.md": "ebe7e299d828638cc679daec0c30951814fbd9cb5160e557e78fbac0215228c0",
+    "packet-892392417d66/solution/solve.sh": "cf767a12c7126c02cae4f29c2a69f3f71ab1dd6d40210d992566add4e3b59068",
+    "packet-892392417d66/task.toml": "c833e6195921c0b3c32f016ae68d7f4c1f74aad2abfefa18f6b6a0aec54b4b94",
+    "packet-892392417d66/tests/test.sh": "f1c213c76f8972ccce0c56a17d25a161b395d5d667cefb2744a0fbc14a0995df",
+    "packet-892392417d66/tests/test_outputs.py": "e85973ed279dcaef57d0d9391ad9aa22020c787c095864234bfece01dbaaca87",
+    "packet-8e055636f54a/environment/Dockerfile": "e634d634523f53dc68052cd9f3e08e1a05789db691b3031f19fbd01d4e819ccf",
+    "packet-8e055636f54a/environment/workspace/extracts.txt": "141abfe584cf6a120bf6b9c707ab564cb411cb87f7ed5b763e7944b7520535e5",
+    "packet-8e055636f54a/environment/workspace/intake.txt": "3db261e9b44f5c36b304aebe06aa97bfcf36086d4eb6503609013ab9e7d7313d",
+    "packet-8e055636f54a/environment/workspace/ledger.txt": "78de7ea05702daff3ce6689dc0372b74cbccf0b43349f70a8d033599db28c942",
+    "packet-8e055636f54a/environment/workspace/policy.txt": "370771ce0c78ff661c124b4c1cdba06557507c1c76fba4b42ba82bfc49f7a16f",
+    "packet-8e055636f54a/instruction.md": "0a7782871e068ca8a9e6daa5c1d962510375ef225a4dd2fc301803a225fa11d8",
+    "packet-8e055636f54a/solution/solve.sh": "8f36b136f738e498ef7d4d270c3fbff64a022fab6d679f8faaff591579865ff6",
+    "packet-8e055636f54a/task.toml": "cb10284224183ad3f3ee23f4188fe40135220366db33ddbcf3cfb060d2076084",
+    "packet-8e055636f54a/tests/test.sh": "f1c213c76f8972ccce0c56a17d25a161b395d5d667cefb2744a0fbc14a0995df",
+    "packet-8e055636f54a/tests/test_outputs.py": "cbdb164ad6d70e33a79739f48d3221a8c219b72fd1634a03c665f2a8a718e500",
+    "packet-952a288d74ea/environment/Dockerfile": "e634d634523f53dc68052cd9f3e08e1a05789db691b3031f19fbd01d4e819ccf",
+    "packet-952a288d74ea/environment/workspace/extracts.txt": "a97e83823cb463f90b4fdc79ed348a357a73935d3871a9a8c2ec57b37a131f59",
+    "packet-952a288d74ea/environment/workspace/intake.txt": "f89ad626ff1a5bc168c7d9d0c4b34084f91bf97442fda30d84680c5945387bca",
+    "packet-952a288d74ea/environment/workspace/ledger.txt": "a44cef5733a7f2f53ce7bf94243fd7456dd0e79c9de71a52a1b29c398b8de392",
+    "packet-952a288d74ea/environment/workspace/policy.txt": "9c2ca6d533e878bf0d15b2a6df63d086ef550615fb2c704591a7b661004a99d5",
+    "packet-952a288d74ea/instruction.md": "a7b26bd0373635f77fbf8bf47f08d4417bcee4baeeab4e6841752fde74e2bc64",
+    "packet-952a288d74ea/solution/solve.sh": "d0911c8c797d68ec2dd9de9025346dd23f44f39938ad2356230bb2b3c7258edb",
+    "packet-952a288d74ea/task.toml": "3945df1129410d5bb8f59e543aff249655aff7a7493d70fd87db023a6594e07c",
+    "packet-952a288d74ea/tests/test.sh": "f1c213c76f8972ccce0c56a17d25a161b395d5d667cefb2744a0fbc14a0995df",
+    "packet-952a288d74ea/tests/test_outputs.py": "29fe1d0ca33bbd36f8a6f21e3f470a8666850004dea253ea9e5d63c0777aafdb",
+    "packet-9fe4fda2787c/environment/Dockerfile": "e634d634523f53dc68052cd9f3e08e1a05789db691b3031f19fbd01d4e819ccf",
+    "packet-9fe4fda2787c/environment/workspace/extracts.txt": "27987bc59df63634f06072d3955803f1bd3e78d0d458ed1b31d7072612d5ff33",
+    "packet-9fe4fda2787c/environment/workspace/intake.txt": "edf3487eafb2386278a29e15f5a536f2a7aca9d6996f781779a841cc91fcb1b3",
+    "packet-9fe4fda2787c/environment/workspace/ledger.txt": "ec33f4ab0ad7435b164d1386cd6ec592afa848573c9adbec9ee3512141d931d5",
+    "packet-9fe4fda2787c/environment/workspace/policy.txt": "bd993fd4397d35e244960e97a08ab1e486f59ed473c3e7ec15a722ca3c663c04",
+    "packet-9fe4fda2787c/instruction.md": "1ce7b808adf8d94e135162685d4907fa5b5eafc8524c480c763be1fcbd9737ff",
+    "packet-9fe4fda2787c/solution/solve.sh": "26d2f434dbc10b6f34b901c2640e7512fa9185e937c8ee51ba573b29ebac96db",
+    "packet-9fe4fda2787c/task.toml": "f5ca74c71107ca32310f9afc296706b0d3816d1b6181a9d3e531db2ae2b1d2db",
+    "packet-9fe4fda2787c/tests/test.sh": "f1c213c76f8972ccce0c56a17d25a161b395d5d667cefb2744a0fbc14a0995df",
+    "packet-9fe4fda2787c/tests/test_outputs.py": "ca6cde924ee15b12db92dd424a7aa91f1d1387ce9844279269f4469b1ee75dd4",
+    "packet-a3583c5ce76f/environment/Dockerfile": "e634d634523f53dc68052cd9f3e08e1a05789db691b3031f19fbd01d4e819ccf",
+    "packet-a3583c5ce76f/environment/workspace/extracts.txt": "a97e83823cb463f90b4fdc79ed348a357a73935d3871a9a8c2ec57b37a131f59",
+    "packet-a3583c5ce76f/environment/workspace/intake.txt": "f89ad626ff1a5bc168c7d9d0c4b34084f91bf97442fda30d84680c5945387bca",
+    "packet-a3583c5ce76f/environment/workspace/ledger.txt": "a44cef5733a7f2f53ce7bf94243fd7456dd0e79c9de71a52a1b29c398b8de392",
+    "packet-a3583c5ce76f/environment/workspace/policy.txt": "9c2ca6d533e878bf0d15b2a6df63d086ef550615fb2c704591a7b661004a99d5",
+    "packet-a3583c5ce76f/instruction.md": "ccc1aefa4af1af15b857a135873fca97e23f2963c78927e11fa1a11a6c3bd769",
+    "packet-a3583c5ce76f/solution/solve.sh": "224ffc608e1a22494fda5617b0eacf5ef11e1e460601c94b1250ae9c14594c98",
+    "packet-a3583c5ce76f/task.toml": "eef6d891b9b275fa370c7ff18f12dbe4a20af02ef26a64efaee582d6afcabf78",
+    "packet-a3583c5ce76f/tests/test.sh": "f1c213c76f8972ccce0c56a17d25a161b395d5d667cefb2744a0fbc14a0995df",
+    "packet-a3583c5ce76f/tests/test_outputs.py": "e83631ad74d6644bb2d1157f67b758d85bd53a1b8279d8f2e8fb40569f0933d9",
+    "packet-abc7fc654d46/environment/Dockerfile": "e634d634523f53dc68052cd9f3e08e1a05789db691b3031f19fbd01d4e819ccf",
+    "packet-abc7fc654d46/environment/workspace/extracts.txt": "a97e83823cb463f90b4fdc79ed348a357a73935d3871a9a8c2ec57b37a131f59",
+    "packet-abc7fc654d46/environment/workspace/intake.txt": "f89ad626ff1a5bc168c7d9d0c4b34084f91bf97442fda30d84680c5945387bca",
+    "packet-abc7fc654d46/environment/workspace/ledger.txt": "a44cef5733a7f2f53ce7bf94243fd7456dd0e79c9de71a52a1b29c398b8de392",
+    "packet-abc7fc654d46/environment/workspace/policy.txt": "9c2ca6d533e878bf0d15b2a6df63d086ef550615fb2c704591a7b661004a99d5",
+    "packet-abc7fc654d46/instruction.md": "96cf73c906166bf6e5cab6d6a618c0becc902e0793ee63ce11dd3d55ed371b86",
+    "packet-abc7fc654d46/solution/solve.sh": "9e7bed4fd9c45703554d2cadc69dd0e0893ba8521ea369193693ad66a83ed84c",
+    "packet-abc7fc654d46/task.toml": "6696775c5dbeedf322bbc4ee03486b9861478a4155aedf4ff460fbc594758c72",
+    "packet-abc7fc654d46/tests/test.sh": "f1c213c76f8972ccce0c56a17d25a161b395d5d667cefb2744a0fbc14a0995df",
+    "packet-abc7fc654d46/tests/test_outputs.py": "e99e1ea1105d926b0e4781872a951f3c89b75d05aaaea0f85377e04a44d2b162",
+    "packet-ba2d05966a99/environment/Dockerfile": "e634d634523f53dc68052cd9f3e08e1a05789db691b3031f19fbd01d4e819ccf",
+    "packet-ba2d05966a99/environment/workspace/extracts.txt": "141abfe584cf6a120bf6b9c707ab564cb411cb87f7ed5b763e7944b7520535e5",
+    "packet-ba2d05966a99/environment/workspace/intake.txt": "3db261e9b44f5c36b304aebe06aa97bfcf36086d4eb6503609013ab9e7d7313d",
+    "packet-ba2d05966a99/environment/workspace/ledger.txt": "78de7ea05702daff3ce6689dc0372b74cbccf0b43349f70a8d033599db28c942",
+    "packet-ba2d05966a99/environment/workspace/policy.txt": "370771ce0c78ff661c124b4c1cdba06557507c1c76fba4b42ba82bfc49f7a16f",
+    "packet-ba2d05966a99/instruction.md": "a5eef78da532dd918f051979b40fe42aae06de400a143e2929c34ee60313f236",
+    "packet-ba2d05966a99/solution/solve.sh": "58e4527649c228ff0558d76182fc2f25f46979e3d73ab7ab3d10f2c08afaf37a",
+    "packet-ba2d05966a99/task.toml": "809550987510362deba03ba33f270921e03e09ed5708187d46c7d3e9b98b8d0b",
+    "packet-ba2d05966a99/tests/test.sh": "f1c213c76f8972ccce0c56a17d25a161b395d5d667cefb2744a0fbc14a0995df",
+    "packet-ba2d05966a99/tests/test_outputs.py": "53bf98ac25dae814b8d48212440c19bbd5bddeb431c3b7c7a83661d610b956b7",
+    "packet-bd8f9ffdcc18/environment/Dockerfile": "e634d634523f53dc68052cd9f3e08e1a05789db691b3031f19fbd01d4e819ccf",
+    "packet-bd8f9ffdcc18/environment/workspace/extracts.txt": "141abfe584cf6a120bf6b9c707ab564cb411cb87f7ed5b763e7944b7520535e5",
+    "packet-bd8f9ffdcc18/environment/workspace/intake.txt": "3db261e9b44f5c36b304aebe06aa97bfcf36086d4eb6503609013ab9e7d7313d",
+    "packet-bd8f9ffdcc18/environment/workspace/ledger.txt": "78de7ea05702daff3ce6689dc0372b74cbccf0b43349f70a8d033599db28c942",
+    "packet-bd8f9ffdcc18/environment/workspace/policy.txt": "370771ce0c78ff661c124b4c1cdba06557507c1c76fba4b42ba82bfc49f7a16f",
+    "packet-bd8f9ffdcc18/instruction.md": "65a41b235a4c39ab431ce6a61b87b0ad6949e76337e13d3680b27537643343d9",
+    "packet-bd8f9ffdcc18/solution/solve.sh": "799c42d4a272c28f57260bc0dfe88aa7fb89c51fadafcdc5474ff524068d7de8",
+    "packet-bd8f9ffdcc18/task.toml": "0c699f21015f117357e8c71fd593d6f7372bcf1499df39b5cb3904eb39b96ee6",
+    "packet-bd8f9ffdcc18/tests/test.sh": "f1c213c76f8972ccce0c56a17d25a161b395d5d667cefb2744a0fbc14a0995df",
+    "packet-bd8f9ffdcc18/tests/test_outputs.py": "b17e24daba848887f6449f461b94364bda1ce79361cb8a82724c9c14555cddf0",
+    "packet-cfe73307893f/environment/Dockerfile": "e634d634523f53dc68052cd9f3e08e1a05789db691b3031f19fbd01d4e819ccf",
+    "packet-cfe73307893f/environment/workspace/extracts.txt": "a97e83823cb463f90b4fdc79ed348a357a73935d3871a9a8c2ec57b37a131f59",
+    "packet-cfe73307893f/environment/workspace/intake.txt": "f89ad626ff1a5bc168c7d9d0c4b34084f91bf97442fda30d84680c5945387bca",
+    "packet-cfe73307893f/environment/workspace/ledger.txt": "a44cef5733a7f2f53ce7bf94243fd7456dd0e79c9de71a52a1b29c398b8de392",
+    "packet-cfe73307893f/environment/workspace/policy.txt": "9c2ca6d533e878bf0d15b2a6df63d086ef550615fb2c704591a7b661004a99d5",
+    "packet-cfe73307893f/instruction.md": "c5d5c02977e5d55c12094ed4a049276202a82b284c1058718c670aeb35ddbb1b",
+    "packet-cfe73307893f/solution/solve.sh": "19b9b35025c666455bac4ad102e5ee08bf560abfeedc7ff0fac8a63b6b908f97",
+    "packet-cfe73307893f/task.toml": "75583f26a5f52838969ba8836852bd0f630a47f173f32475bb5aa11a5bb9fdb7",
+    "packet-cfe73307893f/tests/test.sh": "f1c213c76f8972ccce0c56a17d25a161b395d5d667cefb2744a0fbc14a0995df",
+    "packet-cfe73307893f/tests/test_outputs.py": "56d268f1e06c14be2eededf6ff8b57c82baa3892d71d3d81cb3c07eddf45081f",
+    "packet-d10032c198b2/environment/Dockerfile": "e634d634523f53dc68052cd9f3e08e1a05789db691b3031f19fbd01d4e819ccf",
+    "packet-d10032c198b2/environment/workspace/extracts.txt": "27987bc59df63634f06072d3955803f1bd3e78d0d458ed1b31d7072612d5ff33",
+    "packet-d10032c198b2/environment/workspace/intake.txt": "edf3487eafb2386278a29e15f5a536f2a7aca9d6996f781779a841cc91fcb1b3",
+    "packet-d10032c198b2/environment/workspace/ledger.txt": "ec33f4ab0ad7435b164d1386cd6ec592afa848573c9adbec9ee3512141d931d5",
+    "packet-d10032c198b2/environment/workspace/policy.txt": "bd993fd4397d35e244960e97a08ab1e486f59ed473c3e7ec15a722ca3c663c04",
+    "packet-d10032c198b2/instruction.md": "c778c474e55e14ede913465976df1d9eade0673dd9413690a368e4ff7b434d0b",
+    "packet-d10032c198b2/solution/solve.sh": "aaa5059413a8bd8cced01c34fd5a88ed47f00780e5ee3ccfe68da3ea88218632",
+    "packet-d10032c198b2/task.toml": "c2c93f2d1be42270d322fbd66c2fdf8ff8763b696ad629c471f1ec9bc284a4d8",
+    "packet-d10032c198b2/tests/test.sh": "f1c213c76f8972ccce0c56a17d25a161b395d5d667cefb2744a0fbc14a0995df",
+    "packet-d10032c198b2/tests/test_outputs.py": "a1a00b23a21d9bbae4c55d6f8520d616a1ad4cf9813427fc019c3f970bde545e",
+    "packet-de01f12a265b/environment/Dockerfile": "e634d634523f53dc68052cd9f3e08e1a05789db691b3031f19fbd01d4e819ccf",
+    "packet-de01f12a265b/environment/workspace/extracts.txt": "27987bc59df63634f06072d3955803f1bd3e78d0d458ed1b31d7072612d5ff33",
+    "packet-de01f12a265b/environment/workspace/intake.txt": "edf3487eafb2386278a29e15f5a536f2a7aca9d6996f781779a841cc91fcb1b3",
+    "packet-de01f12a265b/environment/workspace/ledger.txt": "ec33f4ab0ad7435b164d1386cd6ec592afa848573c9adbec9ee3512141d931d5",
+    "packet-de01f12a265b/environment/workspace/policy.txt": "bd993fd4397d35e244960e97a08ab1e486f59ed473c3e7ec15a722ca3c663c04",
+    "packet-de01f12a265b/instruction.md": "940e7ffa2e90fb1aa86ca04ae92d5ddf4fa18712b9409c6142445bcb36d24e8d",
+    "packet-de01f12a265b/solution/solve.sh": "22c7dc7fe96e6cb0db43693bbcfd669d0b0a6115bf8bee084eb5377305507efd",
+    "packet-de01f12a265b/task.toml": "5e99569a9c7bbf24da090e0fe980f4814d6392144895f0daaa328624db4db7d2",
+    "packet-de01f12a265b/tests/test.sh": "f1c213c76f8972ccce0c56a17d25a161b395d5d667cefb2744a0fbc14a0995df",
+    "packet-de01f12a265b/tests/test_outputs.py": "8bfc09521ae192d1dfe2a623c235d67b9a446be041d7ef5b03cf9bc224ebecb5",
+    "packet-e8528a4bc528/environment/Dockerfile": "e634d634523f53dc68052cd9f3e08e1a05789db691b3031f19fbd01d4e819ccf",
+    "packet-e8528a4bc528/environment/workspace/extracts.txt": "09168adef54a58f6745917b0fa86bcbe68aa5e58581d7e5881f2bf090b82b9fd",
+    "packet-e8528a4bc528/environment/workspace/intake.txt": "bf4e85ee52e3193693a714d252cc277cfc71204626621ab55ffffa0e11c3991a",
+    "packet-e8528a4bc528/environment/workspace/ledger.txt": "b8d370704cc8e6aceb535ad504c3b06f57b69d1631cc1ff8582106827226ef03",
+    "packet-e8528a4bc528/environment/workspace/policy.txt": "78b386f31118e9b93599ca40577f303cc5226c769d6c5ef3d5dc475257c09801",
+    "packet-e8528a4bc528/instruction.md": "d007ac6f00bc1d66557adfe970e5a93d2d8d173df51588837200c4e16a1c86f6",
+    "packet-e8528a4bc528/solution/solve.sh": "38b124f7bfbb64a365f933cfa891ebc5a75e215ce0d797c546f8b424d316ddd2",
+    "packet-e8528a4bc528/task.toml": "108f614ac9693076c0272174fd4f10e6bff20a24121d34fe9031a0daaa28454e",
+    "packet-e8528a4bc528/tests/test.sh": "f1c213c76f8972ccce0c56a17d25a161b395d5d667cefb2744a0fbc14a0995df",
+    "packet-e8528a4bc528/tests/test_outputs.py": "8cbf48fdb1cd774da9f5f7b68b1c99d84930c49ef2768eae450949ff31b324ef",
+    "packet-f0242f41bea8/environment/Dockerfile": "e634d634523f53dc68052cd9f3e08e1a05789db691b3031f19fbd01d4e819ccf",
+    "packet-f0242f41bea8/environment/workspace/extracts.txt": "a97e83823cb463f90b4fdc79ed348a357a73935d3871a9a8c2ec57b37a131f59",
+    "packet-f0242f41bea8/environment/workspace/intake.txt": "f89ad626ff1a5bc168c7d9d0c4b34084f91bf97442fda30d84680c5945387bca",
+    "packet-f0242f41bea8/environment/workspace/ledger.txt": "a44cef5733a7f2f53ce7bf94243fd7456dd0e79c9de71a52a1b29c398b8de392",
+    "packet-f0242f41bea8/environment/workspace/policy.txt": "9c2ca6d533e878bf0d15b2a6df63d086ef550615fb2c704591a7b661004a99d5",
+    "packet-f0242f41bea8/instruction.md": "712caa7e7a38641f6ca5de093a6d34a874b3fd6935b2df7b177b84196abd4070",
+    "packet-f0242f41bea8/solution/solve.sh": "90327e831d1d0d6ee1d0d7c0152951d0b2495fe19f3543031790d1708beb556a",
+    "packet-f0242f41bea8/task.toml": "2475fd96da5e1840b7b75b1b2d7a71142cfcd10743f156db402971f6cb27fcca",
+    "packet-f0242f41bea8/tests/test.sh": "f1c213c76f8972ccce0c56a17d25a161b395d5d667cefb2744a0fbc14a0995df",
+    "packet-f0242f41bea8/tests/test_outputs.py": "126e6f67ef1483bc8f547259be7dafca400a4320e3c0d09a638409acb5f0bd22",
+    "packet-f7b1eaf36369/environment/Dockerfile": "e634d634523f53dc68052cd9f3e08e1a05789db691b3031f19fbd01d4e819ccf",
+    "packet-f7b1eaf36369/environment/workspace/extracts.txt": "09168adef54a58f6745917b0fa86bcbe68aa5e58581d7e5881f2bf090b82b9fd",
+    "packet-f7b1eaf36369/environment/workspace/intake.txt": "bf4e85ee52e3193693a714d252cc277cfc71204626621ab55ffffa0e11c3991a",
+    "packet-f7b1eaf36369/environment/workspace/ledger.txt": "b8d370704cc8e6aceb535ad504c3b06f57b69d1631cc1ff8582106827226ef03",
+    "packet-f7b1eaf36369/environment/workspace/policy.txt": "78b386f31118e9b93599ca40577f303cc5226c769d6c5ef3d5dc475257c09801",
+    "packet-f7b1eaf36369/instruction.md": "2c45e2629228b3540f25596bb2ae2b71ccefc44b2990b4b631008ff9229706ca",
+    "packet-f7b1eaf36369/solution/solve.sh": "db2936a49b1252fe74c5667380591501d3dcd77675b0d9eddea1995b8e98b3d6",
+    "packet-f7b1eaf36369/task.toml": "956cc80a2d50c7bfe578bf3664f2eacc2287643a2cb894caf8003bbaa67abf23",
+    "packet-f7b1eaf36369/tests/test.sh": "f1c213c76f8972ccce0c56a17d25a161b395d5d667cefb2744a0fbc14a0995df",
+    "packet-f7b1eaf36369/tests/test_outputs.py": "c8e1d69ac27d3adcddd530a72d470398478a4ab76936f2538a8b110f32f8bd01"
+  }
+}

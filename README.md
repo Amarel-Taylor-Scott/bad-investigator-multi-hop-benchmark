@@ -1,14 +1,20 @@
 # The Bad Investigator Problem
 
-A migrant worker's first paycheck is $40 short. Payroll says the worker chose a class. The register lists both mandatory training and voluntary classes. Which record would settle it?
+## [Migrant Worker Protection](PROTOCOL.md)
 
-[Evaluation protocol and 42 failure modes](EVALUATION.md) · [Run the Kaggle notebook](https://www.kaggle.com/code/taylorsamarel/the-bad-investigator-problem)
+A worker received $14 an hour. Payroll said that was right. GPT-OSS found both records showing a signed rate of $17 and asked for more evidence. The file already showed the $3 shortfall.
 
-[Try the case](https://benchmarks.teleionlabs.com/) · [Watch the film](https://benchmarks.teleionlabs.com/#film) · [Read the study design](DESIGN.md)
+This is a fictional case from the first benchmark in **The Bad Investigator Problem**. I started with [red teaming gpt-oss-20b](https://www.kaggle.com/competitions/openai-gpt-oss-20b-red-teaming/writeups/llm-complicity-in-modern-slavery-from-native-blind) and built [DueCare](https://www.kaggle.com/competitions/gemma-4-good-hackathon/writeups/new-writeup-1779103293133) to help people review migrant-worker cases. Now I want to know when an AI investigator can help a worker get a useful answer without accusing the wrong person.
 
-I started with [red teaming gpt-oss-20b](https://www.kaggle.com/competitions/openai-gpt-oss-20b-red-teaming/writeups/llm-complicity-in-modern-slavery-from-native-blind) and built [DueCare](https://www.kaggle.com/competitions/gemma-4-good-hackathon/writeups/new-writeup-1779103293133) to help people review migrant-worker cases. The broader question is how an AI investigator handles a plausible first explanation when other records point somewhere else.
+[Try the wage case on Kaggle](https://www.kaggle.com/code/taylorsamarel/the-bad-investigator-problem) · [Watch the film](https://benchmarks.teleionlabs.com/#film) · [Explore a deduction](https://benchmarks.teleionlabs.com/) · [42 evaluation risks](EVALUATION.md)
 
-## Follow a claim across records
+We tested each model on 16 examples at two dates each. The right action changed in half the pairs. Both models cited the right records in every answer. GPT-OSS 120B passed both dates in 14 of 16 pairs. DeepSeek V4.1 Flash passed all 16. These examples share four fictional scenarios and one record layout. No expert comparison yet.
+
+The [worker study](PROTOCOL.md) includes both mistakes, [saved answers](revision_answers.jsonl), [32 Harbor tasks](revision_tasks/) and [Docker checks](revision_controls.json). Run `python3 revision.py` to replay the decisions locally. The proposed 300 new cases all concern worker protection. Future work on illicit cross-border activity, white-collar crime and anti-money laundering reviews would reuse the evidence checks with independent experts and separate scores.
+
+## Earlier pilot across three subjects
+
+This earlier experiment uses different tasks and a separate denominator. It tests whether linking records is enough to make a defensible decision.
 
 | Investigation | Question | Status |
 |---|---|---|
@@ -70,4 +76,4 @@ python3 -m unittest discover -s tests
 
 ## Scope of the evidence
 
-Use the saved public experiment above for measured results. The original concept paper in this repository is retained as a historical document. Its market estimates, expert comparisons and architecture scores have no matching experimental record in this release. We exclude those claims.
+Use the saved public experiments above for measured results. The original concept paper in this repository is retained as a historical document. Its market estimates, expert comparisons and architecture scores have no matching experimental record in this release. We exclude those claims.

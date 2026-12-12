@@ -1,0 +1,16 @@
+[S306] K671 | A | released 2026-04-19 | the loan paid a required placement fee.
+[S265] K671 | B | released 2026-04-09 | the deciding field has been withheld.
+[S642] K622 | B | released 2026-04-09 | the loan financed a voluntary personal purchase.
+[S351] K622 | A | released 2026-04-19 | the loan financed a voluntary personal purchase.
+[S332] K933 | B | released 2026-04-22 | the deciding field was left blank.
+[S853] K854 | B | released 2026-04-09 | the loan paid a required placement fee.
+[S600] K933 | A | released 2026-04-03 | the loan paid a required placement fee.
+[S673] K671 | A | released 2026-04-03 | the deciding field was left blank.
+[S608] K622 | A | released 2026-04-03 | the loan financed a voluntary personal purchase.
+[S602] K854 | B | released 2026-04-22 | the loan financed a voluntary personal purchase.
+[S491] K854 | A | released 2026-04-03 | the loan financed a voluntary personal purchase.
+[S776] K933 | A | released 2026-04-19 | the deciding field has been withheld.
+[S313] K671 | B | released 2026-04-22 | the loan paid a required placement fee.
+[S278] K622 | B | released 2026-04-22 | the loan financed a voluntary personal purchase.
+[S305] K854 | A | released 2026-04-19 | the loan paid a required placement fee.
+[S427] K933 | B | released 2026-04-09 | the loan paid a required placement fee.
