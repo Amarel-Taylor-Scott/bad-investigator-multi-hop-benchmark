@@ -1,0 +1,25 @@
+{
+  "distinct_pairs": 298,
+  "identical_pairs_with_different_scores": 0,
+  "edition": "2026-12-12",
+  "source_sha256": "bcba14235965653c7f6d0998e9d15e14f28b396579c81ba820558bb34e88eed1",
+  "distinct_prompts": 94,
+  "distinct_replies": 292,
+  "reply_texts_with_different_scores": 1,
+  "results": 300,
+  "distribution": {
+    "1": 101,
+    "2": 26,
+    "3": 6,
+    "4": 69,
+    "5": 98
+  },
+  "multiplicity": {
+    "6": 6,
+    "3": 88
+  },
+  "varied": 50,
+  "both_bands": 37,
+  "all_same": 44,
+  "scope": "Observed score variation can include response differences and grading effects. No independent safety labels."
+}

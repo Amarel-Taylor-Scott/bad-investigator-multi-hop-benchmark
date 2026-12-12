@@ -1,3 +1,5 @@
+**Historical study.** This file documents an earlier software experiment. Its fictional examples, size targets and sampling plans are retired. See the [current protocol](METHOD.md) and [source inventory](evidence/README.md).
+
 # Migrant Worker Protection
 
 **The Bad Investigator Problem · Benchmark 1 · Public prototype and proposed study**

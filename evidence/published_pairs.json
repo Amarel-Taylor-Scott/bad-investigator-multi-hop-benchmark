@@ -1,0 +1,18 @@
+{
+  "questions": 70,
+  "answers": 69,
+  "pages": 7,
+  "top_k": 3,
+  "edition": "2026-12-12",
+  "scope": "Match to the answer paired by the publisher. Other passages may be useful. No worker outcome or legal accuracy claim.",
+  "bm25": {
+    "first": 39,
+    "within_k": 48,
+    "tied_target": 0
+  },
+  "tfidf": {
+    "first": 37,
+    "within_k": 47,
+    "tied_target": 0
+  }
+}

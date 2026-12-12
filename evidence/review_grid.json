@@ -1,0 +1,27 @@
+{
+  "schema_id": "source_review_grid.v1",
+  "attachment": "prompt_response_report.html",
+  "sha256": "bcba14235965653c7f6d0998e9d15e14f28b396579c81ba820558bb34e88eed1",
+  "bins": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "cutoffs": [
+    2,
+    4
+  ],
+  "parser": "html.parser",
+  "k1": 1.2,
+  "b": 0.75,
+  "smoothing": 0.5,
+  "top_k": 3,
+  "timeout": 30,
+  "precision": 12,
+  "indent": 2,
+  "fetch_workers": 3,
+  "language": "en",
+  "edition": "2026-12-12"
+}

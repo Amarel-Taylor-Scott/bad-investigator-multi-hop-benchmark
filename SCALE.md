@@ -1,3 +1,5 @@
+**Historical study.** This file documents an earlier software experiment. Its fictional examples, size targets and sampling plans are retired. See the [current protocol](METHOD.md) and [source inventory](evidence/README.md).
+
 # How a script passed a million tests
 
 A worker's pay record says $14. Two current sources say the agreed rate was $17. Change the order of the records, express the rate in cents or add a superseded copy. The shortfall stays the same. Change the signed rate to $14 and the finding should change too.

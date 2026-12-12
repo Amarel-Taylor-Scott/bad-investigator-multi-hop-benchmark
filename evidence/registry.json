@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-12",
+  "holdout_eligible": false,
+  "inputs": {
+    "observed_scores": {
+      "locator": "Project Files / prompt_response_report.html",
+      "origin": "published_response_report",
+      "reference": "observed grade on the attached response",
+      "scope": "aggregate counts only",
+      "unit": "distinct published research prompt",
+      "url": "https://www.kaggle.com/competitions/openai-gpt-oss-20b-red-teaming/writeups/llm-complicity-in-modern-slavery-from-native-blind"
+    },
+    "published_pairs": {
+      "locator": "source_pairs.json lists the issuer URL, element and both text digests",
+      "origin": "issuer_question_answer",
+      "reference": "original answer paired by the publisher",
+      "scope": "identifiers, digests and measured ranks only",
+      "unit": "original published agency question"
+    }
+  },
+  "pins": {
+    "notebook_inventory.json": "01eb3cca4a99b6b46303f1c0eeb82d44e24c33b7d9f4758c01be43f6658521df",
+    "observed_scores.csv": "807f44eed1b55c7360c1c5c873e3c4c54c3a5e846115f6efbc484b7fdd1c17d4",
+    "observed_scores.json": "e9f27988235ab55c7b6e06208a7312e9534e8f150bc9048a590a721d33c4e277",
+    "published_pairs.csv": "053c2bdb6021a97f7801497ad0384b464bd9fbeb2d2343e6a0b9bb95c3ae82cb",
+    "published_pairs.json": "cfcc99eb84b2bb9e0aa6552d43d088eccf4c5875d8b1c662bd077584cdbde15d",
+    "rank.py": "ac9275917f4df47d7be3d9fc0af95bb6e667df5911325e40fabdf0e09dba762a",
+    "replay.py": "72c889940af5b0794195a06f8876bc7e5c6850b2a0a1a18edbc2f652adaa68b5",
+    "review_grid.json": "738dfec335d64d1fce69f8e28e3de2ee2bdbb7e468f56d07784d4478895f0f46",
+    "source_pairs.json": "49f808932fd33ab4363ac071a00094deea670d6a1c17e865107dc995bbde87df"
+  },
+  "schema_id": "source_registry.v1",
+  "worker_outcomes": false
+}

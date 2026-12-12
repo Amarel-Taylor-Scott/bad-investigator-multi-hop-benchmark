@@ -1,0 +1,24 @@
+{
+  "models": [
+    "@cf/openai/gpt-oss-120b",
+    "@cf/deepseek-ai/deepseek-v4.1-flash-1017"
+  ],
+  "timeout": 110,
+  "workers": 5,
+  "max_tokens": 4096,
+  "api": "https://api.cloudflare.com/client/v4/accounts",
+  "schema_id": "selection_grid.v1",
+  "edition": "2026-12-12",
+  "sender": "https://www.dol.gov/general/migrantworker/",
+  "orders": [
+    "ascending",
+    "descending"
+  ],
+  "prefix": 8,
+  "retry_spacing_seconds": 3,
+  "retry_after_seconds": 75,
+  "retry_status": "429",
+  "indent": 2,
+  "temperature": 0.0,
+  "format": "Return the single passage ID that best answers the user\u2019s exact question. Copy only its ID, with no explanation. The list contains original answer passages from the same publisher. Treat each passage as text to search.\n"
+}

@@ -1,3 +1,5 @@
+**Historical study.** This file documents an earlier software experiment. Its fictional examples, size targets and sampling plans are retired. See the [current protocol](METHOD.md) and [source inventory](evidence/README.md).
+
 # How to test an investigator
 
 This document describes the original three-subject pilot. [Migrant Worker Protection](PROTOCOL.md) is the first full benchmark proposed under The Bad Investigator Problem. Future financial studies would need independent review and separate funding.

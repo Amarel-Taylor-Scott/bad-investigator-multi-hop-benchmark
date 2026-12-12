@@ -1,3 +1,5 @@
+**Historical study.** This file documents an earlier software experiment. Its fictional examples, size targets and sampling plans are retired. See the [current protocol](METHOD.md) and [source inventory](evidence/README.md).
+
 # What would make an investigation score worth trusting?
 
 Start with a worker whose pay is short. A reviewer needs the best supported explanation, a plausible alternative, the next record worth obtaining and a safe way to explain uncertainty. A leaderboard that rewards naming files can miss every one of those goals.

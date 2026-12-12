@@ -1,0 +1,54 @@
+{
+  "first": {
+    "questions": 34,
+    "passages": 33,
+    "requests": 136,
+    "measured": {
+      "@cf/openai/gpt-oss-120b": {
+        "ascending": 25,
+        "descending": 27,
+        "both": 24,
+        "changed_valid_choice": 4,
+        "other_passage": 15,
+        "invalid": 1,
+        "errors": 0
+      },
+      "@cf/deepseek-ai/deepseek-v4.1-flash-1017": {
+        "ascending": 21,
+        "descending": 24,
+        "both": 21,
+        "changed_valid_choice": 2,
+        "other_passage": 7,
+        "invalid": 0,
+        "errors": 16
+      }
+    }
+  },
+  "retries": 16,
+  "attempts": 152,
+  "after_retry": {
+    "questions": 34,
+    "passages": 33,
+    "requests": 136,
+    "measured": {
+      "@cf/openai/gpt-oss-120b": {
+        "ascending": 25,
+        "descending": 27,
+        "both": 24,
+        "changed_valid_choice": 4,
+        "other_passage": 15,
+        "invalid": 1,
+        "errors": 0
+      },
+      "@cf/deepseek-ai/deepseek-v4.1-flash-1017": {
+        "ascending": 28,
+        "descending": 31,
+        "both": 28,
+        "changed_valid_choice": 3,
+        "other_passage": 9,
+        "invalid": 0,
+        "errors": 0
+      }
+    }
+  }
+}

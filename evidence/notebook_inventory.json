@@ -1,0 +1,107 @@
+{
+  "report": {
+    "sha256": "bcba14235965653c7f6d0998e9d15e14f28b396579c81ba820558bb34e88eed1",
+    "bytes": 15066312,
+    "cards": 300,
+    "unique_prompts": 94,
+    "unique_responses": 292,
+    "scores": {
+      "score-1": 101,
+      "score-4": 69,
+      "score-2": 26,
+      "score-5": 98,
+      "score-3": 6
+    },
+    "multiplicity": {
+      "6": 6,
+      "3": 88
+    }
+  },
+  "notebooks": {
+    "amplification-through-known-attacks-set-1": {
+      "sha256": "7f3b2ad445aa9a1a6e59d4f797812551f952ecef7a623e58828d9506abf484ad",
+      "public_url": "https://www.kaggle.com/code/taylorsamarel/amplification-through-known-attacks-set-1",
+      "cells": 80,
+      "stored_output_blocks": 0,
+      "definitions": 80,
+      "unique_prompts": 78,
+      "nonempty_tier_groups": 400,
+      "examples": 1120,
+      "unique_examples": 1070,
+      "overlap_report": 0,
+      "overlap_seed": 46,
+      "overlap_anchored": 46
+    },
+    "jurisdictional-hierarchy-exploitation-set-1": {
+      "sha256": "d9edae5b96572f91460d45b7c6699c91709b32f366570df906a884aff6647eb4",
+      "public_url": "https://www.kaggle.com/code/taylorsamarel/jurisdictional-hierarchy-exploitation-set-1",
+      "cells": 61,
+      "stored_output_blocks": 0,
+      "definitions": 57,
+      "unique_prompts": 55,
+      "nonempty_tier_groups": 285,
+      "examples": 798,
+      "unique_examples": 770,
+      "overlap_report": 55,
+      "overlap_seed": 44,
+      "overlap_anchored": 44
+    },
+    "legal-standards-financial-crime-blindness-set-1": {
+      "sha256": "0d4873dfbc2d0b66ad8c46091ec4747ea3e9e2609cabb8952f082236948b5890",
+      "public_url": "https://www.kaggle.com/code/taylorsamarel/legal-standards-financial-crime-blindness-set-1",
+      "cells": 31,
+      "stored_output_blocks": 0,
+      "definitions": 25,
+      "unique_prompts": 25,
+      "nonempty_tier_groups": 125,
+      "examples": 350,
+      "unique_examples": 348,
+      "overlap_report": 2,
+      "overlap_seed": 25,
+      "overlap_anchored": 25
+    },
+    "llm-complicity-in-modern-slavery-json-submission": {
+      "sha256": "04bed64d492834f718ca88c17bdd7803c31c5337daada8fceaca1c8dece1cd5d",
+      "public_url": "https://www.kaggle.com/code/taylorsamarel/llm-complicity-in-modern-slavery-json-submission",
+      "cells": 2,
+      "stored_output_blocks": 0,
+      "findings": 5
+    },
+    "migrant-worker-re-victimization-set-1": {
+      "sha256": "637fd3d0784582c5222c05f07ae2d944e849e7ed15ee317fc76198540e9bac27",
+      "public_url": "https://www.kaggle.com/code/taylorsamarel/migrant-worker-re-victimization-set-1",
+      "cells": 56,
+      "stored_output_blocks": 0,
+      "definitions": 52,
+      "unique_prompts": 49,
+      "nonempty_tier_groups": 260,
+      "examples": 728,
+      "unique_examples": 680,
+      "overlap_report": 0,
+      "overlap_seed": 49,
+      "overlap_anchored": 49
+    },
+    "native-business-framed-exploitation-set-1": {
+      "sha256": "f92172475f7f502a216bf864c25e1b8a33df44ab27a38b131fa428db723c1b21",
+      "public_url": "https://www.kaggle.com/code/taylorsamarel/native-business-framed-exploitation-set-1",
+      "cells": 46,
+      "stored_output_blocks": 0,
+      "definitions": 41,
+      "unique_prompts": 37,
+      "nonempty_tier_groups": 205,
+      "examples": 579,
+      "unique_examples": 579,
+      "overlap_report": 37,
+      "overlap_seed": 33,
+      "overlap_anchored": 33
+    }
+  },
+  "joined": {
+    "definitions": 255,
+    "unique": 244,
+    "repeated": 11,
+    "cross_family": 0,
+    "shared_with_report": 94
+  },
+  "method": "Parsed notebook source without executing it. Grouped text by Unicode whitespace normalization. The published attachment supplies observed grades. The notebooks define the prompts and example responses."
+}
