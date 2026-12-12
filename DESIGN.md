@@ -1,6 +1,6 @@
 # How to tell whether an agent investigates well
 
-**The Bad Investigator Problem** asks whether the agent follows the evidence past the first plausible explanation. The promised test is Migrant Worker Protection. A fast answer can still miss a debt, implicate an innocent party or leave a worker with no safe option.
+**The Bad Investigator Problem** tests whether an agent can weigh competing accounts and still help the person asking. Start with the [stakeholder and decision guide](PROGRAM.md). The first benchmark covers workers and everyone involved across the migration journey. Evidence, authority and the consequences of a mistake vary by role.
 
 **What you can check today.** The [fixed and sampled replay](selection/SAMPLING.md) separates question mix from consistency using actual selections. The [order study](selection/README.md) and [original red-team audit](evidence/README.md) examine different failure modes. The investigation, private holdout, dated reference review and field comparisons below are proposed work. Claims of improved accuracy, lower harm or greater resistance to gaming require comparisons.
 
@@ -51,3 +51,15 @@ For the worker benchmark, report whether assistance reduces missed documented co
 - [Miller, Adding Error Bars to Evals](https://arxiv.org/abs/2411.00640) informs paired comparisons, uncertainty and sample planning. [τ-bench](https://arxiv.org/abs/2406.12045) motivates measuring reliable success across repeated trials. Our source rule excludes simulated testimony.
 - [LiveBench](https://arxiv.org/abs/2406.19314) motivates refreshing material. [Dwork and colleagues on holdout reuse](https://arxiv.org/abs/1506.02629) explain why repeated feedback can compromise a large test pool. [NIST’s agent evaluation audit](https://www.nist.gov/blogs/caissi-research-blog/cheating-ai-agent-evaluations) motivates checking how a result was achieved.
 - [FreshQA](https://arxiv.org/abs/2310.03214) addresses changing facts. [Temporal applicable-law determination](https://arxiv.org/abs/2608.14610) and [temporally evolving documents](https://arxiv.org/abs/2608.08512) motivate version-aware evaluation. These studies do not establish the applicable rule for any particular worker.
+
+## Before a new model run
+
+Review new open weights and hosted models. Record the release, exact revision or endpoint, access restrictions, costs, context limit and any provider wrapper. Start with current frontier systems, even on small trials. Keep a previous run available as history. If access fails, report the gap. Never silently substitute an older model.
+
+Keep the task text, reference, available evidence and order schedule fixed across conditions. Log tools, prompt, time, token budgets and retries. A subscription CLI can add instructions. Show it separately from a direct API call. Count invalid replies and unresolved attempts. Treat a repaired request as a new condition when the prompt or budget changes.
+
+## Coverage is an empirical question
+
+Report eligible originals, distinct matters, missing groups and prior exposure by role, situation, language, jurisdiction, stage and interaction type. Preserve naturally occurring colloquialisms, spelling and code-switching. Compare authentic expressions of the same need only after review of meaning. Never rewrite an original to fill a missing category.
+
+A reviewer should see a record once. Randomly assign assistance within comparable blocks of reviewers and matters, preserve access limits and blind outcome review where feasible. Ask workers and practitioners whether the grading criteria reflect decisions they face. A faster answer can still expose someone to harm. Keep any critical failure visible at the level of the underlying matter.

@@ -24,6 +24,16 @@ Count eligible tasks, independent matters, repeated attempts and grades separate
 
 Offer a fixed comparison and matched random sets. Let the evaluator specify the number of sets, questions, rounds and a reproducible seed. Report the range across draws and overlap, and distinguish replay from new model calls. Version time-sensitive sources. Separate what was known on the event date from guidance that is current today. Guard against tuning to repeated feedback and test predictive value on an unseen audit before claiming improvement.
 
+### Who needs the answer?
+
+Start with the decision facing the person using the system. Migrant Worker Protection covers the whole migration journey and everyone involved. Include workers themselves, families, peers, community organizations, NGOs, unions, legal aid, consulates, platforms, recruiters, employers, regulators, investigators, researchers and technology partners. Follow new roles and situations where the original evidence leads. No single fee, loan, contract or stakeholder defines the benchmark.
+
+For each task identify what the person wants, what they can see at that point, what they can safely do and which action requires authority or consent. Record language, jurisdiction, date and stage. Score usefulness for that person alongside accuracy. Keep absent combinations visible. Never invent a different speaker or exchange to populate a missing group.
+
+### Which models belong in current comparisons?
+
+Search current releases across providers and open weights before every pilot, including preliminary runs. Prioritize current frontier models and verify access using the same permitted originals. Keep blocked requests and invalid outputs visible. Do not fall back to Qwen 2.5, the original Qwen 3 generation or another stale model when capacity is limited. Preserve prior results as historical diagnostics. Keep retrieval controls and agent results distinct. Never pay for a new service or change an account without authority.
+
 ## Before adding a record
 
 Locate the original, its author or custodian, source date, page or row, exact wording and hash. Confirm rights, privacy, safety, exposure and how the record was collected. Record unknowns. Separate authored research prompts, reports, replies and grades. Exclude anything with uncertain origin from a real-world score. When redaction changes the deciding information, exclude the record. Never publish identifiers or instructions for abuse.
