@@ -31,7 +31,6 @@ Reuse the evidence and scoring software. For each extension, establish its own s
 | Cross-border fraud and other illicit activity | Do records from different jurisdictions refer to the same transaction or just similar names? | Dated transaction records, independent corroboration and documented findings. |
 | White-collar crime and financial misconduct | Does the documentary history support the allegation? What legitimate explanation remains? | Reconciled filings, corrections and findings, with allegations kept separate. |
 | Anti-money laundering, including FATF-style reviews | What warrants further review? What remains unknown about control or ownership? | A dated source standard and qualified review of the reasoning. A flag alone cannot establish guilt. |
-| Open-source intelligence | How many independent sources support the claim once copies are traced to their origin? | Original publication dates, citation chains and corrections. |
 | Market alpha and structural risk | Did the evidence available at the time improve a forecast over the prevailing view? | Frozen information dates, a specified baseline and later outcomes. Test on later periods to limit hindsight. |
 
 ## How we decide what fits

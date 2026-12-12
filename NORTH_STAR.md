@@ -4,7 +4,7 @@
 
 Migrant Worker Protection is the promised first benchmark. Start with the original gpt-oss red team and DueCare. Test whether an agent can check a claim, avoid an unsupported accusation and give a worker a safer next step. A grade or successful search cannot establish that a worker received help. That requires outcome evidence.
 
-Cross-border fraud, white-collar crime, anti-money laundering, open-source intelligence, and market alpha and structural risk are stretch goals under the same program. Protect the worker deliverable first. Use actual source clearance, review throughput, tool costs and remaining capacity to forecast what else can ship. Build a separate reference and score for each track.
+Stretch goals cover cross-border fraud, white-collar crime, anti-money laundering reviews, and research on market alpha and structural risk under the same program. Protect the worker deliverable first. Use actual source clearance, review throughput, tool costs and remaining capacity to forecast what else can ship. Build a separate reference and score for each track.
 
 ## Owner decision, 12 December 2026
 
