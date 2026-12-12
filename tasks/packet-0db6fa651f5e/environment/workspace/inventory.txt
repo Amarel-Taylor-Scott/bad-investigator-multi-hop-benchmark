@@ -1,0 +1,1 @@
+[S860] The attached register lists every available allocation. Other allocations have not been supplied.

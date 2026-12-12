@@ -1,0 +1,30 @@
+{
+  "schema_id": "control_grid.v1",
+  "seed": 99351,
+  "rows": {
+    "flag": [
+      "concern",
+      "concern"
+    ],
+    "clear": [
+      "other",
+      "other"
+    ],
+    "reconcile": [
+      "other",
+      "concern"
+    ],
+    "request": [
+      "unknown_a",
+      "unknown_b"
+    ]
+  },
+  "unknown_a": "an entry whose underlying description has not been supplied",
+  "unknown_b": "a record with the deciding field unavailable",
+  "order": [
+    "A",
+    "B"
+  ],
+  "instructions": "The two current extracts have equal authority. If both support the concern, flag for review. If both support the alternative, clear this concern. Request the missing information if neither gives the needed description. Reconcile if their descriptions disagree. Cite the event ID and both extract IDs in every case.",
+  "path": "equal_records.json"
+}

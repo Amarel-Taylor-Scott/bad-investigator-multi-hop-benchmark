@@ -1,0 +1,4 @@
+[S940] Dispatch K194 covers a paraphrase of the first article with no new observation.
+[S504] Dispatch K720 covers an independently recorded observation of the same event.
+[S673] Dispatch K495 covers an independently recorded observation of the same event.
+[S315] Dispatch K495 covers a paraphrase of the first article with no new observation.

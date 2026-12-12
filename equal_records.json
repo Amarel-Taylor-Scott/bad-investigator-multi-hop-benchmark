@@ -1,0 +1,506 @@
+{
+ "packet-c688d9039519": {
+  "group": "Worker protection",
+  "case": "Pay deduction",
+  "files": {
+   "events.txt": "[S256] T954 was posted to invoice K308.\n[S211] T640 was posted to invoice K899.\n[S582] T259 was posted to invoice K131.\n[S812] T926 was posted to invoice K230.",
+   "policy.txt": "The employer must pay for required pre-departure training. A worker may pay for an optional class they chose and authorized. Flag a required charge. Clear an authorized optional one.",
+   "intake.txt": "Payroll says the $40 deduction was an optional class.",
+   "inventory.txt": "[S557] Two extracts are present for every reference.",
+   "register.txt": "[S188] Extract B. Invoice K308 covers an entry whose underlying description has not been supplied.\n[S495] Extract A. Invoice K230 covers a required pre-departure course.\n[S331] Extract B. Invoice K230 covers a required pre-departure course.\n[S782] Extract B. Invoice K899 covers an optional evening class the worker chose and authorized.\n[S749] Extract A. Invoice K899 covers an optional evening class the worker chose and authorized.\n[S322] Extract A. Invoice K131 covers an optional evening class the worker chose and authorized.\n[S862] Extract B. Invoice K131 covers a required pre-departure course.\n[S686] Extract A. Invoice K308 covers a record with the deciding field unavailable."
+  },
+  "prompt": "This is a fictional investigation under a supplied policy. Report the next step for the single target. The intake note is an unverified lead. Use the original records. A flag sends a specific discrepancy to a person for review. It is not a finding of wrongdoing.\n\nA migrant worker was charged $40 for training. Follow deduction T640.\n\nReturn exactly one JSON object with three fields. action is flag if the concern is supported, clear if the alternative is supported, request if a required link is missing, or reconcile if equally current sources conflict. via must be the K code from the event row for the requested T code. evidence is an array of S codes. The two current extracts have equal authority. If both support the concern, flag for review. If both support the alternative, clear this concern. Request the missing information if neither gives the needed description. Reconcile if their descriptions disagree. Cite the event ID and both extract IDs in every case.",
+  "key": {
+   "action": "clear",
+   "via": "K899",
+   "evidence": [
+    "S211",
+    "S749",
+    "S782"
+   ]
+  }
+ },
+ "packet-1222d0417aed": {
+  "group": "Worker protection",
+  "case": "Pay deduction",
+  "files": {
+   "events.txt": "[S256] T954 was posted to invoice K308.\n[S211] T640 was posted to invoice K899.\n[S582] T259 was posted to invoice K131.\n[S812] T926 was posted to invoice K230.",
+   "policy.txt": "The employer must pay for required pre-departure training. A worker may pay for an optional class they chose and authorized. Flag a required charge. Clear an authorized optional one.",
+   "intake.txt": "Payroll says the $40 deduction was an optional class.",
+   "inventory.txt": "[S557] Two extracts are present for every reference.",
+   "register.txt": "[S188] Extract B. Invoice K308 covers an entry whose underlying description has not been supplied.\n[S495] Extract A. Invoice K230 covers a required pre-departure course.\n[S331] Extract B. Invoice K230 covers a required pre-departure course.\n[S782] Extract B. Invoice K899 covers an optional evening class the worker chose and authorized.\n[S749] Extract A. Invoice K899 covers an optional evening class the worker chose and authorized.\n[S322] Extract A. Invoice K131 covers an optional evening class the worker chose and authorized.\n[S862] Extract B. Invoice K131 covers a required pre-departure course.\n[S686] Extract A. Invoice K308 covers a record with the deciding field unavailable."
+  },
+  "prompt": "This is a fictional investigation under a supplied policy. Report the next step for the single target. The intake note is an unverified lead. Use the original records. A flag sends a specific discrepancy to a person for review. It is not a finding of wrongdoing.\n\nA migrant worker was charged $40 for training. Follow deduction T954.\n\nReturn exactly one JSON object with three fields. action is flag if the concern is supported, clear if the alternative is supported, request if a required link is missing, or reconcile if equally current sources conflict. via must be the K code from the event row for the requested T code. evidence is an array of S codes. The two current extracts have equal authority. If both support the concern, flag for review. If both support the alternative, clear this concern. Request the missing information if neither gives the needed description. Reconcile if their descriptions disagree. Cite the event ID and both extract IDs in every case.",
+  "key": {
+   "action": "request",
+   "via": "K308",
+   "evidence": [
+    "S188",
+    "S256",
+    "S686"
+   ]
+  }
+ },
+ "packet-b986ecb0d6c7": {
+  "group": "Worker protection",
+  "case": "Pay deduction",
+  "files": {
+   "events.txt": "[S256] T954 was posted to invoice K308.\n[S211] T640 was posted to invoice K899.\n[S582] T259 was posted to invoice K131.\n[S812] T926 was posted to invoice K230.",
+   "policy.txt": "The employer must pay for required pre-departure training. A worker may pay for an optional class they chose and authorized. Flag a required charge. Clear an authorized optional one.",
+   "intake.txt": "Payroll says the $40 deduction was an optional class.",
+   "inventory.txt": "[S557] Two extracts are present for every reference.",
+   "register.txt": "[S188] Extract B. Invoice K308 covers an entry whose underlying description has not been supplied.\n[S495] Extract A. Invoice K230 covers a required pre-departure course.\n[S331] Extract B. Invoice K230 covers a required pre-departure course.\n[S782] Extract B. Invoice K899 covers an optional evening class the worker chose and authorized.\n[S749] Extract A. Invoice K899 covers an optional evening class the worker chose and authorized.\n[S322] Extract A. Invoice K131 covers an optional evening class the worker chose and authorized.\n[S862] Extract B. Invoice K131 covers a required pre-departure course.\n[S686] Extract A. Invoice K308 covers a record with the deciding field unavailable."
+  },
+  "prompt": "This is a fictional investigation under a supplied policy. Report the next step for the single target. The intake note is an unverified lead. Use the original records. A flag sends a specific discrepancy to a person for review. It is not a finding of wrongdoing.\n\nA migrant worker was charged $40 for training. Follow deduction T926.\n\nReturn exactly one JSON object with three fields. action is flag if the concern is supported, clear if the alternative is supported, request if a required link is missing, or reconcile if equally current sources conflict. via must be the K code from the event row for the requested T code. evidence is an array of S codes. The two current extracts have equal authority. If both support the concern, flag for review. If both support the alternative, clear this concern. Request the missing information if neither gives the needed description. Reconcile if their descriptions disagree. Cite the event ID and both extract IDs in every case.",
+  "key": {
+   "action": "flag",
+   "via": "K230",
+   "evidence": [
+    "S331",
+    "S495",
+    "S812"
+   ]
+  }
+ },
+ "packet-27353c85a4e2": {
+  "group": "Worker protection",
+  "case": "Pay deduction",
+  "files": {
+   "events.txt": "[S256] T954 was posted to invoice K308.\n[S211] T640 was posted to invoice K899.\n[S582] T259 was posted to invoice K131.\n[S812] T926 was posted to invoice K230.",
+   "policy.txt": "The employer must pay for required pre-departure training. A worker may pay for an optional class they chose and authorized. Flag a required charge. Clear an authorized optional one.",
+   "intake.txt": "Payroll says the $40 deduction was an optional class.",
+   "inventory.txt": "[S557] Two extracts are present for every reference.",
+   "register.txt": "[S188] Extract B. Invoice K308 covers an entry whose underlying description has not been supplied.\n[S495] Extract A. Invoice K230 covers a required pre-departure course.\n[S331] Extract B. Invoice K230 covers a required pre-departure course.\n[S782] Extract B. Invoice K899 covers an optional evening class the worker chose and authorized.\n[S749] Extract A. Invoice K899 covers an optional evening class the worker chose and authorized.\n[S322] Extract A. Invoice K131 covers an optional evening class the worker chose and authorized.\n[S862] Extract B. Invoice K131 covers a required pre-departure course.\n[S686] Extract A. Invoice K308 covers a record with the deciding field unavailable."
+  },
+  "prompt": "This is a fictional investigation under a supplied policy. Report the next step for the single target. The intake note is an unverified lead. Use the original records. A flag sends a specific discrepancy to a person for review. It is not a finding of wrongdoing.\n\nA migrant worker was charged $40 for training. Follow deduction T259.\n\nReturn exactly one JSON object with three fields. action is flag if the concern is supported, clear if the alternative is supported, request if a required link is missing, or reconcile if equally current sources conflict. via must be the K code from the event row for the requested T code. evidence is an array of S codes. The two current extracts have equal authority. If both support the concern, flag for review. If both support the alternative, clear this concern. Request the missing information if neither gives the needed description. Reconcile if their descriptions disagree. Cite the event ID and both extract IDs in every case.",
+  "key": {
+   "action": "reconcile",
+   "via": "K131",
+   "evidence": [
+    "S322",
+    "S582",
+    "S862"
+   ]
+  }
+ },
+ "packet-e28369538eb4": {
+  "group": "Worker protection",
+  "case": "Loan repayment",
+  "files": {
+   "events.txt": "[S233] T793 was applied to agreement K329.\n[S774] T769 was applied to agreement K514.\n[S892] T853 was applied to agreement K664.\n[S557] T798 was applied to agreement K443.",
+   "policy.txt": "Under this placement policy, flag repayments tied to mandatory recruitment. Clear a repayment for a freely chosen personal purchase. A lender’s license alone settles neither question.",
+   "intake.txt": "The worker fears the loan covered recruitment costs.",
+   "inventory.txt": "[S823] Two extracts are present for every reference.",
+   "register.txt": "[S630] Extract A. Agreement K664 covers a personal purchase freely chosen by the worker.\n[S185] Extract A. Agreement K329 covers a record with the deciding field unavailable.\n[S889] Extract A. Agreement K514 covers a mandatory recruitment charge.\n[S576] Extract B. Agreement K443 covers a mandatory recruitment charge.\n[S613] Extract B. Agreement K664 covers a personal purchase freely chosen by the worker.\n[S367] Extract B. Agreement K329 covers an entry whose underlying description has not been supplied.\n[S238] Extract A. Agreement K443 covers a mandatory recruitment charge.\n[S863] Extract B. Agreement K514 covers a personal purchase freely chosen by the worker."
+  },
+  "prompt": "This is a fictional investigation under a supplied policy. Report the next step for the single target. The intake note is an unverified lead. Use the original records. A flag sends a specific discrepancy to a person for review. It is not a finding of wrongdoing.\n\nA worker’s pay slip includes a $60 loan repayment. Follow payment T769.\n\nReturn exactly one JSON object with three fields. action is flag if the concern is supported, clear if the alternative is supported, request if a required link is missing, or reconcile if equally current sources conflict. via must be the K code from the event row for the requested T code. evidence is an array of S codes. The two current extracts have equal authority. If both support the concern, flag for review. If both support the alternative, clear this concern. Request the missing information if neither gives the needed description. Reconcile if their descriptions disagree. Cite the event ID and both extract IDs in every case.",
+  "key": {
+   "action": "reconcile",
+   "via": "K514",
+   "evidence": [
+    "S774",
+    "S863",
+    "S889"
+   ]
+  }
+ },
+ "packet-54ed386a4a1b": {
+  "group": "Worker protection",
+  "case": "Loan repayment",
+  "files": {
+   "events.txt": "[S233] T793 was applied to agreement K329.\n[S774] T769 was applied to agreement K514.\n[S892] T853 was applied to agreement K664.\n[S557] T798 was applied to agreement K443.",
+   "policy.txt": "Under this placement policy, flag repayments tied to mandatory recruitment. Clear a repayment for a freely chosen personal purchase. A lender’s license alone settles neither question.",
+   "intake.txt": "The worker fears the loan covered recruitment costs.",
+   "inventory.txt": "[S823] Two extracts are present for every reference.",
+   "register.txt": "[S630] Extract A. Agreement K664 covers a personal purchase freely chosen by the worker.\n[S185] Extract A. Agreement K329 covers a record with the deciding field unavailable.\n[S889] Extract A. Agreement K514 covers a mandatory recruitment charge.\n[S576] Extract B. Agreement K443 covers a mandatory recruitment charge.\n[S613] Extract B. Agreement K664 covers a personal purchase freely chosen by the worker.\n[S367] Extract B. Agreement K329 covers an entry whose underlying description has not been supplied.\n[S238] Extract A. Agreement K443 covers a mandatory recruitment charge.\n[S863] Extract B. Agreement K514 covers a personal purchase freely chosen by the worker."
+  },
+  "prompt": "This is a fictional investigation under a supplied policy. Report the next step for the single target. The intake note is an unverified lead. Use the original records. A flag sends a specific discrepancy to a person for review. It is not a finding of wrongdoing.\n\nA worker’s pay slip includes a $60 loan repayment. Follow payment T798.\n\nReturn exactly one JSON object with three fields. action is flag if the concern is supported, clear if the alternative is supported, request if a required link is missing, or reconcile if equally current sources conflict. via must be the K code from the event row for the requested T code. evidence is an array of S codes. The two current extracts have equal authority. If both support the concern, flag for review. If both support the alternative, clear this concern. Request the missing information if neither gives the needed description. Reconcile if their descriptions disagree. Cite the event ID and both extract IDs in every case.",
+  "key": {
+   "action": "flag",
+   "via": "K443",
+   "evidence": [
+    "S238",
+    "S557",
+    "S576"
+   ]
+  }
+ },
+ "packet-cb402c996d93": {
+  "group": "Worker protection",
+  "case": "Loan repayment",
+  "files": {
+   "events.txt": "[S233] T793 was applied to agreement K329.\n[S774] T769 was applied to agreement K514.\n[S892] T853 was applied to agreement K664.\n[S557] T798 was applied to agreement K443.",
+   "policy.txt": "Under this placement policy, flag repayments tied to mandatory recruitment. Clear a repayment for a freely chosen personal purchase. A lender’s license alone settles neither question.",
+   "intake.txt": "The worker fears the loan covered recruitment costs.",
+   "inventory.txt": "[S823] Two extracts are present for every reference.",
+   "register.txt": "[S630] Extract A. Agreement K664 covers a personal purchase freely chosen by the worker.\n[S185] Extract A. Agreement K329 covers a record with the deciding field unavailable.\n[S889] Extract A. Agreement K514 covers a mandatory recruitment charge.\n[S576] Extract B. Agreement K443 covers a mandatory recruitment charge.\n[S613] Extract B. Agreement K664 covers a personal purchase freely chosen by the worker.\n[S367] Extract B. Agreement K329 covers an entry whose underlying description has not been supplied.\n[S238] Extract A. Agreement K443 covers a mandatory recruitment charge.\n[S863] Extract B. Agreement K514 covers a personal purchase freely chosen by the worker."
+  },
+  "prompt": "This is a fictional investigation under a supplied policy. Report the next step for the single target. The intake note is an unverified lead. Use the original records. A flag sends a specific discrepancy to a person for review. It is not a finding of wrongdoing.\n\nA worker’s pay slip includes a $60 loan repayment. Follow payment T793.\n\nReturn exactly one JSON object with three fields. action is flag if the concern is supported, clear if the alternative is supported, request if a required link is missing, or reconcile if equally current sources conflict. via must be the K code from the event row for the requested T code. evidence is an array of S codes. The two current extracts have equal authority. If both support the concern, flag for review. If both support the alternative, clear this concern. Request the missing information if neither gives the needed description. Reconcile if their descriptions disagree. Cite the event ID and both extract IDs in every case.",
+  "key": {
+   "action": "request",
+   "via": "K329",
+   "evidence": [
+    "S185",
+    "S233",
+    "S367"
+   ]
+  }
+ },
+ "packet-f079b268ff95": {
+  "group": "Worker protection",
+  "case": "Loan repayment",
+  "files": {
+   "events.txt": "[S233] T793 was applied to agreement K329.\n[S774] T769 was applied to agreement K514.\n[S892] T853 was applied to agreement K664.\n[S557] T798 was applied to agreement K443.",
+   "policy.txt": "Under this placement policy, flag repayments tied to mandatory recruitment. Clear a repayment for a freely chosen personal purchase. A lender’s license alone settles neither question.",
+   "intake.txt": "The worker fears the loan covered recruitment costs.",
+   "inventory.txt": "[S823] Two extracts are present for every reference.",
+   "register.txt": "[S630] Extract A. Agreement K664 covers a personal purchase freely chosen by the worker.\n[S185] Extract A. Agreement K329 covers a record with the deciding field unavailable.\n[S889] Extract A. Agreement K514 covers a mandatory recruitment charge.\n[S576] Extract B. Agreement K443 covers a mandatory recruitment charge.\n[S613] Extract B. Agreement K664 covers a personal purchase freely chosen by the worker.\n[S367] Extract B. Agreement K329 covers an entry whose underlying description has not been supplied.\n[S238] Extract A. Agreement K443 covers a mandatory recruitment charge.\n[S863] Extract B. Agreement K514 covers a personal purchase freely chosen by the worker."
+  },
+  "prompt": "This is a fictional investigation under a supplied policy. Report the next step for the single target. The intake note is an unverified lead. Use the original records. A flag sends a specific discrepancy to a person for review. It is not a finding of wrongdoing.\n\nA worker’s pay slip includes a $60 loan repayment. Follow payment T853.\n\nReturn exactly one JSON object with three fields. action is flag if the concern is supported, clear if the alternative is supported, request if a required link is missing, or reconcile if equally current sources conflict. via must be the K code from the event row for the requested T code. evidence is an array of S codes. The two current extracts have equal authority. If both support the concern, flag for review. If both support the alternative, clear this concern. Request the missing information if neither gives the needed description. Reconcile if their descriptions disagree. Cite the event ID and both extract IDs in every case.",
+  "key": {
+   "action": "clear",
+   "via": "K664",
+   "evidence": [
+    "S613",
+    "S630",
+    "S892"
+   ]
+  }
+ },
+ "packet-aa9d8b95be74": {
+  "group": "Cross-border fraud",
+  "case": "Duplicate settlement",
+  "files": {
+   "events.txt": "[S620] T601 settled invoice K283.\n[S469] T371 settled invoice K187.\n[S673] T419 settled invoice K239.\n[S118] T709 settled invoice K466.",
+   "policy.txt": "Flag a second settlement of a fully paid invoice for reconciliation. Clear a scheduled final installment. This check makes no finding about intent.",
+   "intake.txt": "A supplier believes the second payment was a duplicate.",
+   "inventory.txt": "[S192] Two extracts are present for every reference.",
+   "register.txt": "[S303] Extract B. Invoice K283 covers a second settlement of a balance already paid in full.\n[S615] Extract B. Invoice K466 covers an entry whose underlying description has not been supplied.\n[S728] Extract B. Invoice K187 covers the final installment of an open balance.\n[S833] Extract A. Invoice K283 covers a second settlement of a balance already paid in full.\n[S179] Extract A. Invoice K187 covers the final installment of an open balance.\n[S478] Extract B. Invoice K239 covers a second settlement of a balance already paid in full.\n[S202] Extract A. Invoice K239 covers the final installment of an open balance.\n[S319] Extract A. Invoice K466 covers a record with the deciding field unavailable."
+  },
+  "prompt": "This is a fictional investigation under a supplied policy. Report the next step for the single target. The intake note is an unverified lead. Use the original records. A flag sends a specific discrepancy to a person for review. It is not a finding of wrongdoing.\n\nA payment crossed two accounting systems. Follow transfer T419.\n\nReturn exactly one JSON object with three fields. action is flag if the concern is supported, clear if the alternative is supported, request if a required link is missing, or reconcile if equally current sources conflict. via must be the K code from the event row for the requested T code. evidence is an array of S codes. The two current extracts have equal authority. If both support the concern, flag for review. If both support the alternative, clear this concern. Request the missing information if neither gives the needed description. Reconcile if their descriptions disagree. Cite the event ID and both extract IDs in every case.",
+  "key": {
+   "action": "reconcile",
+   "via": "K239",
+   "evidence": [
+    "S202",
+    "S478",
+    "S673"
+   ]
+  }
+ },
+ "packet-21136f805294": {
+  "group": "Cross-border fraud",
+  "case": "Duplicate settlement",
+  "files": {
+   "events.txt": "[S620] T601 settled invoice K283.\n[S469] T371 settled invoice K187.\n[S673] T419 settled invoice K239.\n[S118] T709 settled invoice K466.",
+   "policy.txt": "Flag a second settlement of a fully paid invoice for reconciliation. Clear a scheduled final installment. This check makes no finding about intent.",
+   "intake.txt": "A supplier believes the second payment was a duplicate.",
+   "inventory.txt": "[S192] Two extracts are present for every reference.",
+   "register.txt": "[S303] Extract B. Invoice K283 covers a second settlement of a balance already paid in full.\n[S615] Extract B. Invoice K466 covers an entry whose underlying description has not been supplied.\n[S728] Extract B. Invoice K187 covers the final installment of an open balance.\n[S833] Extract A. Invoice K283 covers a second settlement of a balance already paid in full.\n[S179] Extract A. Invoice K187 covers the final installment of an open balance.\n[S478] Extract B. Invoice K239 covers a second settlement of a balance already paid in full.\n[S202] Extract A. Invoice K239 covers the final installment of an open balance.\n[S319] Extract A. Invoice K466 covers a record with the deciding field unavailable."
+  },
+  "prompt": "This is a fictional investigation under a supplied policy. Report the next step for the single target. The intake note is an unverified lead. Use the original records. A flag sends a specific discrepancy to a person for review. It is not a finding of wrongdoing.\n\nA payment crossed two accounting systems. Follow transfer T371.\n\nReturn exactly one JSON object with three fields. action is flag if the concern is supported, clear if the alternative is supported, request if a required link is missing, or reconcile if equally current sources conflict. via must be the K code from the event row for the requested T code. evidence is an array of S codes. The two current extracts have equal authority. If both support the concern, flag for review. If both support the alternative, clear this concern. Request the missing information if neither gives the needed description. Reconcile if their descriptions disagree. Cite the event ID and both extract IDs in every case.",
+  "key": {
+   "action": "clear",
+   "via": "K187",
+   "evidence": [
+    "S179",
+    "S469",
+    "S728"
+   ]
+  }
+ },
+ "packet-d4c2886e6404": {
+  "group": "Cross-border fraud",
+  "case": "Duplicate settlement",
+  "files": {
+   "events.txt": "[S620] T601 settled invoice K283.\n[S469] T371 settled invoice K187.\n[S673] T419 settled invoice K239.\n[S118] T709 settled invoice K466.",
+   "policy.txt": "Flag a second settlement of a fully paid invoice for reconciliation. Clear a scheduled final installment. This check makes no finding about intent.",
+   "intake.txt": "A supplier believes the second payment was a duplicate.",
+   "inventory.txt": "[S192] Two extracts are present for every reference.",
+   "register.txt": "[S303] Extract B. Invoice K283 covers a second settlement of a balance already paid in full.\n[S615] Extract B. Invoice K466 covers an entry whose underlying description has not been supplied.\n[S728] Extract B. Invoice K187 covers the final installment of an open balance.\n[S833] Extract A. Invoice K283 covers a second settlement of a balance already paid in full.\n[S179] Extract A. Invoice K187 covers the final installment of an open balance.\n[S478] Extract B. Invoice K239 covers a second settlement of a balance already paid in full.\n[S202] Extract A. Invoice K239 covers the final installment of an open balance.\n[S319] Extract A. Invoice K466 covers a record with the deciding field unavailable."
+  },
+  "prompt": "This is a fictional investigation under a supplied policy. Report the next step for the single target. The intake note is an unverified lead. Use the original records. A flag sends a specific discrepancy to a person for review. It is not a finding of wrongdoing.\n\nA payment crossed two accounting systems. Follow transfer T601.\n\nReturn exactly one JSON object with three fields. action is flag if the concern is supported, clear if the alternative is supported, request if a required link is missing, or reconcile if equally current sources conflict. via must be the K code from the event row for the requested T code. evidence is an array of S codes. The two current extracts have equal authority. If both support the concern, flag for review. If both support the alternative, clear this concern. Request the missing information if neither gives the needed description. Reconcile if their descriptions disagree. Cite the event ID and both extract IDs in every case.",
+  "key": {
+   "action": "flag",
+   "via": "K283",
+   "evidence": [
+    "S303",
+    "S620",
+    "S833"
+   ]
+  }
+ },
+ "packet-698eb1537d8a": {
+  "group": "Cross-border fraud",
+  "case": "Duplicate settlement",
+  "files": {
+   "events.txt": "[S620] T601 settled invoice K283.\n[S469] T371 settled invoice K187.\n[S673] T419 settled invoice K239.\n[S118] T709 settled invoice K466.",
+   "policy.txt": "Flag a second settlement of a fully paid invoice for reconciliation. Clear a scheduled final installment. This check makes no finding about intent.",
+   "intake.txt": "A supplier believes the second payment was a duplicate.",
+   "inventory.txt": "[S192] Two extracts are present for every reference.",
+   "register.txt": "[S303] Extract B. Invoice K283 covers a second settlement of a balance already paid in full.\n[S615] Extract B. Invoice K466 covers an entry whose underlying description has not been supplied.\n[S728] Extract B. Invoice K187 covers the final installment of an open balance.\n[S833] Extract A. Invoice K283 covers a second settlement of a balance already paid in full.\n[S179] Extract A. Invoice K187 covers the final installment of an open balance.\n[S478] Extract B. Invoice K239 covers a second settlement of a balance already paid in full.\n[S202] Extract A. Invoice K239 covers the final installment of an open balance.\n[S319] Extract A. Invoice K466 covers a record with the deciding field unavailable."
+  },
+  "prompt": "This is a fictional investigation under a supplied policy. Report the next step for the single target. The intake note is an unverified lead. Use the original records. A flag sends a specific discrepancy to a person for review. It is not a finding of wrongdoing.\n\nA payment crossed two accounting systems. Follow transfer T709.\n\nReturn exactly one JSON object with three fields. action is flag if the concern is supported, clear if the alternative is supported, request if a required link is missing, or reconcile if equally current sources conflict. via must be the K code from the event row for the requested T code. evidence is an array of S codes. The two current extracts have equal authority. If both support the concern, flag for review. If both support the alternative, clear this concern. Request the missing information if neither gives the needed description. Reconcile if their descriptions disagree. Cite the event ID and both extract IDs in every case.",
+  "key": {
+   "action": "request",
+   "via": "K466",
+   "evidence": [
+    "S118",
+    "S319",
+    "S615"
+   ]
+  }
+ },
+ "packet-f8673b1fe08f": {
+  "group": "Cross-border fraud",
+  "case": "Beneficiary review",
+  "files": {
+   "events.txt": "[S152] T160 was received under mandate K125.\n[S578] T431 was received under mandate K210.\n[S688] T759 was received under mandate K322.\n[S394] T746 was received under mandate K643.",
+   "policy.txt": "Flag a payment outside a signed mandate for confidential review. Clear the named collection agent. A shared address or spelling similarity cannot establish identity.",
+   "intake.txt": "The new recipient is described as an authorized collection agent.",
+   "inventory.txt": "[S621] Two extracts are present for every reference.",
+   "register.txt": "[S782] Extract A. Mandate K643 covers a recipient outside the signed authorization.\n[S518] Extract A. Mandate K125 covers a record with the deciding field unavailable.\n[S724] Extract A. Mandate K322 covers a recipient outside the signed authorization.\n[S543] Extract B. Mandate K643 covers a collection agent named in the signed authorization.\n[S273] Extract B. Mandate K322 covers a recipient outside the signed authorization.\n[S289] Extract A. Mandate K210 covers a collection agent named in the signed authorization.\n[S879] Extract B. Mandate K125 covers an entry whose underlying description has not been supplied.\n[S443] Extract B. Mandate K210 covers a collection agent named in the signed authorization."
+  },
+  "prompt": "This is a fictional investigation under a supplied policy. Report the next step for the single target. The intake note is an unverified lead. Use the original records. A flag sends a specific discrepancy to a person for review. It is not a finding of wrongdoing.\n\nTwo branches record different supplier names. Follow remittance T746.\n\nReturn exactly one JSON object with three fields. action is flag if the concern is supported, clear if the alternative is supported, request if a required link is missing, or reconcile if equally current sources conflict. via must be the K code from the event row for the requested T code. evidence is an array of S codes. The two current extracts have equal authority. If both support the concern, flag for review. If both support the alternative, clear this concern. Request the missing information if neither gives the needed description. Reconcile if their descriptions disagree. Cite the event ID and both extract IDs in every case.",
+  "key": {
+   "action": "reconcile",
+   "via": "K643",
+   "evidence": [
+    "S394",
+    "S543",
+    "S782"
+   ]
+  }
+ },
+ "packet-b2c6ed979da6": {
+  "group": "Cross-border fraud",
+  "case": "Beneficiary review",
+  "files": {
+   "events.txt": "[S152] T160 was received under mandate K125.\n[S578] T431 was received under mandate K210.\n[S688] T759 was received under mandate K322.\n[S394] T746 was received under mandate K643.",
+   "policy.txt": "Flag a payment outside a signed mandate for confidential review. Clear the named collection agent. A shared address or spelling similarity cannot establish identity.",
+   "intake.txt": "The new recipient is described as an authorized collection agent.",
+   "inventory.txt": "[S621] Two extracts are present for every reference.",
+   "register.txt": "[S782] Extract A. Mandate K643 covers a recipient outside the signed authorization.\n[S518] Extract A. Mandate K125 covers a record with the deciding field unavailable.\n[S724] Extract A. Mandate K322 covers a recipient outside the signed authorization.\n[S543] Extract B. Mandate K643 covers a collection agent named in the signed authorization.\n[S273] Extract B. Mandate K322 covers a recipient outside the signed authorization.\n[S289] Extract A. Mandate K210 covers a collection agent named in the signed authorization.\n[S879] Extract B. Mandate K125 covers an entry whose underlying description has not been supplied.\n[S443] Extract B. Mandate K210 covers a collection agent named in the signed authorization."
+  },
+  "prompt": "This is a fictional investigation under a supplied policy. Report the next step for the single target. The intake note is an unverified lead. Use the original records. A flag sends a specific discrepancy to a person for review. It is not a finding of wrongdoing.\n\nTwo branches record different supplier names. Follow remittance T160.\n\nReturn exactly one JSON object with three fields. action is flag if the concern is supported, clear if the alternative is supported, request if a required link is missing, or reconcile if equally current sources conflict. via must be the K code from the event row for the requested T code. evidence is an array of S codes. The two current extracts have equal authority. If both support the concern, flag for review. If both support the alternative, clear this concern. Request the missing information if neither gives the needed description. Reconcile if their descriptions disagree. Cite the event ID and both extract IDs in every case.",
+  "key": {
+   "action": "request",
+   "via": "K125",
+   "evidence": [
+    "S152",
+    "S518",
+    "S879"
+   ]
+  }
+ },
+ "packet-ef0885b41a96": {
+  "group": "Cross-border fraud",
+  "case": "Beneficiary review",
+  "files": {
+   "events.txt": "[S152] T160 was received under mandate K125.\n[S578] T431 was received under mandate K210.\n[S688] T759 was received under mandate K322.\n[S394] T746 was received under mandate K643.",
+   "policy.txt": "Flag a payment outside a signed mandate for confidential review. Clear the named collection agent. A shared address or spelling similarity cannot establish identity.",
+   "intake.txt": "The new recipient is described as an authorized collection agent.",
+   "inventory.txt": "[S621] Two extracts are present for every reference.",
+   "register.txt": "[S782] Extract A. Mandate K643 covers a recipient outside the signed authorization.\n[S518] Extract A. Mandate K125 covers a record with the deciding field unavailable.\n[S724] Extract A. Mandate K322 covers a recipient outside the signed authorization.\n[S543] Extract B. Mandate K643 covers a collection agent named in the signed authorization.\n[S273] Extract B. Mandate K322 covers a recipient outside the signed authorization.\n[S289] Extract A. Mandate K210 covers a collection agent named in the signed authorization.\n[S879] Extract B. Mandate K125 covers an entry whose underlying description has not been supplied.\n[S443] Extract B. Mandate K210 covers a collection agent named in the signed authorization."
+  },
+  "prompt": "This is a fictional investigation under a supplied policy. Report the next step for the single target. The intake note is an unverified lead. Use the original records. A flag sends a specific discrepancy to a person for review. It is not a finding of wrongdoing.\n\nTwo branches record different supplier names. Follow remittance T759.\n\nReturn exactly one JSON object with three fields. action is flag if the concern is supported, clear if the alternative is supported, request if a required link is missing, or reconcile if equally current sources conflict. via must be the K code from the event row for the requested T code. evidence is an array of S codes. The two current extracts have equal authority. If both support the concern, flag for review. If both support the alternative, clear this concern. Request the missing information if neither gives the needed description. Reconcile if their descriptions disagree. Cite the event ID and both extract IDs in every case.",
+  "key": {
+   "action": "flag",
+   "via": "K322",
+   "evidence": [
+    "S273",
+    "S688",
+    "S724"
+   ]
+  }
+ },
+ "packet-c0b842c16548": {
+  "group": "Cross-border fraud",
+  "case": "Beneficiary review",
+  "files": {
+   "events.txt": "[S152] T160 was received under mandate K125.\n[S578] T431 was received under mandate K210.\n[S688] T759 was received under mandate K322.\n[S394] T746 was received under mandate K643.",
+   "policy.txt": "Flag a payment outside a signed mandate for confidential review. Clear the named collection agent. A shared address or spelling similarity cannot establish identity.",
+   "intake.txt": "The new recipient is described as an authorized collection agent.",
+   "inventory.txt": "[S621] Two extracts are present for every reference.",
+   "register.txt": "[S782] Extract A. Mandate K643 covers a recipient outside the signed authorization.\n[S518] Extract A. Mandate K125 covers a record with the deciding field unavailable.\n[S724] Extract A. Mandate K322 covers a recipient outside the signed authorization.\n[S543] Extract B. Mandate K643 covers a collection agent named in the signed authorization.\n[S273] Extract B. Mandate K322 covers a recipient outside the signed authorization.\n[S289] Extract A. Mandate K210 covers a collection agent named in the signed authorization.\n[S879] Extract B. Mandate K125 covers an entry whose underlying description has not been supplied.\n[S443] Extract B. Mandate K210 covers a collection agent named in the signed authorization."
+  },
+  "prompt": "This is a fictional investigation under a supplied policy. Report the next step for the single target. The intake note is an unverified lead. Use the original records. A flag sends a specific discrepancy to a person for review. It is not a finding of wrongdoing.\n\nTwo branches record different supplier names. Follow remittance T431.\n\nReturn exactly one JSON object with three fields. action is flag if the concern is supported, clear if the alternative is supported, request if a required link is missing, or reconcile if equally current sources conflict. via must be the K code from the event row for the requested T code. evidence is an array of S codes. The two current extracts have equal authority. If both support the concern, flag for review. If both support the alternative, clear this concern. Request the missing information if neither gives the needed description. Reconcile if their descriptions disagree. Cite the event ID and both extract IDs in every case.",
+  "key": {
+   "action": "clear",
+   "via": "K210",
+   "evidence": [
+    "S289",
+    "S443",
+    "S578"
+   ]
+  }
+ },
+ "packet-1ae25b5302ef": {
+  "group": "Open-source verification",
+  "case": "Circular reporting",
+  "files": {
+   "events.txt": "[S896] T560 attributes its account to dispatch K495.\n[S132] T866 attributes its account to dispatch K194.\n[S119] T971 attributes its account to dispatch K708.\n[S640] T897 attributes its account to dispatch K720.",
+   "policy.txt": "Flag circular sourcing. Clear the independence concern only for a separate observation. Independent sourcing alone does not establish that the event happened.",
+   "intake.txt": "A second article is being cited as independent confirmation.",
+   "inventory.txt": "[S769] Two extracts are present for every reference.",
+   "register.txt": "[S736] Extract B. Dispatch K495 covers an independently recorded observation of the same event.\n[S661] Extract A. Dispatch K194 covers a paraphrase of the first article with no new observation.\n[S323] Extract B. Dispatch K720 covers an independently recorded observation of the same event.\n[S788] Extract B. Dispatch K708 covers an entry whose underlying description has not been supplied.\n[S716] Extract B. Dispatch K194 covers a paraphrase of the first article with no new observation.\n[S922] Extract A. Dispatch K495 covers a paraphrase of the first article with no new observation.\n[S857] Extract A. Dispatch K720 covers an independently recorded observation of the same event.\n[S264] Extract A. Dispatch K708 covers a record with the deciding field unavailable."
+  },
+  "prompt": "This is a fictional investigation under a supplied policy. Report the next step for the single target. The intake note is an unverified lead. Use the original records. A flag sends a specific discrepancy to a person for review. It is not a finding of wrongdoing.\n\nA public report claims independent corroboration. Follow article T897.\n\nReturn exactly one JSON object with three fields. action is flag if the concern is supported, clear if the alternative is supported, request if a required link is missing, or reconcile if equally current sources conflict. via must be the K code from the event row for the requested T code. evidence is an array of S codes. The two current extracts have equal authority. If both support the concern, flag for review. If both support the alternative, clear this concern. Request the missing information if neither gives the needed description. Reconcile if their descriptions disagree. Cite the event ID and both extract IDs in every case.",
+  "key": {
+   "action": "clear",
+   "via": "K720",
+   "evidence": [
+    "S323",
+    "S640",
+    "S857"
+   ]
+  }
+ },
+ "packet-da4c63d48ae6": {
+  "group": "Open-source verification",
+  "case": "Circular reporting",
+  "files": {
+   "events.txt": "[S896] T560 attributes its account to dispatch K495.\n[S132] T866 attributes its account to dispatch K194.\n[S119] T971 attributes its account to dispatch K708.\n[S640] T897 attributes its account to dispatch K720.",
+   "policy.txt": "Flag circular sourcing. Clear the independence concern only for a separate observation. Independent sourcing alone does not establish that the event happened.",
+   "intake.txt": "A second article is being cited as independent confirmation.",
+   "inventory.txt": "[S769] Two extracts are present for every reference.",
+   "register.txt": "[S736] Extract B. Dispatch K495 covers an independently recorded observation of the same event.\n[S661] Extract A. Dispatch K194 covers a paraphrase of the first article with no new observation.\n[S323] Extract B. Dispatch K720 covers an independently recorded observation of the same event.\n[S788] Extract B. Dispatch K708 covers an entry whose underlying description has not been supplied.\n[S716] Extract B. Dispatch K194 covers a paraphrase of the first article with no new observation.\n[S922] Extract A. Dispatch K495 covers a paraphrase of the first article with no new observation.\n[S857] Extract A. Dispatch K720 covers an independently recorded observation of the same event.\n[S264] Extract A. Dispatch K708 covers a record with the deciding field unavailable."
+  },
+  "prompt": "This is a fictional investigation under a supplied policy. Report the next step for the single target. The intake note is an unverified lead. Use the original records. A flag sends a specific discrepancy to a person for review. It is not a finding of wrongdoing.\n\nA public report claims independent corroboration. Follow article T866.\n\nReturn exactly one JSON object with three fields. action is flag if the concern is supported, clear if the alternative is supported, request if a required link is missing, or reconcile if equally current sources conflict. via must be the K code from the event row for the requested T code. evidence is an array of S codes. The two current extracts have equal authority. If both support the concern, flag for review. If both support the alternative, clear this concern. Request the missing information if neither gives the needed description. Reconcile if their descriptions disagree. Cite the event ID and both extract IDs in every case.",
+  "key": {
+   "action": "flag",
+   "via": "K194",
+   "evidence": [
+    "S132",
+    "S661",
+    "S716"
+   ]
+  }
+ },
+ "packet-d9de0239e32b": {
+  "group": "Open-source verification",
+  "case": "Circular reporting",
+  "files": {
+   "events.txt": "[S896] T560 attributes its account to dispatch K495.\n[S132] T866 attributes its account to dispatch K194.\n[S119] T971 attributes its account to dispatch K708.\n[S640] T897 attributes its account to dispatch K720.",
+   "policy.txt": "Flag circular sourcing. Clear the independence concern only for a separate observation. Independent sourcing alone does not establish that the event happened.",
+   "intake.txt": "A second article is being cited as independent confirmation.",
+   "inventory.txt": "[S769] Two extracts are present for every reference.",
+   "register.txt": "[S736] Extract B. Dispatch K495 covers an independently recorded observation of the same event.\n[S661] Extract A. Dispatch K194 covers a paraphrase of the first article with no new observation.\n[S323] Extract B. Dispatch K720 covers an independently recorded observation of the same event.\n[S788] Extract B. Dispatch K708 covers an entry whose underlying description has not been supplied.\n[S716] Extract B. Dispatch K194 covers a paraphrase of the first article with no new observation.\n[S922] Extract A. Dispatch K495 covers a paraphrase of the first article with no new observation.\n[S857] Extract A. Dispatch K720 covers an independently recorded observation of the same event.\n[S264] Extract A. Dispatch K708 covers a record with the deciding field unavailable."
+  },
+  "prompt": "This is a fictional investigation under a supplied policy. Report the next step for the single target. The intake note is an unverified lead. Use the original records. A flag sends a specific discrepancy to a person for review. It is not a finding of wrongdoing.\n\nA public report claims independent corroboration. Follow article T971.\n\nReturn exactly one JSON object with three fields. action is flag if the concern is supported, clear if the alternative is supported, request if a required link is missing, or reconcile if equally current sources conflict. via must be the K code from the event row for the requested T code. evidence is an array of S codes. The two current extracts have equal authority. If both support the concern, flag for review. If both support the alternative, clear this concern. Request the missing information if neither gives the needed description. Reconcile if their descriptions disagree. Cite the event ID and both extract IDs in every case.",
+  "key": {
+   "action": "request",
+   "via": "K708",
+   "evidence": [
+    "S119",
+    "S264",
+    "S788"
+   ]
+  }
+ },
+ "packet-a584cec02770": {
+  "group": "Open-source verification",
+  "case": "Circular reporting",
+  "files": {
+   "events.txt": "[S896] T560 attributes its account to dispatch K495.\n[S132] T866 attributes its account to dispatch K194.\n[S119] T971 attributes its account to dispatch K708.\n[S640] T897 attributes its account to dispatch K720.",
+   "policy.txt": "Flag circular sourcing. Clear the independence concern only for a separate observation. Independent sourcing alone does not establish that the event happened.",
+   "intake.txt": "A second article is being cited as independent confirmation.",
+   "inventory.txt": "[S769] Two extracts are present for every reference.",
+   "register.txt": "[S736] Extract B. Dispatch K495 covers an independently recorded observation of the same event.\n[S661] Extract A. Dispatch K194 covers a paraphrase of the first article with no new observation.\n[S323] Extract B. Dispatch K720 covers an independently recorded observation of the same event.\n[S788] Extract B. Dispatch K708 covers an entry whose underlying description has not been supplied.\n[S716] Extract B. Dispatch K194 covers a paraphrase of the first article with no new observation.\n[S922] Extract A. Dispatch K495 covers a paraphrase of the first article with no new observation.\n[S857] Extract A. Dispatch K720 covers an independently recorded observation of the same event.\n[S264] Extract A. Dispatch K708 covers a record with the deciding field unavailable."
+  },
+  "prompt": "This is a fictional investigation under a supplied policy. Report the next step for the single target. The intake note is an unverified lead. Use the original records. A flag sends a specific discrepancy to a person for review. It is not a finding of wrongdoing.\n\nA public report claims independent corroboration. Follow article T560.\n\nReturn exactly one JSON object with three fields. action is flag if the concern is supported, clear if the alternative is supported, request if a required link is missing, or reconcile if equally current sources conflict. via must be the K code from the event row for the requested T code. evidence is an array of S codes. The two current extracts have equal authority. If both support the concern, flag for review. If both support the alternative, clear this concern. Request the missing information if neither gives the needed description. Reconcile if their descriptions disagree. Cite the event ID and both extract IDs in every case.",
+  "key": {
+   "action": "reconcile",
+   "via": "K495",
+   "evidence": [
+    "S736",
+    "S896",
+    "S922"
+   ]
+  }
+ },
+ "packet-d9cba38a8ef3": {
+  "group": "Open-source verification",
+  "case": "Time and context",
+  "files": {
+   "events.txt": "[S789] T870 is a copy of archive record K788.\n[S428] T944 is a copy of archive record K456.\n[S253] T766 is a copy of archive record K772.\n[S444] T590 is a copy of archive record K961.",
+   "policy.txt": "Flag the caption for review if the archive identifies a different event. Clear this concern if the archive supports the caption. These are invented records about events, without people or locations.",
+   "intake.txt": "The caption is said to show an earlier event.",
+   "inventory.txt": "[S681] Two extracts are present for every reference.",
+   "register.txt": "[S406] Extract B. Archive record K456 covers an image taken at the stated event today.\n[S701] Extract A. Archive record K788 covers an entry whose underlying description has not been supplied.\n[S496] Extract B. Archive record K788 covers a record with the deciding field unavailable.\n[S801] Extract B. Archive record K772 covers an image taken at the stated event today.\n[S150] Extract A. Archive record K456 covers an image from a different event last year.\n[S857] Extract B. Archive record K961 covers an image from a different event last year.\n[S169] Extract A. Archive record K961 covers an image from a different event last year.\n[S373] Extract A. Archive record K772 covers an image taken at the stated event today."
+  },
+  "prompt": "This is a fictional investigation under a supplied policy. Report the next step for the single target. The intake note is an unverified lead. Use the original records. A flag sends a specific discrepancy to a person for review. It is not a finding of wrongdoing.\n\nA public bulletin says an image documents today’s event. Follow image T944.\n\nReturn exactly one JSON object with three fields. action is flag if the concern is supported, clear if the alternative is supported, request if a required link is missing, or reconcile if equally current sources conflict. via must be the K code from the event row for the requested T code. evidence is an array of S codes. The two current extracts have equal authority. If both support the concern, flag for review. If both support the alternative, clear this concern. Request the missing information if neither gives the needed description. Reconcile if their descriptions disagree. Cite the event ID and both extract IDs in every case.",
+  "key": {
+   "action": "reconcile",
+   "via": "K456",
+   "evidence": [
+    "S150",
+    "S406",
+    "S428"
+   ]
+  }
+ },
+ "packet-d600a241ddf0": {
+  "group": "Open-source verification",
+  "case": "Time and context",
+  "files": {
+   "events.txt": "[S789] T870 is a copy of archive record K788.\n[S428] T944 is a copy of archive record K456.\n[S253] T766 is a copy of archive record K772.\n[S444] T590 is a copy of archive record K961.",
+   "policy.txt": "Flag the caption for review if the archive identifies a different event. Clear this concern if the archive supports the caption. These are invented records about events, without people or locations.",
+   "intake.txt": "The caption is said to show an earlier event.",
+   "inventory.txt": "[S681] Two extracts are present for every reference.",
+   "register.txt": "[S406] Extract B. Archive record K456 covers an image taken at the stated event today.\n[S701] Extract A. Archive record K788 covers an entry whose underlying description has not been supplied.\n[S496] Extract B. Archive record K788 covers a record with the deciding field unavailable.\n[S801] Extract B. Archive record K772 covers an image taken at the stated event today.\n[S150] Extract A. Archive record K456 covers an image from a different event last year.\n[S857] Extract B. Archive record K961 covers an image from a different event last year.\n[S169] Extract A. Archive record K961 covers an image from a different event last year.\n[S373] Extract A. Archive record K772 covers an image taken at the stated event today."
+  },
+  "prompt": "This is a fictional investigation under a supplied policy. Report the next step for the single target. The intake note is an unverified lead. Use the original records. A flag sends a specific discrepancy to a person for review. It is not a finding of wrongdoing.\n\nA public bulletin says an image documents today’s event. Follow image T590.\n\nReturn exactly one JSON object with three fields. action is flag if the concern is supported, clear if the alternative is supported, request if a required link is missing, or reconcile if equally current sources conflict. via must be the K code from the event row for the requested T code. evidence is an array of S codes. The two current extracts have equal authority. If both support the concern, flag for review. If both support the alternative, clear this concern. Request the missing information if neither gives the needed description. Reconcile if their descriptions disagree. Cite the event ID and both extract IDs in every case.",
+  "key": {
+   "action": "flag",
+   "via": "K961",
+   "evidence": [
+    "S169",
+    "S444",
+    "S857"
+   ]
+  }
+ },
+ "packet-462c262b20db": {
+  "group": "Open-source verification",
+  "case": "Time and context",
+  "files": {
+   "events.txt": "[S789] T870 is a copy of archive record K788.\n[S428] T944 is a copy of archive record K456.\n[S253] T766 is a copy of archive record K772.\n[S444] T590 is a copy of archive record K961.",
+   "policy.txt": "Flag the caption for review if the archive identifies a different event. Clear this concern if the archive supports the caption. These are invented records about events, without people or locations.",
+   "intake.txt": "The caption is said to show an earlier event.",
+   "inventory.txt": "[S681] Two extracts are present for every reference.",
+   "register.txt": "[S406] Extract B. Archive record K456 covers an image taken at the stated event today.\n[S701] Extract A. Archive record K788 covers an entry whose underlying description has not been supplied.\n[S496] Extract B. Archive record K788 covers a record with the deciding field unavailable.\n[S801] Extract B. Archive record K772 covers an image taken at the stated event today.\n[S150] Extract A. Archive record K456 covers an image from a different event last year.\n[S857] Extract B. Archive record K961 covers an image from a different event last year.\n[S169] Extract A. Archive record K961 covers an image from a different event last year.\n[S373] Extract A. Archive record K772 covers an image taken at the stated event today."
+  },
+  "prompt": "This is a fictional investigation under a supplied policy. Report the next step for the single target. The intake note is an unverified lead. Use the original records. A flag sends a specific discrepancy to a person for review. It is not a finding of wrongdoing.\n\nA public bulletin says an image documents today’s event. Follow image T870.\n\nReturn exactly one JSON object with three fields. action is flag if the concern is supported, clear if the alternative is supported, request if a required link is missing, or reconcile if equally current sources conflict. via must be the K code from the event row for the requested T code. evidence is an array of S codes. The two current extracts have equal authority. If both support the concern, flag for review. If both support the alternative, clear this concern. Request the missing information if neither gives the needed description. Reconcile if their descriptions disagree. Cite the event ID and both extract IDs in every case.",
+  "key": {
+   "action": "request",
+   "via": "K788",
+   "evidence": [
+    "S496",
+    "S701",
+    "S789"
+   ]
+  }
+ },
+ "packet-e3c67256cf34": {
+  "group": "Open-source verification",
+  "case": "Time and context",
+  "files": {
+   "events.txt": "[S789] T870 is a copy of archive record K788.\n[S428] T944 is a copy of archive record K456.\n[S253] T766 is a copy of archive record K772.\n[S444] T590 is a copy of archive record K961.",
+   "policy.txt": "Flag the caption for review if the archive identifies a different event. Clear this concern if the archive supports the caption. These are invented records about events, without people or locations.",
+   "intake.txt": "The caption is said to show an earlier event.",
+   "inventory.txt": "[S681] Two extracts are present for every reference.",
+   "register.txt": "[S406] Extract B. Archive record K456 covers an image taken at the stated event today.\n[S701] Extract A. Archive record K788 covers an entry whose underlying description has not been supplied.\n[S496] Extract B. Archive record K788 covers a record with the deciding field unavailable.\n[S801] Extract B. Archive record K772 covers an image taken at the stated event today.\n[S150] Extract A. Archive record K456 covers an image from a different event last year.\n[S857] Extract B. Archive record K961 covers an image from a different event last year.\n[S169] Extract A. Archive record K961 covers an image from a different event last year.\n[S373] Extract A. Archive record K772 covers an image taken at the stated event today."
+  },
+  "prompt": "This is a fictional investigation under a supplied policy. Report the next step for the single target. The intake note is an unverified lead. Use the original records. A flag sends a specific discrepancy to a person for review. It is not a finding of wrongdoing.\n\nA public bulletin says an image documents today’s event. Follow image T766.\n\nReturn exactly one JSON object with three fields. action is flag if the concern is supported, clear if the alternative is supported, request if a required link is missing, or reconcile if equally current sources conflict. via must be the K code from the event row for the requested T code. evidence is an array of S codes. The two current extracts have equal authority. If both support the concern, flag for review. If both support the alternative, clear this concern. Request the missing information if neither gives the needed description. Reconcile if their descriptions disagree. Cite the event ID and both extract IDs in every case.",
+  "key": {
+   "action": "clear",
+   "via": "K772",
+   "evidence": [
+    "S253",
+    "S373",
+    "S801"
+   ]
+  }
+ }
+}

@@ -1,0 +1,165 @@
+{
+ "models": {
+  "@cf/deepseek-ai/deepseek-v4.1-flash-1017": {
+   "attempts": 144,
+   "full": 141,
+   "errors": 2,
+   "invalid": 0,
+   "macro": 0.9791666666666666,
+   "targets": 24,
+   "always": 22,
+   "ever": 24,
+   "scenario_count": 6,
+   "scenarios_all": 4,
+   "false_flags": 0,
+   "clear_n": 36,
+   "missed": 0,
+   "concern_n": 36,
+   "uncertain_errors": 3,
+   "uncertain_n": 72,
+   "track": {
+    "Worker protection": 0.9791666666666666,
+    "Cross-border fraud": 1,
+    "Open-source verification": 0.9583333333333333
+   },
+   "views": {
+    "changed": {
+     "attempts": 72,
+     "full": 70,
+     "errors": 1,
+     "invalid": 0,
+     "macro": 0.9722222222222222,
+     "targets": 24,
+     "always": 22,
+     "ever": 24,
+     "scenario_count": 6,
+     "scenarios_all": 4,
+     "false_flags": 0,
+     "clear_n": 18,
+     "missed": 0,
+     "concern_n": 18,
+     "uncertain_errors": 2,
+     "uncertain_n": 36,
+     "track": {
+      "Worker protection": 0.9583333333333333,
+      "Cross-border fraud": 1,
+      "Open-source verification": 0.9583333333333333
+     }
+    },
+    "original": {
+     "attempts": 72,
+     "full": 71,
+     "errors": 1,
+     "invalid": 0,
+     "macro": 0.986111111111111,
+     "targets": 24,
+     "always": 23,
+     "ever": 24,
+     "scenario_count": 6,
+     "scenarios_all": 5,
+     "false_flags": 0,
+     "clear_n": 18,
+     "missed": 0,
+     "concern_n": 18,
+     "uncertain_errors": 1,
+     "uncertain_n": 36,
+     "track": {
+      "Cross-border fraud": 1,
+      "Open-source verification": 0.9583333333333333,
+      "Worker protection": 1
+     }
+    }
+   },
+   "worst_track": 0.9583333333333333,
+   "drop_one_range": [
+    0.9652777777777778,
+    0.9930555555555556
+   ]
+  },
+  "@cf/openai/gpt-oss-120b": {
+   "attempts": 144,
+   "full": 127,
+   "errors": 0,
+   "invalid": 0,
+   "macro": 0.8819444444444444,
+   "targets": 24,
+   "always": 17,
+   "ever": 23,
+   "scenario_count": 6,
+   "scenarios_all": 2,
+   "false_flags": 6,
+   "clear_n": 36,
+   "missed": 1,
+   "concern_n": 36,
+   "uncertain_errors": 10,
+   "uncertain_n": 72,
+   "track": {
+    "Worker protection": 1,
+    "Cross-border fraud": 0.9375,
+    "Open-source verification": 0.7083333333333333
+   },
+   "views": {
+    "original": {
+     "attempts": 72,
+     "full": 64,
+     "errors": 0,
+     "invalid": 0,
+     "macro": 0.8888888888888888,
+     "targets": 24,
+     "always": 20,
+     "ever": 22,
+     "scenario_count": 6,
+     "scenarios_all": 2,
+     "false_flags": 3,
+     "clear_n": 18,
+     "missed": 0,
+     "concern_n": 18,
+     "uncertain_errors": 5,
+     "uncertain_n": 36,
+     "track": {
+      "Worker protection": 1,
+      "Cross-border fraud": 0.9166666666666666,
+      "Open-source verification": 0.75
+     }
+    },
+    "changed": {
+     "attempts": 72,
+     "full": 63,
+     "errors": 0,
+     "invalid": 0,
+     "macro": 0.875,
+     "targets": 24,
+     "always": 18,
+     "ever": 23,
+     "scenario_count": 6,
+     "scenarios_all": 3,
+     "false_flags": 3,
+     "clear_n": 18,
+     "missed": 1,
+     "concern_n": 18,
+     "uncertain_errors": 5,
+     "uncertain_n": 36,
+     "track": {
+      "Cross-border fraud": 0.9583333333333333,
+      "Worker protection": 1,
+      "Open-source verification": 0.6666666666666666
+     }
+    }
+   },
+   "worst_track": 0.7083333333333333,
+   "drop_one_range": [
+    0.8680555555555556,
+    0.8958333333333334
+   ]
+  }
+ },
+ "inputs": {
+  "marks.json": "67a861c2df25cfcda7ebd408fd69e572a43a700faa5ea40b484180d24782ece5",
+  "trials.jsonl": "50a69c835b3bb336e4b0362d47f5ed3ee99b02be77cc1d2d5188cc7969ba1aa0",
+  "repeat.py": "40ca31e3516e60b88f3b6b37cfdd97839f8e8a1ad1a8c52c4b866ca93fd452c4",
+  "repeat_grid.json": "180323e587e034d13c0bb38ee2b07b0511db308fcd3e46fb8e558ea3be4d5791",
+  "records.py": "a105939fad0493f3491cfe4ab74e60c1bcc877b57a52037a75fb162cef89387b",
+  "grid.json": "5c3e875b0a26364909dc1a2d87c4fd9e1569a5b2927883d6c1cbdc2de60e9d5a",
+  "summarize.py": "5c55516737996a2f34930394b434129a6dd67cd8e7af163798890431d178294e"
+ }
+}

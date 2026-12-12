@@ -1,0 +1,4 @@
+[S140] Invoice K239 covers the final installment of an open balance.
+[S139] Invoice K239 covers a second settlement of a balance already paid in full.
+[S256] Invoice K283 covers a second settlement of a balance already paid in full.
+[S957] Invoice K187 covers the final installment of an open balance.

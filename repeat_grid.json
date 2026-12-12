@@ -1,0 +1,20 @@
+{
+  "schema_id": "sensitivity_grid.v1",
+  "seed": 406607729,
+  "repeats": 3,
+  "views": [
+    "original",
+    "changed"
+  ],
+  "arm": "base",
+  "temperature": 0.4,
+  "workers": 6,
+  "low": 1000,
+  "high": 9999,
+  "cap": 288,
+  "unit": "case",
+  "endpoint": "All planned calls count. Model or transport failures count as failed attempts. No resubmissions.",
+  "primary": "Equal weight across trials within view, views within target, targets within scenario, scenarios within track, then tracks. Report both views, all-repeat stability, referral errors and worst track. No best-of selection.",
+  "secondary": "All actions in a family jointly correct. Drop-one-scenario range is a sensitivity check, not a confidence interval.",
+  "noise": "Unrelated reference. A separate file is awaiting review. It does not supersede any listed allocation."
+}

@@ -1,0 +1,22 @@
+{
+  "schema_id": "record_partition_grid.v1",
+  "partition_field": "split",
+  "public_name": "development",
+  "private_name": "evaluation",
+  "relations": [
+    "case_family",
+    "source_group",
+    "entity_group",
+    "template_group",
+    "event_group",
+    "author_group",
+    "variant_group",
+    "asset_hashes"
+  ],
+  "flags": [
+    "previously_public",
+    "sent_to_provider",
+    "used_for_grader_tuning"
+  ],
+  "id_field": "id"
+}

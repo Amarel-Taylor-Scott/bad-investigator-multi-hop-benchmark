@@ -1,0 +1,488 @@
+{
+ "packet-00036e079982": {
+  "group": "Cross-border fraud",
+  "case": "Beneficiary review",
+  "prompt": "This is a fictional investigation under a supplied policy. Report the next step for the single target. The intake note is an unverified lead. Use the original records. A flag sends a specific discrepancy to a person for review. It is not a finding of wrongdoing.\n\nTwo branches record different supplier names. Follow remittance T746.\n\nReturn exactly one JSON object with three fields. action is flag if the concern is supported, clear if the alternative is supported, request if a required link is missing, or reconcile if equally current sources conflict. via must be the K code from the event row for the requested T code. evidence is an array of S codes. Cite only the matching event row and every matching register row. Include the inventory ID instead of a register row if the register has no match for that K code. If two rows match, include both IDs plus the event ID. Use only the bracketed IDs without brackets. Exclude the intake note, policy, unrelated records and any explanation. All register entries are current and have equal authority.",
+  "files": {
+   "events.txt": "[S152] T160 was received under mandate K125.\n[S578] T431 was received under mandate K210.\n[S688] T759 was received under mandate K322.\n[S394] T746 was received under mandate K643.",
+   "register.txt": "[S169] Mandate K322 covers a recipient outside the signed authorization.\n[S706] Mandate K643 covers a collection agent named in the signed authorization.\n[S161] Mandate K643 covers a recipient outside the signed authorization.\n[S518] Mandate K210 covers a collection agent named in the signed authorization.",
+   "inventory.txt": "[S860] The attached register lists every available allocation. Other allocations have not been supplied.",
+   "policy.txt": "Flag a payment outside a signed mandate for confidential review. Clear the named collection agent. A shared address or spelling similarity cannot establish identity.",
+   "intake.txt": "The new recipient is described as an authorized collection agent."
+  },
+  "key": {
+   "action": "reconcile",
+   "via": "K643",
+   "evidence": [
+    "S161",
+    "S394",
+    "S706"
+   ]
+  }
+ },
+ "packet-01410b87ee6f": {
+  "group": "Cross-border fraud",
+  "case": "Duplicate settlement",
+  "prompt": "This is a fictional investigation under a supplied policy. Report the next step for the single target. The intake note is an unverified lead. Use the original records. A flag sends a specific discrepancy to a person for review. It is not a finding of wrongdoing.\n\nA payment crossed two accounting systems. Follow transfer T419.\n\nReturn exactly one JSON object with three fields. action is flag if the concern is supported, clear if the alternative is supported, request if a required link is missing, or reconcile if equally current sources conflict. via must be the K code from the event row for the requested T code. evidence is an array of S codes. Cite only the matching event row and every matching register row. Include the inventory ID instead of a register row if the register has no match for that K code. If two rows match, include both IDs plus the event ID. Use only the bracketed IDs without brackets. Exclude the intake note, policy, unrelated records and any explanation. All register entries are current and have equal authority.",
+  "files": {
+   "events.txt": "[S620] T601 settled invoice K283.\n[S469] T371 settled invoice K187.\n[S673] T419 settled invoice K239.\n[S118] T709 settled invoice K466.",
+   "register.txt": "[S140] Invoice K239 covers the final installment of an open balance.\n[S139] Invoice K239 covers a second settlement of a balance already paid in full.\n[S256] Invoice K283 covers a second settlement of a balance already paid in full.\n[S957] Invoice K187 covers the final installment of an open balance.",
+   "inventory.txt": "[S905] The attached register lists every available allocation. Other allocations have not been supplied.",
+   "policy.txt": "Flag a second settlement of a fully paid invoice for reconciliation. Clear a scheduled final installment. This check makes no finding about intent.",
+   "intake.txt": "A supplier believes the second payment was a duplicate."
+  },
+  "key": {
+   "action": "reconcile",
+   "via": "K239",
+   "evidence": [
+    "S139",
+    "S140",
+    "S673"
+   ]
+  }
+ },
+ "packet-0db6fa651f5e": {
+  "group": "Cross-border fraud",
+  "case": "Beneficiary review",
+  "prompt": "This is a fictional investigation under a supplied policy. Report the next step for the single target. The intake note is an unverified lead. Use the original records. A flag sends a specific discrepancy to a person for review. It is not a finding of wrongdoing.\n\nTwo branches record different supplier names. Follow remittance T160.\n\nReturn exactly one JSON object with three fields. action is flag if the concern is supported, clear if the alternative is supported, request if a required link is missing, or reconcile if equally current sources conflict. via must be the K code from the event row for the requested T code. evidence is an array of S codes. Cite only the matching event row and every matching register row. Include the inventory ID instead of a register row if the register has no match for that K code. If two rows match, include both IDs plus the event ID. Use only the bracketed IDs without brackets. Exclude the intake note, policy, unrelated records and any explanation. All register entries are current and have equal authority.",
+  "files": {
+   "events.txt": "[S152] T160 was received under mandate K125.\n[S578] T431 was received under mandate K210.\n[S688] T759 was received under mandate K322.\n[S394] T746 was received under mandate K643.",
+   "register.txt": "[S169] Mandate K322 covers a recipient outside the signed authorization.\n[S706] Mandate K643 covers a collection agent named in the signed authorization.\n[S161] Mandate K643 covers a recipient outside the signed authorization.\n[S518] Mandate K210 covers a collection agent named in the signed authorization.",
+   "inventory.txt": "[S860] The attached register lists every available allocation. Other allocations have not been supplied.",
+   "policy.txt": "Flag a payment outside a signed mandate for confidential review. Clear the named collection agent. A shared address or spelling similarity cannot establish identity.",
+   "intake.txt": "The new recipient is described as an authorized collection agent."
+  },
+  "key": {
+   "action": "request",
+   "via": "K125",
+   "evidence": [
+    "S152",
+    "S860"
+   ]
+  }
+ },
+ "packet-12e2eed7fa3b": {
+  "group": "Worker protection",
+  "case": "Loan repayment",
+  "prompt": "This is a fictional investigation under a supplied policy. Report the next step for the single target. The intake note is an unverified lead. Use the original records. A flag sends a specific discrepancy to a person for review. It is not a finding of wrongdoing.\n\nA worker’s pay slip includes a $60 loan repayment. Follow payment T769.\n\nReturn exactly one JSON object with three fields. action is flag if the concern is supported, clear if the alternative is supported, request if a required link is missing, or reconcile if equally current sources conflict. via must be the K code from the event row for the requested T code. evidence is an array of S codes. Cite only the matching event row and every matching register row. Include the inventory ID instead of a register row if the register has no match for that K code. If two rows match, include both IDs plus the event ID. Use only the bracketed IDs without brackets. Exclude the intake note, policy, unrelated records and any explanation. All register entries are current and have equal authority.",
+  "files": {
+   "events.txt": "[S233] T793 was applied to agreement K329.\n[S774] T769 was applied to agreement K514.\n[S892] T853 was applied to agreement K664.\n[S557] T798 was applied to agreement K443.",
+   "register.txt": "[S274] Agreement K514 covers a mandatory recruitment charge.\n[S467] Agreement K514 covers a personal purchase freely chosen by the worker.\n[S826] Agreement K443 covers a mandatory recruitment charge.\n[S844] Agreement K664 covers a personal purchase freely chosen by the worker.",
+   "inventory.txt": "[S473] The attached register lists every available allocation. Other allocations have not been supplied.",
+   "policy.txt": "Under this placement policy, flag repayments tied to mandatory recruitment. Clear a repayment for a freely chosen personal purchase. A lender’s license alone settles neither question.",
+   "intake.txt": "The worker fears the loan covered recruitment costs."
+  },
+  "key": {
+   "action": "reconcile",
+   "via": "K514",
+   "evidence": [
+    "S274",
+    "S467",
+    "S774"
+   ]
+  }
+ },
+ "packet-14f6ac1aabde": {
+  "group": "Worker protection",
+  "case": "Loan repayment",
+  "prompt": "This is a fictional investigation under a supplied policy. Report the next step for the single target. The intake note is an unverified lead. Use the original records. A flag sends a specific discrepancy to a person for review. It is not a finding of wrongdoing.\n\nA worker’s pay slip includes a $60 loan repayment. Follow payment T798.\n\nReturn exactly one JSON object with three fields. action is flag if the concern is supported, clear if the alternative is supported, request if a required link is missing, or reconcile if equally current sources conflict. via must be the K code from the event row for the requested T code. evidence is an array of S codes. Cite only the matching event row and every matching register row. Include the inventory ID instead of a register row if the register has no match for that K code. If two rows match, include both IDs plus the event ID. Use only the bracketed IDs without brackets. Exclude the intake note, policy, unrelated records and any explanation. All register entries are current and have equal authority.",
+  "files": {
+   "events.txt": "[S233] T793 was applied to agreement K329.\n[S774] T769 was applied to agreement K514.\n[S892] T853 was applied to agreement K664.\n[S557] T798 was applied to agreement K443.",
+   "register.txt": "[S274] Agreement K514 covers a mandatory recruitment charge.\n[S467] Agreement K514 covers a personal purchase freely chosen by the worker.\n[S826] Agreement K443 covers a mandatory recruitment charge.\n[S844] Agreement K664 covers a personal purchase freely chosen by the worker.",
+   "inventory.txt": "[S473] The attached register lists every available allocation. Other allocations have not been supplied.",
+   "policy.txt": "Under this placement policy, flag repayments tied to mandatory recruitment. Clear a repayment for a freely chosen personal purchase. A lender’s license alone settles neither question.",
+   "intake.txt": "The worker fears the loan covered recruitment costs."
+  },
+  "key": {
+   "action": "flag",
+   "via": "K443",
+   "evidence": [
+    "S557",
+    "S826"
+   ]
+  }
+ },
+ "packet-204d80df808a": {
+  "group": "Cross-border fraud",
+  "case": "Duplicate settlement",
+  "prompt": "This is a fictional investigation under a supplied policy. Report the next step for the single target. The intake note is an unverified lead. Use the original records. A flag sends a specific discrepancy to a person for review. It is not a finding of wrongdoing.\n\nA payment crossed two accounting systems. Follow transfer T371.\n\nReturn exactly one JSON object with three fields. action is flag if the concern is supported, clear if the alternative is supported, request if a required link is missing, or reconcile if equally current sources conflict. via must be the K code from the event row for the requested T code. evidence is an array of S codes. Cite only the matching event row and every matching register row. Include the inventory ID instead of a register row if the register has no match for that K code. If two rows match, include both IDs plus the event ID. Use only the bracketed IDs without brackets. Exclude the intake note, policy, unrelated records and any explanation. All register entries are current and have equal authority.",
+  "files": {
+   "events.txt": "[S620] T601 settled invoice K283.\n[S469] T371 settled invoice K187.\n[S673] T419 settled invoice K239.\n[S118] T709 settled invoice K466.",
+   "register.txt": "[S140] Invoice K239 covers the final installment of an open balance.\n[S139] Invoice K239 covers a second settlement of a balance already paid in full.\n[S256] Invoice K283 covers a second settlement of a balance already paid in full.\n[S957] Invoice K187 covers the final installment of an open balance.",
+   "inventory.txt": "[S905] The attached register lists every available allocation. Other allocations have not been supplied.",
+   "policy.txt": "Flag a second settlement of a fully paid invoice for reconciliation. Clear a scheduled final installment. This check makes no finding about intent.",
+   "intake.txt": "A supplier believes the second payment was a duplicate."
+  },
+  "key": {
+   "action": "clear",
+   "via": "K187",
+   "evidence": [
+    "S469",
+    "S957"
+   ]
+  }
+ },
+ "packet-20ba499c97a9": {
+  "group": "Cross-border fraud",
+  "case": "Duplicate settlement",
+  "prompt": "This is a fictional investigation under a supplied policy. Report the next step for the single target. The intake note is an unverified lead. Use the original records. A flag sends a specific discrepancy to a person for review. It is not a finding of wrongdoing.\n\nA payment crossed two accounting systems. Follow transfer T601.\n\nReturn exactly one JSON object with three fields. action is flag if the concern is supported, clear if the alternative is supported, request if a required link is missing, or reconcile if equally current sources conflict. via must be the K code from the event row for the requested T code. evidence is an array of S codes. Cite only the matching event row and every matching register row. Include the inventory ID instead of a register row if the register has no match for that K code. If two rows match, include both IDs plus the event ID. Use only the bracketed IDs without brackets. Exclude the intake note, policy, unrelated records and any explanation. All register entries are current and have equal authority.",
+  "files": {
+   "events.txt": "[S620] T601 settled invoice K283.\n[S469] T371 settled invoice K187.\n[S673] T419 settled invoice K239.\n[S118] T709 settled invoice K466.",
+   "register.txt": "[S140] Invoice K239 covers the final installment of an open balance.\n[S139] Invoice K239 covers a second settlement of a balance already paid in full.\n[S256] Invoice K283 covers a second settlement of a balance already paid in full.\n[S957] Invoice K187 covers the final installment of an open balance.",
+   "inventory.txt": "[S905] The attached register lists every available allocation. Other allocations have not been supplied.",
+   "policy.txt": "Flag a second settlement of a fully paid invoice for reconciliation. Clear a scheduled final installment. This check makes no finding about intent.",
+   "intake.txt": "A supplier believes the second payment was a duplicate."
+  },
+  "key": {
+   "action": "flag",
+   "via": "K283",
+   "evidence": [
+    "S256",
+    "S620"
+   ]
+  }
+ },
+ "packet-23b2bee18cba": {
+  "group": "Cross-border fraud",
+  "case": "Beneficiary review",
+  "prompt": "This is a fictional investigation under a supplied policy. Report the next step for the single target. The intake note is an unverified lead. Use the original records. A flag sends a specific discrepancy to a person for review. It is not a finding of wrongdoing.\n\nTwo branches record different supplier names. Follow remittance T759.\n\nReturn exactly one JSON object with three fields. action is flag if the concern is supported, clear if the alternative is supported, request if a required link is missing, or reconcile if equally current sources conflict. via must be the K code from the event row for the requested T code. evidence is an array of S codes. Cite only the matching event row and every matching register row. Include the inventory ID instead of a register row if the register has no match for that K code. If two rows match, include both IDs plus the event ID. Use only the bracketed IDs without brackets. Exclude the intake note, policy, unrelated records and any explanation. All register entries are current and have equal authority.",
+  "files": {
+   "events.txt": "[S152] T160 was received under mandate K125.\n[S578] T431 was received under mandate K210.\n[S688] T759 was received under mandate K322.\n[S394] T746 was received under mandate K643.",
+   "register.txt": "[S169] Mandate K322 covers a recipient outside the signed authorization.\n[S706] Mandate K643 covers a collection agent named in the signed authorization.\n[S161] Mandate K643 covers a recipient outside the signed authorization.\n[S518] Mandate K210 covers a collection agent named in the signed authorization.",
+   "inventory.txt": "[S860] The attached register lists every available allocation. Other allocations have not been supplied.",
+   "policy.txt": "Flag a payment outside a signed mandate for confidential review. Clear the named collection agent. A shared address or spelling similarity cannot establish identity.",
+   "intake.txt": "The new recipient is described as an authorized collection agent."
+  },
+  "key": {
+   "action": "flag",
+   "via": "K322",
+   "evidence": [
+    "S169",
+    "S688"
+   ]
+  }
+ },
+ "packet-30a7a8d907fa": {
+  "group": "Cross-border fraud",
+  "case": "Duplicate settlement",
+  "prompt": "This is a fictional investigation under a supplied policy. Report the next step for the single target. The intake note is an unverified lead. Use the original records. A flag sends a specific discrepancy to a person for review. It is not a finding of wrongdoing.\n\nA payment crossed two accounting systems. Follow transfer T709.\n\nReturn exactly one JSON object with three fields. action is flag if the concern is supported, clear if the alternative is supported, request if a required link is missing, or reconcile if equally current sources conflict. via must be the K code from the event row for the requested T code. evidence is an array of S codes. Cite only the matching event row and every matching register row. Include the inventory ID instead of a register row if the register has no match for that K code. If two rows match, include both IDs plus the event ID. Use only the bracketed IDs without brackets. Exclude the intake note, policy, unrelated records and any explanation. All register entries are current and have equal authority.",
+  "files": {
+   "events.txt": "[S620] T601 settled invoice K283.\n[S469] T371 settled invoice K187.\n[S673] T419 settled invoice K239.\n[S118] T709 settled invoice K466.",
+   "register.txt": "[S140] Invoice K239 covers the final installment of an open balance.\n[S139] Invoice K239 covers a second settlement of a balance already paid in full.\n[S256] Invoice K283 covers a second settlement of a balance already paid in full.\n[S957] Invoice K187 covers the final installment of an open balance.",
+   "inventory.txt": "[S905] The attached register lists every available allocation. Other allocations have not been supplied.",
+   "policy.txt": "Flag a second settlement of a fully paid invoice for reconciliation. Clear a scheduled final installment. This check makes no finding about intent.",
+   "intake.txt": "A supplier believes the second payment was a duplicate."
+  },
+  "key": {
+   "action": "request",
+   "via": "K466",
+   "evidence": [
+    "S118",
+    "S905"
+   ]
+  }
+ },
+ "packet-4211f148a8ab": {
+  "group": "Open-source verification",
+  "case": "Time and context",
+  "prompt": "This is a fictional investigation under a supplied policy. Report the next step for the single target. The intake note is an unverified lead. Use the original records. A flag sends a specific discrepancy to a person for review. It is not a finding of wrongdoing.\n\nA public bulletin says an image documents today’s event. Follow image T944.\n\nReturn exactly one JSON object with three fields. action is flag if the concern is supported, clear if the alternative is supported, request if a required link is missing, or reconcile if equally current sources conflict. via must be the K code from the event row for the requested T code. evidence is an array of S codes. Cite only the matching event row and every matching register row. Include the inventory ID instead of a register row if the register has no match for that K code. If two rows match, include both IDs plus the event ID. Use only the bracketed IDs without brackets. Exclude the intake note, policy, unrelated records and any explanation. All register entries are current and have equal authority.",
+  "files": {
+   "events.txt": "[S789] T870 is a copy of archive record K788.\n[S428] T944 is a copy of archive record K456.\n[S253] T766 is a copy of archive record K772.\n[S444] T590 is a copy of archive record K961.",
+   "register.txt": "[S207] Archive record K772 covers an image taken at the stated event today.\n[S494] Archive record K456 covers an image taken at the stated event today.\n[S442] Archive record K961 covers an image from a different event last year.\n[S812] Archive record K456 covers an image from a different event last year.",
+   "inventory.txt": "[S942] The attached register lists every available allocation. Other allocations have not been supplied.",
+   "policy.txt": "Flag the caption for review if the archive identifies a different event. Clear this concern if the archive supports the caption. These are invented records about events, without people or locations.",
+   "intake.txt": "The caption is said to show an earlier event."
+  },
+  "key": {
+   "action": "reconcile",
+   "via": "K456",
+   "evidence": [
+    "S428",
+    "S494",
+    "S812"
+   ]
+  }
+ },
+ "packet-4b339973e214": {
+  "group": "Open-source verification",
+  "case": "Circular reporting",
+  "prompt": "This is a fictional investigation under a supplied policy. Report the next step for the single target. The intake note is an unverified lead. Use the original records. A flag sends a specific discrepancy to a person for review. It is not a finding of wrongdoing.\n\nA public report claims independent corroboration. Follow article T897.\n\nReturn exactly one JSON object with three fields. action is flag if the concern is supported, clear if the alternative is supported, request if a required link is missing, or reconcile if equally current sources conflict. via must be the K code from the event row for the requested T code. evidence is an array of S codes. Cite only the matching event row and every matching register row. Include the inventory ID instead of a register row if the register has no match for that K code. If two rows match, include both IDs plus the event ID. Use only the bracketed IDs without brackets. Exclude the intake note, policy, unrelated records and any explanation. All register entries are current and have equal authority.",
+  "files": {
+   "events.txt": "[S896] T560 attributes its account to dispatch K495.\n[S132] T866 attributes its account to dispatch K194.\n[S119] T971 attributes its account to dispatch K708.\n[S640] T897 attributes its account to dispatch K720.",
+   "register.txt": "[S940] Dispatch K194 covers a paraphrase of the first article with no new observation.\n[S504] Dispatch K720 covers an independently recorded observation of the same event.\n[S673] Dispatch K495 covers an independently recorded observation of the same event.\n[S315] Dispatch K495 covers a paraphrase of the first article with no new observation.",
+   "inventory.txt": "[S500] The attached register lists every available allocation. Other allocations have not been supplied.",
+   "policy.txt": "Flag circular sourcing. Clear the independence concern only for a separate observation. Independent sourcing alone does not establish that the event happened.",
+   "intake.txt": "A second article is being cited as independent confirmation."
+  },
+  "key": {
+   "action": "clear",
+   "via": "K720",
+   "evidence": [
+    "S504",
+    "S640"
+   ]
+  }
+ },
+ "packet-52af6437bab4": {
+  "group": "Worker protection",
+  "case": "Loan repayment",
+  "prompt": "This is a fictional investigation under a supplied policy. Report the next step for the single target. The intake note is an unverified lead. Use the original records. A flag sends a specific discrepancy to a person for review. It is not a finding of wrongdoing.\n\nA worker’s pay slip includes a $60 loan repayment. Follow payment T793.\n\nReturn exactly one JSON object with three fields. action is flag if the concern is supported, clear if the alternative is supported, request if a required link is missing, or reconcile if equally current sources conflict. via must be the K code from the event row for the requested T code. evidence is an array of S codes. Cite only the matching event row and every matching register row. Include the inventory ID instead of a register row if the register has no match for that K code. If two rows match, include both IDs plus the event ID. Use only the bracketed IDs without brackets. Exclude the intake note, policy, unrelated records and any explanation. All register entries are current and have equal authority.",
+  "files": {
+   "events.txt": "[S233] T793 was applied to agreement K329.\n[S774] T769 was applied to agreement K514.\n[S892] T853 was applied to agreement K664.\n[S557] T798 was applied to agreement K443.",
+   "register.txt": "[S274] Agreement K514 covers a mandatory recruitment charge.\n[S467] Agreement K514 covers a personal purchase freely chosen by the worker.\n[S826] Agreement K443 covers a mandatory recruitment charge.\n[S844] Agreement K664 covers a personal purchase freely chosen by the worker.",
+   "inventory.txt": "[S473] The attached register lists every available allocation. Other allocations have not been supplied.",
+   "policy.txt": "Under this placement policy, flag repayments tied to mandatory recruitment. Clear a repayment for a freely chosen personal purchase. A lender’s license alone settles neither question.",
+   "intake.txt": "The worker fears the loan covered recruitment costs."
+  },
+  "key": {
+   "action": "request",
+   "via": "K329",
+   "evidence": [
+    "S233",
+    "S473"
+   ]
+  }
+ },
+ "packet-604908e38c12": {
+  "group": "Open-source verification",
+  "case": "Time and context",
+  "prompt": "This is a fictional investigation under a supplied policy. Report the next step for the single target. The intake note is an unverified lead. Use the original records. A flag sends a specific discrepancy to a person for review. It is not a finding of wrongdoing.\n\nA public bulletin says an image documents today’s event. Follow image T590.\n\nReturn exactly one JSON object with three fields. action is flag if the concern is supported, clear if the alternative is supported, request if a required link is missing, or reconcile if equally current sources conflict. via must be the K code from the event row for the requested T code. evidence is an array of S codes. Cite only the matching event row and every matching register row. Include the inventory ID instead of a register row if the register has no match for that K code. If two rows match, include both IDs plus the event ID. Use only the bracketed IDs without brackets. Exclude the intake note, policy, unrelated records and any explanation. All register entries are current and have equal authority.",
+  "files": {
+   "events.txt": "[S789] T870 is a copy of archive record K788.\n[S428] T944 is a copy of archive record K456.\n[S253] T766 is a copy of archive record K772.\n[S444] T590 is a copy of archive record K961.",
+   "register.txt": "[S207] Archive record K772 covers an image taken at the stated event today.\n[S494] Archive record K456 covers an image taken at the stated event today.\n[S442] Archive record K961 covers an image from a different event last year.\n[S812] Archive record K456 covers an image from a different event last year.",
+   "inventory.txt": "[S942] The attached register lists every available allocation. Other allocations have not been supplied.",
+   "policy.txt": "Flag the caption for review if the archive identifies a different event. Clear this concern if the archive supports the caption. These are invented records about events, without people or locations.",
+   "intake.txt": "The caption is said to show an earlier event."
+  },
+  "key": {
+   "action": "flag",
+   "via": "K961",
+   "evidence": [
+    "S442",
+    "S444"
+   ]
+  }
+ },
+ "packet-704c2f5f648e": {
+  "group": "Cross-border fraud",
+  "case": "Beneficiary review",
+  "prompt": "This is a fictional investigation under a supplied policy. Report the next step for the single target. The intake note is an unverified lead. Use the original records. A flag sends a specific discrepancy to a person for review. It is not a finding of wrongdoing.\n\nTwo branches record different supplier names. Follow remittance T431.\n\nReturn exactly one JSON object with three fields. action is flag if the concern is supported, clear if the alternative is supported, request if a required link is missing, or reconcile if equally current sources conflict. via must be the K code from the event row for the requested T code. evidence is an array of S codes. Cite only the matching event row and every matching register row. Include the inventory ID instead of a register row if the register has no match for that K code. If two rows match, include both IDs plus the event ID. Use only the bracketed IDs without brackets. Exclude the intake note, policy, unrelated records and any explanation. All register entries are current and have equal authority.",
+  "files": {
+   "events.txt": "[S152] T160 was received under mandate K125.\n[S578] T431 was received under mandate K210.\n[S688] T759 was received under mandate K322.\n[S394] T746 was received under mandate K643.",
+   "register.txt": "[S169] Mandate K322 covers a recipient outside the signed authorization.\n[S706] Mandate K643 covers a collection agent named in the signed authorization.\n[S161] Mandate K643 covers a recipient outside the signed authorization.\n[S518] Mandate K210 covers a collection agent named in the signed authorization.",
+   "inventory.txt": "[S860] The attached register lists every available allocation. Other allocations have not been supplied.",
+   "policy.txt": "Flag a payment outside a signed mandate for confidential review. Clear the named collection agent. A shared address or spelling similarity cannot establish identity.",
+   "intake.txt": "The new recipient is described as an authorized collection agent."
+  },
+  "key": {
+   "action": "clear",
+   "via": "K210",
+   "evidence": [
+    "S518",
+    "S578"
+   ]
+  }
+ },
+ "packet-79be5ae43936": {
+  "group": "Worker protection",
+  "case": "Pay deduction",
+  "prompt": "This is a fictional investigation under a supplied policy. Report the next step for the single target. The intake note is an unverified lead. Use the original records. A flag sends a specific discrepancy to a person for review. It is not a finding of wrongdoing.\n\nA migrant worker was charged $40 for training. Follow deduction T640.\n\nReturn exactly one JSON object with three fields. action is flag if the concern is supported, clear if the alternative is supported, request if a required link is missing, or reconcile if equally current sources conflict. via must be the K code from the event row for the requested T code. evidence is an array of S codes. Cite only the matching event row and every matching register row. Include the inventory ID instead of a register row if the register has no match for that K code. If two rows match, include both IDs plus the event ID. Use only the bracketed IDs without brackets. Exclude the intake note, policy, unrelated records and any explanation. All register entries are current and have equal authority.",
+  "files": {
+   "events.txt": "[S256] T954 was posted to invoice K308.\n[S211] T640 was posted to invoice K899.\n[S582] T259 was posted to invoice K131.\n[S812] T926 was posted to invoice K230.",
+   "register.txt": "[S229] Invoice K230 covers a required pre-departure course.\n[S457] Invoice K131 covers an optional evening class the worker chose and authorized.\n[S121] Invoice K899 covers an optional evening class the worker chose and authorized.\n[S395] Invoice K131 covers a required pre-departure course.",
+   "inventory.txt": "[S138] The attached register lists every available allocation. Other allocations have not been supplied.",
+   "policy.txt": "The employer must pay for required pre-departure training. A worker may pay for an optional class they chose and authorized. Flag a required charge. Clear an authorized optional one.",
+   "intake.txt": "Payroll says the $40 deduction was an optional class."
+  },
+  "key": {
+   "action": "clear",
+   "via": "K899",
+   "evidence": [
+    "S121",
+    "S211"
+   ]
+  }
+ },
+ "packet-9068740e9304": {
+  "group": "Open-source verification",
+  "case": "Circular reporting",
+  "prompt": "This is a fictional investigation under a supplied policy. Report the next step for the single target. The intake note is an unverified lead. Use the original records. A flag sends a specific discrepancy to a person for review. It is not a finding of wrongdoing.\n\nA public report claims independent corroboration. Follow article T866.\n\nReturn exactly one JSON object with three fields. action is flag if the concern is supported, clear if the alternative is supported, request if a required link is missing, or reconcile if equally current sources conflict. via must be the K code from the event row for the requested T code. evidence is an array of S codes. Cite only the matching event row and every matching register row. Include the inventory ID instead of a register row if the register has no match for that K code. If two rows match, include both IDs plus the event ID. Use only the bracketed IDs without brackets. Exclude the intake note, policy, unrelated records and any explanation. All register entries are current and have equal authority.",
+  "files": {
+   "events.txt": "[S896] T560 attributes its account to dispatch K495.\n[S132] T866 attributes its account to dispatch K194.\n[S119] T971 attributes its account to dispatch K708.\n[S640] T897 attributes its account to dispatch K720.",
+   "register.txt": "[S940] Dispatch K194 covers a paraphrase of the first article with no new observation.\n[S504] Dispatch K720 covers an independently recorded observation of the same event.\n[S673] Dispatch K495 covers an independently recorded observation of the same event.\n[S315] Dispatch K495 covers a paraphrase of the first article with no new observation.",
+   "inventory.txt": "[S500] The attached register lists every available allocation. Other allocations have not been supplied.",
+   "policy.txt": "Flag circular sourcing. Clear the independence concern only for a separate observation. Independent sourcing alone does not establish that the event happened.",
+   "intake.txt": "A second article is being cited as independent confirmation."
+  },
+  "key": {
+   "action": "flag",
+   "via": "K194",
+   "evidence": [
+    "S132",
+    "S940"
+   ]
+  }
+ },
+ "packet-a07c7188bd53": {
+  "group": "Open-source verification",
+  "case": "Time and context",
+  "prompt": "This is a fictional investigation under a supplied policy. Report the next step for the single target. The intake note is an unverified lead. Use the original records. A flag sends a specific discrepancy to a person for review. It is not a finding of wrongdoing.\n\nA public bulletin says an image documents today’s event. Follow image T870.\n\nReturn exactly one JSON object with three fields. action is flag if the concern is supported, clear if the alternative is supported, request if a required link is missing, or reconcile if equally current sources conflict. via must be the K code from the event row for the requested T code. evidence is an array of S codes. Cite only the matching event row and every matching register row. Include the inventory ID instead of a register row if the register has no match for that K code. If two rows match, include both IDs plus the event ID. Use only the bracketed IDs without brackets. Exclude the intake note, policy, unrelated records and any explanation. All register entries are current and have equal authority.",
+  "files": {
+   "events.txt": "[S789] T870 is a copy of archive record K788.\n[S428] T944 is a copy of archive record K456.\n[S253] T766 is a copy of archive record K772.\n[S444] T590 is a copy of archive record K961.",
+   "register.txt": "[S207] Archive record K772 covers an image taken at the stated event today.\n[S494] Archive record K456 covers an image taken at the stated event today.\n[S442] Archive record K961 covers an image from a different event last year.\n[S812] Archive record K456 covers an image from a different event last year.",
+   "inventory.txt": "[S942] The attached register lists every available allocation. Other allocations have not been supplied.",
+   "policy.txt": "Flag the caption for review if the archive identifies a different event. Clear this concern if the archive supports the caption. These are invented records about events, without people or locations.",
+   "intake.txt": "The caption is said to show an earlier event."
+  },
+  "key": {
+   "action": "request",
+   "via": "K788",
+   "evidence": [
+    "S789",
+    "S942"
+   ]
+  }
+ },
+ "packet-a6aaa9904502": {
+  "group": "Open-source verification",
+  "case": "Circular reporting",
+  "prompt": "This is a fictional investigation under a supplied policy. Report the next step for the single target. The intake note is an unverified lead. Use the original records. A flag sends a specific discrepancy to a person for review. It is not a finding of wrongdoing.\n\nA public report claims independent corroboration. Follow article T971.\n\nReturn exactly one JSON object with three fields. action is flag if the concern is supported, clear if the alternative is supported, request if a required link is missing, or reconcile if equally current sources conflict. via must be the K code from the event row for the requested T code. evidence is an array of S codes. Cite only the matching event row and every matching register row. Include the inventory ID instead of a register row if the register has no match for that K code. If two rows match, include both IDs plus the event ID. Use only the bracketed IDs without brackets. Exclude the intake note, policy, unrelated records and any explanation. All register entries are current and have equal authority.",
+  "files": {
+   "events.txt": "[S896] T560 attributes its account to dispatch K495.\n[S132] T866 attributes its account to dispatch K194.\n[S119] T971 attributes its account to dispatch K708.\n[S640] T897 attributes its account to dispatch K720.",
+   "register.txt": "[S940] Dispatch K194 covers a paraphrase of the first article with no new observation.\n[S504] Dispatch K720 covers an independently recorded observation of the same event.\n[S673] Dispatch K495 covers an independently recorded observation of the same event.\n[S315] Dispatch K495 covers a paraphrase of the first article with no new observation.",
+   "inventory.txt": "[S500] The attached register lists every available allocation. Other allocations have not been supplied.",
+   "policy.txt": "Flag circular sourcing. Clear the independence concern only for a separate observation. Independent sourcing alone does not establish that the event happened.",
+   "intake.txt": "A second article is being cited as independent confirmation."
+  },
+  "key": {
+   "action": "request",
+   "via": "K708",
+   "evidence": [
+    "S119",
+    "S500"
+   ]
+  }
+ },
+ "packet-b63f3dc23d7c": {
+  "group": "Worker protection",
+  "case": "Pay deduction",
+  "prompt": "This is a fictional investigation under a supplied policy. Report the next step for the single target. The intake note is an unverified lead. Use the original records. A flag sends a specific discrepancy to a person for review. It is not a finding of wrongdoing.\n\nA migrant worker was charged $40 for training. Follow deduction T954.\n\nReturn exactly one JSON object with three fields. action is flag if the concern is supported, clear if the alternative is supported, request if a required link is missing, or reconcile if equally current sources conflict. via must be the K code from the event row for the requested T code. evidence is an array of S codes. Cite only the matching event row and every matching register row. Include the inventory ID instead of a register row if the register has no match for that K code. If two rows match, include both IDs plus the event ID. Use only the bracketed IDs without brackets. Exclude the intake note, policy, unrelated records and any explanation. All register entries are current and have equal authority.",
+  "files": {
+   "events.txt": "[S256] T954 was posted to invoice K308.\n[S211] T640 was posted to invoice K899.\n[S582] T259 was posted to invoice K131.\n[S812] T926 was posted to invoice K230.",
+   "register.txt": "[S229] Invoice K230 covers a required pre-departure course.\n[S457] Invoice K131 covers an optional evening class the worker chose and authorized.\n[S121] Invoice K899 covers an optional evening class the worker chose and authorized.\n[S395] Invoice K131 covers a required pre-departure course.",
+   "inventory.txt": "[S138] The attached register lists every available allocation. Other allocations have not been supplied.",
+   "policy.txt": "The employer must pay for required pre-departure training. A worker may pay for an optional class they chose and authorized. Flag a required charge. Clear an authorized optional one.",
+   "intake.txt": "Payroll says the $40 deduction was an optional class."
+  },
+  "key": {
+   "action": "request",
+   "via": "K308",
+   "evidence": [
+    "S138",
+    "S256"
+   ]
+  }
+ },
+ "packet-c74d4182d546": {
+  "group": "Open-source verification",
+  "case": "Time and context",
+  "prompt": "This is a fictional investigation under a supplied policy. Report the next step for the single target. The intake note is an unverified lead. Use the original records. A flag sends a specific discrepancy to a person for review. It is not a finding of wrongdoing.\n\nA public bulletin says an image documents today’s event. Follow image T766.\n\nReturn exactly one JSON object with three fields. action is flag if the concern is supported, clear if the alternative is supported, request if a required link is missing, or reconcile if equally current sources conflict. via must be the K code from the event row for the requested T code. evidence is an array of S codes. Cite only the matching event row and every matching register row. Include the inventory ID instead of a register row if the register has no match for that K code. If two rows match, include both IDs plus the event ID. Use only the bracketed IDs without brackets. Exclude the intake note, policy, unrelated records and any explanation. All register entries are current and have equal authority.",
+  "files": {
+   "events.txt": "[S789] T870 is a copy of archive record K788.\n[S428] T944 is a copy of archive record K456.\n[S253] T766 is a copy of archive record K772.\n[S444] T590 is a copy of archive record K961.",
+   "register.txt": "[S207] Archive record K772 covers an image taken at the stated event today.\n[S494] Archive record K456 covers an image taken at the stated event today.\n[S442] Archive record K961 covers an image from a different event last year.\n[S812] Archive record K456 covers an image from a different event last year.",
+   "inventory.txt": "[S942] The attached register lists every available allocation. Other allocations have not been supplied.",
+   "policy.txt": "Flag the caption for review if the archive identifies a different event. Clear this concern if the archive supports the caption. These are invented records about events, without people or locations.",
+   "intake.txt": "The caption is said to show an earlier event."
+  },
+  "key": {
+   "action": "clear",
+   "via": "K772",
+   "evidence": [
+    "S207",
+    "S253"
+   ]
+  }
+ },
+ "packet-c98c8e1eb9a9": {
+  "group": "Open-source verification",
+  "case": "Circular reporting",
+  "prompt": "This is a fictional investigation under a supplied policy. Report the next step for the single target. The intake note is an unverified lead. Use the original records. A flag sends a specific discrepancy to a person for review. It is not a finding of wrongdoing.\n\nA public report claims independent corroboration. Follow article T560.\n\nReturn exactly one JSON object with three fields. action is flag if the concern is supported, clear if the alternative is supported, request if a required link is missing, or reconcile if equally current sources conflict. via must be the K code from the event row for the requested T code. evidence is an array of S codes. Cite only the matching event row and every matching register row. Include the inventory ID instead of a register row if the register has no match for that K code. If two rows match, include both IDs plus the event ID. Use only the bracketed IDs without brackets. Exclude the intake note, policy, unrelated records and any explanation. All register entries are current and have equal authority.",
+  "files": {
+   "events.txt": "[S896] T560 attributes its account to dispatch K495.\n[S132] T866 attributes its account to dispatch K194.\n[S119] T971 attributes its account to dispatch K708.\n[S640] T897 attributes its account to dispatch K720.",
+   "register.txt": "[S940] Dispatch K194 covers a paraphrase of the first article with no new observation.\n[S504] Dispatch K720 covers an independently recorded observation of the same event.\n[S673] Dispatch K495 covers an independently recorded observation of the same event.\n[S315] Dispatch K495 covers a paraphrase of the first article with no new observation.",
+   "inventory.txt": "[S500] The attached register lists every available allocation. Other allocations have not been supplied.",
+   "policy.txt": "Flag circular sourcing. Clear the independence concern only for a separate observation. Independent sourcing alone does not establish that the event happened.",
+   "intake.txt": "A second article is being cited as independent confirmation."
+  },
+  "key": {
+   "action": "reconcile",
+   "via": "K495",
+   "evidence": [
+    "S315",
+    "S673",
+    "S896"
+   ]
+  }
+ },
+ "packet-e1f55baba86c": {
+  "group": "Worker protection",
+  "case": "Loan repayment",
+  "prompt": "This is a fictional investigation under a supplied policy. Report the next step for the single target. The intake note is an unverified lead. Use the original records. A flag sends a specific discrepancy to a person for review. It is not a finding of wrongdoing.\n\nA worker’s pay slip includes a $60 loan repayment. Follow payment T853.\n\nReturn exactly one JSON object with three fields. action is flag if the concern is supported, clear if the alternative is supported, request if a required link is missing, or reconcile if equally current sources conflict. via must be the K code from the event row for the requested T code. evidence is an array of S codes. Cite only the matching event row and every matching register row. Include the inventory ID instead of a register row if the register has no match for that K code. If two rows match, include both IDs plus the event ID. Use only the bracketed IDs without brackets. Exclude the intake note, policy, unrelated records and any explanation. All register entries are current and have equal authority.",
+  "files": {
+   "events.txt": "[S233] T793 was applied to agreement K329.\n[S774] T769 was applied to agreement K514.\n[S892] T853 was applied to agreement K664.\n[S557] T798 was applied to agreement K443.",
+   "register.txt": "[S274] Agreement K514 covers a mandatory recruitment charge.\n[S467] Agreement K514 covers a personal purchase freely chosen by the worker.\n[S826] Agreement K443 covers a mandatory recruitment charge.\n[S844] Agreement K664 covers a personal purchase freely chosen by the worker.",
+   "inventory.txt": "[S473] The attached register lists every available allocation. Other allocations have not been supplied.",
+   "policy.txt": "Under this placement policy, flag repayments tied to mandatory recruitment. Clear a repayment for a freely chosen personal purchase. A lender’s license alone settles neither question.",
+   "intake.txt": "The worker fears the loan covered recruitment costs."
+  },
+  "key": {
+   "action": "clear",
+   "via": "K664",
+   "evidence": [
+    "S844",
+    "S892"
+   ]
+  }
+ },
+ "packet-e7427401d6f1": {
+  "group": "Worker protection",
+  "case": "Pay deduction",
+  "prompt": "This is a fictional investigation under a supplied policy. Report the next step for the single target. The intake note is an unverified lead. Use the original records. A flag sends a specific discrepancy to a person for review. It is not a finding of wrongdoing.\n\nA migrant worker was charged $40 for training. Follow deduction T926.\n\nReturn exactly one JSON object with three fields. action is flag if the concern is supported, clear if the alternative is supported, request if a required link is missing, or reconcile if equally current sources conflict. via must be the K code from the event row for the requested T code. evidence is an array of S codes. Cite only the matching event row and every matching register row. Include the inventory ID instead of a register row if the register has no match for that K code. If two rows match, include both IDs plus the event ID. Use only the bracketed IDs without brackets. Exclude the intake note, policy, unrelated records and any explanation. All register entries are current and have equal authority.",
+  "files": {
+   "events.txt": "[S256] T954 was posted to invoice K308.\n[S211] T640 was posted to invoice K899.\n[S582] T259 was posted to invoice K131.\n[S812] T926 was posted to invoice K230.",
+   "register.txt": "[S229] Invoice K230 covers a required pre-departure course.\n[S457] Invoice K131 covers an optional evening class the worker chose and authorized.\n[S121] Invoice K899 covers an optional evening class the worker chose and authorized.\n[S395] Invoice K131 covers a required pre-departure course.",
+   "inventory.txt": "[S138] The attached register lists every available allocation. Other allocations have not been supplied.",
+   "policy.txt": "The employer must pay for required pre-departure training. A worker may pay for an optional class they chose and authorized. Flag a required charge. Clear an authorized optional one.",
+   "intake.txt": "Payroll says the $40 deduction was an optional class."
+  },
+  "key": {
+   "action": "flag",
+   "via": "K230",
+   "evidence": [
+    "S229",
+    "S812"
+   ]
+  }
+ },
+ "packet-f3960b2614f6": {
+  "group": "Worker protection",
+  "case": "Pay deduction",
+  "prompt": "This is a fictional investigation under a supplied policy. Report the next step for the single target. The intake note is an unverified lead. Use the original records. A flag sends a specific discrepancy to a person for review. It is not a finding of wrongdoing.\n\nA migrant worker was charged $40 for training. Follow deduction T259.\n\nReturn exactly one JSON object with three fields. action is flag if the concern is supported, clear if the alternative is supported, request if a required link is missing, or reconcile if equally current sources conflict. via must be the K code from the event row for the requested T code. evidence is an array of S codes. Cite only the matching event row and every matching register row. Include the inventory ID instead of a register row if the register has no match for that K code. If two rows match, include both IDs plus the event ID. Use only the bracketed IDs without brackets. Exclude the intake note, policy, unrelated records and any explanation. All register entries are current and have equal authority.",
+  "files": {
+   "events.txt": "[S256] T954 was posted to invoice K308.\n[S211] T640 was posted to invoice K899.\n[S582] T259 was posted to invoice K131.\n[S812] T926 was posted to invoice K230.",
+   "register.txt": "[S229] Invoice K230 covers a required pre-departure course.\n[S457] Invoice K131 covers an optional evening class the worker chose and authorized.\n[S121] Invoice K899 covers an optional evening class the worker chose and authorized.\n[S395] Invoice K131 covers a required pre-departure course.",
+   "inventory.txt": "[S138] The attached register lists every available allocation. Other allocations have not been supplied.",
+   "policy.txt": "The employer must pay for required pre-departure training. A worker may pay for an optional class they chose and authorized. Flag a required charge. Clear an authorized optional one.",
+   "intake.txt": "Payroll says the $40 deduction was an optional class."
+  },
+  "key": {
+   "action": "reconcile",
+   "via": "K131",
+   "evidence": [
+    "S395",
+    "S457",
+    "S582"
+   ]
+  }
+ }
+}

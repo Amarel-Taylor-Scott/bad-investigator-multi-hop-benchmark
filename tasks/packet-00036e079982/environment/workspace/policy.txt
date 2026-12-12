@@ -1,0 +1,1 @@
+Flag a payment outside a signed mandate for confidential review. Clear the named collection agent. A shared address or spelling similarity cannot establish identity.

@@ -1,0 +1,4 @@
+[S789] T870 is a copy of archive record K788.
+[S428] T944 is a copy of archive record K456.
+[S253] T766 is a copy of archive record K772.
+[S444] T590 is a copy of archive record K961.

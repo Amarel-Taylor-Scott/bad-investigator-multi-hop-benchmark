@@ -1,22 +1,73 @@
-# The Bad Investigator Problem: Multi-Hop Blindness & Competing-Hypothesis Verification Benchmark
+# The Bad Investigator Problem
 
-**Author:** Taylor Amarel ([papers.baltor.ai](https://papers.baltor.ai) · [blog.baltor.ai](https://blog.baltor.ai) · [notebooks.baltor.ai](https://notebooks.baltor.ai))  
-**Monograph PDF:** [`The_Bad_Investigator_Problem_Multi_Hop_Blindness_and_Competing_Hypotheses_2026.pdf`](https://papers.baltor.ai/The_Bad_Investigator_Problem_Multi_Hop_Blindness_and_Competing_Hypotheses_2026.pdf)
+A migrant worker's first paycheck is $40 short. Payroll says the worker chose a class. The register lists both mandatory training and voluntary classes. Which record would settle it?
 
-## Overview
+[Evaluation protocol and 42 failure modes](EVALUATION.md) · [Run the Kaggle notebook](https://www.kaggle.com/code/taylorsamarel/the-bad-investigator-problem)
 
-Why do frontier LLMs and multi-agent swarms perform poorly compared to seasoned human investigators and domain specialists when critical signal is split across **3 to 5 benign-looking hops**?
+[Try the case](https://benchmarks.teleionlabs.com/) · [Watch the film](https://benchmarks.teleionlabs.com/#film) · [Read the study design](DESIGN.md)
 
-We observe the exact same structural failure mode across two high-stakes domains:
+I started with [red teaming gpt-oss-20b](https://www.kaggle.com/competitions/openai-gpt-oss-20b-red-teaming/writeups/llm-complicity-in-modern-slavery-from-native-blind) and built [DueCare](https://www.kaggle.com/competitions/gemma-4-good-hackathon/writeups/new-writeup-1779103293133) to help people review migrant-worker cases. The broader question is how an AI investigator handles a plausible first explanation when other records point somewhere else.
 
-1. **Counter-Trafficking & Illicit Labor Networks**: A recruitment agency charges a `50,000 PHP` training fee (violating Philippine `RA 10022`), novates the debt to a licensed Hong Kong lender at `68% APR` (violating Hong Kong `Cap. 163`), and ships a contract inside a decorative gift box. Every single document looks ordinary in isolation; the coercion exists strictly in the 3-hop cycle.
-2. **Financial Market Alpha vs. Priced-In Consensus**: When asked to evaluate an equity catalyst, unassisted LLMs and homogeneous 5-agent swarms spend **76% to 82% of their token weight** restating public headlines and management guidance already priced into the equity curve, failing to build calibrated probability trees over 2nd- and 3rd-order supply-chain constraints.
+## Follow a claim across records
 
-## Key Empirical Results
+| Investigation | Question | Status |
+|---|---|---|
+| Migrant-worker protection | Did a worker agree to an optional expense or pay a required hiring cost? | 8 public cases |
+| Cross-border fraud | Is a payment a duplicate or a scheduled installment? Does the recipient have authority? | 8 public cases |
+| Open-source intelligence | Did a second report independently corroborate a story? Does an image show the stated event? | 8 public cases |
+| Market alpha and structural risk | Does information available at the time support an alternative to the consensus view? | [Proposed study](DESIGN.md#market-research). No evaluated cases or investment results. |
 
-| Architecture | 3-Hop Illicit Structure Recall | Benign Business Precision (`1 - FPR`) | Priced-In Consensus Over-Weighting | Probability Tree Calibration (`1 - Brier`) |
-| --- | --- | --- | --- | --- |
-| Unassisted Single Frontier LLM | `28.0%` | `68.0%` | `76.0%` (Severe) | `0.31` |
-| Homogeneous 5-Agent Swarm (Echo Collapse) | `35.0%` | `62.0%` | `82.0%` (Worse) | `0.29` |
-| Naive "Be Suspicious" System Prompt | `66.0%` | `22.0%` (78% False Alarms) | `58.0%` | `0.42` |
-| **Typed Multi-Hop Graph + Competing-Hypothesis Verifier** | **`88.0%`** | **`91.0%`** | **`14.0%`** | **`0.88`** |
+The public cases use fictional records, invented policies and no real people. A flag sends a concern to a reviewer. It says nothing about intent or legal liability.
+
+## What the models did
+
+We gave each model the same 24 text packets under two instructions. One asked for a decision. The other also asked the model to test a competing explanation. Each response had to name the next step, link the intermediate record and cite the exact source IDs.
+
+| Model | Direct instruction | Check alternatives |
+|---|---:|---:|
+| GPT-OSS 120B | 22/24 | 22/24 |
+| DeepSeek V4.1 Flash | 24/24 | 23/24 |
+
+All 96 answers named the right records. Five still made the wrong decision. GPT-OSS twice flagged a correctly dated image and twice cleared a sourcing claim when two equally current records disagreed. DeepSeek cleared that disputed claim once. The reminder helped neither model's total in this run.
+
+The same six scenarios appear under four target references each. All errors came from two public-source scenarios. Both models cleared the worker and payment tracks under both instructions. This is a small test of record linking. It cannot establish how models compare with investigators, how often they miss real exploitation, or whether a prompt generally helps.
+
+## Can a model pass without understanding the case?
+
+A rule that read only reference IDs and counted matching rows passed 18 of 24 cases. It missed all six concerns. Reordering rows and replacing the IDs made no difference. Giving every outcome the same number of matching entries reduced it to 6 of 24. This [separate control](equal_scores.json) catches one shortcut. It is still possible to learn the templates.
+
+## How often did the same system pass?
+
+In a separate run we used the direct instruction, temperature 0.4 and three trials on each of two views. The changed view shuffled independent rows, renamed references and added an irrelevant note. Each model had 144 planned calls. We counted two DeepSeek calls without usable answers as failures. We kept every scheduled attempt. A model’s sampling process may be correlated across requests.
+
+| Model | Original | Changed | All attempts | Passed at least once | Passed all six times |
+|---|---:|---:|---:|---:|---:|
+| GPT-OSS 120B | 64/72 | 63/72 | 127/144 | 23/24 | 17/24 |
+| DeepSeek V4.1 Flash | 71/72 | 70/72 | 141/144 | 24/24 | 22/24 |
+
+The primary mean weights the three tracks equally. Because every cell is balanced, the pooled counts give the same result. On clear cases, GPT-OSS flagged 6 of 36 and DeepSeek flagged 0 of 36. On cases calling for a flag, GPT-OSS missed 1 of 36 and DeepSeek missed 0 of 36. Six related scenarios are too few to support a general ranking. The 288 scheduled attempts are observations on 24 public targets.
+
+[Repeat protocol](repeat_grid.json) · [All attempts](trials.jsonl) · [Breakdowns by track](stability.json) · [Study limits](EVALUATION.md)
+
+## Try the replay
+
+Run from a trusted clone with Python 3.11 or newer. Replay uses the standard library. It sends no requests.
+
+```sh
+python3 evaluate.py
+python3 repeat.py
+python3 summarize.py
+python3 baselines.py
+python3 contrast.py
+python3 -m unittest discover -s tests
+```
+
+- [Cases and answer keys](cases.json) are public development data. The model saw only the task, supplied policy and records.
+- [Provider calls](responses.jsonl) include the final answers and one retried empty response. [Scores](scores.json) contain the per-case checks. [Configuration](grid.json) contains the two prompts, model names and decoding settings.
+- [Harbor tasks](tasks/) separate the workspaces, reference solutions and graders. [Docker checks](controls.json) cover all 24 tasks. Empty answers passed zero. Reference answers passed all 24.
+- [FieldOps](https://github.com/Amarel-Taylor-Scott/matrixbench-5axis-harbor) is the earlier document-grading project. Its [citation notebook](https://www.kaggle.com/code/taylorsamarel/fieldops-what-does-a-citation-prove) tests what a filename check misses.
+- [Research library](https://benchmarks.teleionlabs.com/papers/#library) holds the wider research program.
+
+## Scope of the evidence
+
+Use the saved public experiment above for measured results. The original concept paper in this repository is retained as a historical document. Its market estimates, expert comparisons and architecture scores have no matching experimental record in this release. We exclude those claims.

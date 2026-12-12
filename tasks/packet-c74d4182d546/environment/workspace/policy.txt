@@ -1,0 +1,1 @@
+Flag the caption for review if the archive identifies a different event. Clear this concern if the archive supports the caption. These are invented records about events, without people or locations.

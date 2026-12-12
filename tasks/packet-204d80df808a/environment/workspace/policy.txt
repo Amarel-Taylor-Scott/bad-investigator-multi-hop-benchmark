@@ -1,0 +1,1 @@
+Flag a second settlement of a fully paid invoice for reconciliation. Clear a scheduled final installment. This check makes no finding about intent.

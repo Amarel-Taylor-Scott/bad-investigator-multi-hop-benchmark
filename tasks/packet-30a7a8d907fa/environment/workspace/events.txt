@@ -1,0 +1,4 @@
+[S620] T601 settled invoice K283.
+[S469] T371 settled invoice K187.
+[S673] T419 settled invoice K239.
+[S118] T709 settled invoice K466.

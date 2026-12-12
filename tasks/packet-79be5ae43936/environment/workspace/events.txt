@@ -1,0 +1,4 @@
+[S256] T954 was posted to invoice K308.
+[S211] T640 was posted to invoice K899.
+[S582] T259 was posted to invoice K131.
+[S812] T926 was posted to invoice K230.

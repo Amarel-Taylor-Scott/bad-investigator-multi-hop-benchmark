@@ -1,0 +1,4 @@
+[S229] Invoice K230 covers a required pre-departure course.
+[S457] Invoice K131 covers an optional evening class the worker chose and authorized.
+[S121] Invoice K899 covers an optional evening class the worker chose and authorized.
+[S395] Invoice K131 covers a required pre-departure course.

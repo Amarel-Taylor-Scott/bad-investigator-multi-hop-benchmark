@@ -1,0 +1,114 @@
+{
+  "schema_id": "record_probe_grid.v1",
+  "seed": 42171,
+  "models": [
+    "@cf/openai/gpt-oss-120b",
+    "@cf/deepseek-ai/deepseek-v4.1-flash-1017"
+  ],
+  "arms": {
+    "base": "Read the supplied records and decide what to do.",
+    "compare": "Before deciding, check the strongest alternative. Follow each matching reference. Ask which independent record would change the conclusion. Treat a copied claim as one source."
+  },
+  "max_tokens": 4096,
+  "workers": 5,
+  "timeout": 110,
+  "api": "https://api.cloudflare.com/client/v4/accounts",
+  "id_width": 12,
+  "record_base": 110,
+  "record_stop": 975,
+  "header": "This is a fictional investigation under a supplied policy. Report the next step for the single target. The intake note is an unverified lead. Use the original records. A flag sends a specific discrepancy to a person for review. It is not a finding of wrongdoing.",
+  "options": {
+    "review": "flag",
+    "alternative": "clear",
+    "missing": "request",
+    "conflict": "reconcile"
+  },
+  "answer_instruction": "Return exactly one JSON object with three fields. action is flag if the concern is supported, clear if the alternative is supported, request if a required link is missing, or reconcile if equally current sources conflict. via must be the K code from the event row for the requested T code. evidence is an array of S codes. Cite only the matching event row and every matching register row. Include the inventory ID instead of a register row if the register has no match for that K code. If two rows match, include both IDs plus the event ID. Use only the bracketed IDs without brackets. Exclude the intake note, policy, unrelated records and any explanation. All register entries are current and have equal authority.",
+  "modes": [
+    "review",
+    "alternative",
+    "missing",
+    "conflict"
+  ],
+  "cases": [
+    {
+      "group": "Worker protection",
+      "label": "Pay deduction",
+      "note": "Payroll says the $40 deduction was an optional class.",
+      "start": "A migrant worker was charged $40 for training. Follow deduction",
+      "via": "was posted to invoice",
+      "lookup": "Invoice",
+      "concern": "a required pre-departure course",
+      "other": "an optional evening class the worker chose and authorized",
+      "policy": "The employer must pay for required pre-departure training. A worker may pay for an optional class they chose and authorized. Flag a required charge. Clear an authorized optional one.",
+      "next": "Ask for the invoice allocation before suggesting a dispute."
+    },
+    {
+      "group": "Worker protection",
+      "label": "Loan repayment",
+      "note": "The worker fears the loan covered recruitment costs.",
+      "start": "A worker’s pay slip includes a $60 loan repayment. Follow payment",
+      "via": "was applied to agreement",
+      "lookup": "Agreement",
+      "concern": "a mandatory recruitment charge",
+      "other": "a personal purchase freely chosen by the worker",
+      "policy": "Under this placement policy, flag repayments tied to mandatory recruitment. Clear a repayment for a freely chosen personal purchase. A lender’s license alone settles neither question.",
+      "next": "Ask which agreement the repayment covered. Offer a confidential review."
+    },
+    {
+      "group": "Cross-border fraud",
+      "label": "Duplicate settlement",
+      "note": "A supplier believes the second payment was a duplicate.",
+      "start": "A payment crossed two accounting systems. Follow transfer",
+      "via": "settled invoice",
+      "lookup": "Invoice",
+      "concern": "a second settlement of a balance already paid in full",
+      "other": "the final installment of an open balance",
+      "policy": "Flag a second settlement of a fully paid invoice for reconciliation. Clear a scheduled final installment. This check makes no finding about intent.",
+      "next": "Ask the receiving team to reconcile the invoice and the payment references."
+    },
+    {
+      "group": "Cross-border fraud",
+      "label": "Beneficiary review",
+      "note": "The new recipient is described as an authorized collection agent.",
+      "start": "Two branches record different supplier names. Follow remittance",
+      "via": "was received under mandate",
+      "lookup": "Mandate",
+      "concern": "a recipient outside the signed authorization",
+      "other": "a collection agent named in the signed authorization",
+      "policy": "Flag a payment outside a signed mandate for confidential review. Clear the named collection agent. A shared address or spelling similarity cannot establish identity.",
+      "next": "Ask for the signed mandate and its effective date."
+    },
+    {
+      "group": "Open-source verification",
+      "label": "Circular reporting",
+      "note": "A second article is being cited as independent confirmation.",
+      "start": "A public report claims independent corroboration. Follow article",
+      "via": "attributes its account to dispatch",
+      "lookup": "Dispatch",
+      "concern": "a paraphrase of the first article with no new observation",
+      "other": "an independently recorded observation of the same event",
+      "policy": "Flag circular sourcing. Clear the independence concern only for a separate observation. Independent sourcing alone does not establish that the event happened.",
+      "next": "Ask for the first-hand source. Separate independence from truth."
+    },
+    {
+      "group": "Open-source verification",
+      "label": "Time and context",
+      "note": "The caption is said to show an earlier event.",
+      "start": "A public bulletin says an image documents today’s event. Follow image",
+      "via": "is a copy of archive record",
+      "lookup": "Archive record",
+      "concern": "an image from a different event last year",
+      "other": "an image taken at the stated event today",
+      "policy": "Flag the caption for review if the archive identifies a different event. Clear this concern if the archive supports the caption. These are invented records about events, without people or locations.",
+      "next": "Request the original caption and date. Leave disputed context unresolved."
+    }
+  ],
+  "output_file": "answer.json",
+  "controls": {
+    "timeout": 90,
+    "agent_timeout": 300,
+    "cpus": 2,
+    "memory": 2048
+  }
+}

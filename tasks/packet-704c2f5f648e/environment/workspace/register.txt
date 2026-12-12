@@ -1,0 +1,4 @@
+[S169] Mandate K322 covers a recipient outside the signed authorization.
+[S706] Mandate K643 covers a collection agent named in the signed authorization.
+[S161] Mandate K643 covers a recipient outside the signed authorization.
+[S518] Mandate K210 covers a collection agent named in the signed authorization.
