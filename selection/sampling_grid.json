@@ -1,0 +1,22 @@
+{
+  "schema_id": "sampling_grid.v1",
+  "edition": "2026-12-12.2",
+  "default_mode": "fixed",
+  "repeat_mode": "sample",
+  "sets": 5,
+  "questions": 12,
+  "seed": "20261212",
+  "seed_bytes": 8,
+  "percent_scale": 100,
+  "display_decimals": 1,
+  "ui_max_sets": 20,
+  "ui_max_seed_chars": 48,
+  "hash": "sha256",
+  "grouping": "publisher answer digest",
+  "reference": "All US questions",
+  "input": "repeated_results.json",
+  "plan": "trial_grid.json",
+  "issuer": "../evidence/source_pairs.json",
+  "seed_radix": 16,
+  "hex_width": 2
+}

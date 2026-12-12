@@ -1,0 +1,14 @@
+{
+  "schema_id": "trial_grid.v1",
+  "edition": "2026-12-12",
+  "rounds": 5,
+  "order": "ascending",
+  "spacing_seconds": 0.92,
+  "independent_units": "publisher questions",
+  "retry_policy": "once after HTTP 429 only",
+  "primary": "mean of within-question success rates over scheduled slots",
+  "retry_scope": "same slot",
+  "misses": "invalid, provider failure after allowed retry or wrong passage",
+  "provider": "Cloudflare Workers AI",
+  "source": "observations.jsonl"
+}

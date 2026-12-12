@@ -13,6 +13,10 @@ On the [contract question](https://www.dol.gov/general/migrantworker/recruitment
 
 This public, English-only, closed-set test measures passage selection. It cannot establish legal correctness, model quality across languages, how investigators would act or whether a worker received help. The agencies may have published material seen during model training.
 
+## What happens if the order stays fixed?
+
+In a separate [five-run comparison](REPEATS.md), GPT-OSS found the paired answer on every run for 22 of 34 questions. DeepSeek did so for 28. We kept these runs separate from the order comparison.
+
 ## Reproduce
 
 Run `python3 selection/measure.py` from the repository root. Compare the output to [results.json](results.json). `python3 selection/measure.py --check-inputs` also refetches registered pages, checks both text hashes, reconstructs every request and compares its digest. It does not contact the model provider. [Parameters](grid.json) include the model IDs and precise instructions. The selection ID is the first eight hexadecimal characters of the answer digest. The check rejects collisions. Responses retained for scoring contain only valid IDs or a missing selection, with a response hash where available. A malformed reply cannot be reconstructed from its hash. No personal case data was used.

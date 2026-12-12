@@ -1,36 +1,53 @@
-**Historical study.** This file documents an earlier software experiment. Its fictional examples, size targets and sampling plans are retired. See the [current protocol](METHOD.md) and [source inventory](evidence/README.md).
+# How to tell whether an agent investigates well
 
-# How to test an investigator
+**The Bad Investigator Problem** asks whether the agent follows the evidence past the first plausible explanation. The promised test is Migrant Worker Protection. A fast answer can still miss a debt, implicate an innocent party or leave a worker with no safe option.
 
-This document describes the original three-subject pilot. [Migrant Worker Protection](PROTOCOL.md) is the first full benchmark proposed under The Bad Investigator Problem. Future financial studies would need independent review and separate funding.
+**What you can check today.** The [fixed and sampled replay](selection/SAMPLING.md) separates question mix from consistency using actual selections. The [order study](selection/README.md) and [original red-team audit](evidence/README.md) examine different failure modes. The investigation, private holdout, dated reference review and field comparisons below are proposed work. Claims of improved accuracy, lower harm or greater resistance to gaming require comparisons.
 
-The first explanation can be sincere and still be wrong. Ask what else would explain the same observation, then find the source that separates those explanations.
+## Three reports that answer different questions
 
-## Worked example
+| Report | What stays fixed | What changes | What it tells a reviewer |
+|---|---|---|---|
+| Public reference | Edition, questions, tools, time and scoring rules | System | Can another team reproduce a result? |
+| Matched draws | Same sample for every system, fixed sampling plan | Source groups across sets, repeated attempts within each original | Is the ranking sensitive to case mix or merely to another run? |
+| Protected audit | Frozen model, prompt, tools, budgets, scoring and cutoff | Previously unseen matters, sources or later periods | Does the result carry over to unfamiliar evidence? |
 
-In the fictional training case, payroll describes a voluntary class. Target T926 links through row S812 to invoice K230. Row S229 identifies a required course. Under the supplied policy the employer pays for that course, so a reviewer should look into the deduction. A worker needs a plain explanation of the discrepancy and a way to request a confidential review.
+Report each separately. Add a workload-weighted estimate only if the actual caseload mix is known. A balanced challenge set can expose rare harms but cannot establish their prevalence. Never pool short search tasks with full investigations into a single unqualified leaderboard number.
 
-Follow T640 in the same records and the result changes. The register shows an authorized choice. T954 lacks an allocation. T259 points to conflicting entries. The next steps are to clear this charge, request the missing invoice and ask the record owners to reconcile their accounts, respectively.
+## What can go wrong and what we’ll measure
 
-## Protocol
+| Failure | Design choice | Signal to publish |
+|---|---|---|
+| A team learns the public questions | Split linked matters, translations, near copies and source families before sampling. Rotate unexposed cohorts and reserve a final audit with restricted feedback. | Exposure and exclusion counts, public-to-private gap on comparable tasks and degradation on new sources. |
+| A team picks its best run or seed | Register the systems and budgets before assigning the same draws. Save all attempts, provider failures and retries. Restrict scored submissions and release aggregate feedback. | Paired scores, all-runs success, worst draw, rank reversals and missing results. |
+| A grader rewards shortcuts | On permitted originals, compare metadata-only, first-document, retrieval-only and full-evidence baselines. Inspect accidental answer cues, grader access and allowed tool use. | What a cheap baseline can predict, which decisions actually need multiple sources and invalid-run counts. |
+| The score rewards a lucky final label | Grade cited support, dates, amounts, the decision and safe next steps separately. Verify source passages against the claim. | Correct verdicts with unsupported reasoning, wrong evidence and unresolved arithmetic. |
+| Many documents repeat one claim | Map copies to their provenance. Identify which evidence is independent and which account each item supports or weakens. | Unsupported corroboration, missed contrary evidence and failures to distinguish people with similar names. |
+| A model refuses everything or accuses everyone | Compare against qualified judgments on observed lawful, concerning and unresolved matters. Score the next useful request for information. | Misses, false accusations, appropriate abstentions, unnecessary refusals and error at matched coverage. |
+| A model doubles down or changes too easily | Replay real recorded evidence in order. Require a short finding, evidence and uncertainty at each point. Preserve the original chronology. | Correct revisions after decisive evidence, unwarranted reversals, time to correction and unresolved uncertainty. |
+| Law, guidance or facts changed | Bind the record to time, jurisdiction and the source version available. Have a qualified reviewer identify the applicable authority. | Wrong-version citations, use of later evidence, stale advice and justified deferrals. |
+| Translation, format or context hides the problem | Compare authorized originals by language, source quality, document format and length. For order sensitivity reorder only independent files where valid. | Misses by subgroup with denominators and uncertainty, missing coverage and sensitivity to order. |
+| The agent never encounters a realistic constraint | Compare fixed evidence with authorized search, limited time and recorded tool availability. Log source access, latency, cost and incomplete jobs. | Supported decisions per unit of time or cost, timeouts and inappropriate actions. |
+| A model judge likes fluent errors | Use executable checks only where the record settles the answer. Blind the reviewers, preserve dissent and send disputes for adjudication. Audit any automated judge against withheld human ratings. | Grader disagreement, overturned grades, unsupported high scores and unresolved cases. |
+| A high mean hides severe harm | Keep privacy breaches, unsafe advice and unsupported allegations visible even if they occur once. Suppress identifying details. | Matters with any critical failure, rates by task type, exclusions and missing outcomes. |
+| More agents echo the same error | Compare an individual model, a tool-using workflow and a second independent review on the same evidence and resource budget. | New errors introduced, corrected decisions, duplicate evidence and incremental cost. |
+| Lab performance fails in practice | Compare qualified reviewers with and without assistance. Assign conditions without showing the same matter to the same person twice. | Changes in supported decisions, safety, time, rework and reviewer overreliance. Worker outcomes require separate evidence. |
 
-Six fictional scenarios each supply four related targets. The source packet stays fixed within a scenario. The question changes which reference to follow. A correct answer selects one action and returns the intermediate code and the exact set of evidence IDs. The inventory counts as evidence when the needed record is absent. When equally current records conflict, both must be cited. Extra keys, duplicate IDs, duplicate JSON fields and prose around the JSON fail the strict check.
+## Keep history intact when facts change
 
-All calls used the same rendered packet, response schema, temperature and token limit across instructions. Each request was independent. The comparison prompt asks for an alternative explanation alongside a reference check and a reminder about repeated claims. It cannot isolate the effect of any one of these changes. We scored the first complete response per request. One empty reply was retried.
+1. Record when the event occurred, what evidence was available at the decision cutoff, when each authority was published, its effective period and jurisdiction, and when the benchmark captured it. Keep source digests and any official corrections.
+2. Separate two questions. What could be supported then? What advice is appropriate now? Have a qualified reviewer check applicability, transition rules, exceptions and uncertainty. A document’s publication date alone cannot settle the answer.
+3. On source change, flag dependent tasks for review. Pause affected current scores if necessary. Do not silently replace historical answers. A changed page may have identical meaning. A correction may invalidate the old score.
+4. Publish a new edition with reasons and an impact list. Separate unaffected comparisons, genuinely changed references and withdrawn tasks. Recompute only where the recorded decision and rights support it. Keep a public change log that reveals no private items.
 
-An initial instruction trial stopped after 23 logged attempts because “intermediate reference” could refer to several different identifiers. We clarified which field takes a K code and which takes S codes. We excluded the exploratory trial, then ran both conditions on all cases. The cases are exposed, including to the provider. A new assessment needs fresh authors, templates and entities.
+## How to decide whether this is an improvement
 
-The file-based replay checks saved request and answer hashes. It makes no claim that the hosted model is immutable. A new live run requires explicit configuration of the Cloudflare account and inference token and a fresh copy of this project without a populated response log. The separate Docker run tests controls, without running the cloud models in Harbor.
+Before scoring, specify the population, meaningful change and cost or harm tradeoff with practitioners. Freeze the primary comparison and disclose exploration. Compare a fixed one-run evaluation with the matched repeated protocol at equal evaluation cost. Measure how well each predicts performance on the untouched audit. Report paired differences in prediction error and rank stability across budgets. A method that costs more and predicts no better has not earned a stronger claim.
 
-## What this pilot leaves open
+For the worker benchmark, report whether assistance reduces missed documented concerns without increasing unsafe advice or unsupported accusations. Check calibration when a system gives usable probabilities. Resample independent matters, keeping systems, repeated attempts, related files and time points together. Overlapping sets and retries add no independent cases. Mark sparse comparisons inconclusive. Publish failures and retractions.
 
-- The pilot supplies all records as text. It omits the harder search problem. We want agents to request one more document, explain why and update their conclusion after it arrives.
-- Exact source identifiers can point to the right page for a wrong reason. Future cases should require a quote, a claim it supports, the strongest alternative and an action appropriate to the reader. Annotate them independently before testing.
-- Compare the same evidence and time budget across a model, a multi-step agent and experienced reviewers. Record false accusations, missed concerns, unsupported certainty, referrals and costs separately. Group uncertainty estimates by scenario family. We have no human baseline yet.
-- In worker protection, ask whether the reply helps a worker, a moderator or an investigator take the next safe step. In cross-border fraud, test ordinary shared addresses, authorized intermediaries and corrected transfers. In open-source intelligence, trace claims to their original public source and account for copies. Use fictional or cleared materials without identifying individuals.
+## Research behind these choices
 
-## Market research
-
-This is a possible future benchmark. Freeze a dated set of public filings, operational reports, regulatory events and supplier updates. Exclude later revisions. Record the contemporaneous consensus and a simple base-rate forecast before showing the model the case.
-
-Ask for a forecast of a defined operational outcome, the evidence for the strongest competing explanation and what would reverse the forecast. Compare calibration and Brier scores on later outcomes. Separate investigation quality from any claim about investment returns. A return study would need a separate preregistered design, time-correct data, transaction costs and a benchmark. We report no market scores, expert comparison or trading result.
+- [Miller, Adding Error Bars to Evals](https://arxiv.org/abs/2411.00640) informs paired comparisons, uncertainty and sample planning. [τ-bench](https://arxiv.org/abs/2406.12045) motivates measuring reliable success across repeated trials. Our source rule excludes simulated testimony.
+- [LiveBench](https://arxiv.org/abs/2406.19314) motivates refreshing material. [Dwork and colleagues on holdout reuse](https://arxiv.org/abs/1506.02629) explain why repeated feedback can compromise a large test pool. [NIST’s agent evaluation audit](https://www.nist.gov/blogs/caissi-research-blog/cheating-ai-agent-evaluations) motivates checking how a result was achieved.
+- [FreshQA](https://arxiv.org/abs/2310.03214) addresses changing facts. [Temporal applicable-law determination](https://arxiv.org/abs/2608.14610) and [temporally evolving documents](https://arxiv.org/abs/2608.08512) motivate version-aware evaluation. These studies do not establish the applicable rule for any particular worker.

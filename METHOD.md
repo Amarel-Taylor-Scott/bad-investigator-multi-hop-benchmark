@@ -1,5 +1,7 @@
 # Migrant Worker Protection
 
+The first deliverable in [The Bad Investigator Problem](PROGRAM.md). The other tracks are stretch goals.
+
 ## What a reviewer should be able to tell
 
 What happened, what remains uncertain, what evidence could change the decision, and what can the worker safely do next? A worker, a case reviewer and a moderator may need different answers. We have yet to measure how any of them fare with assistance.

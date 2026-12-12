@@ -1,0 +1,66 @@
+{
+  "questions": 34,
+  "passages": 33,
+  "order": "ascending",
+  "rounds": 5,
+  "scheduled": 340,
+  "retries": 0,
+  "attempts": 340,
+  "failures_before_retry": {},
+  "measured": {
+    "@cf/openai/gpt-oss-120b": {
+      "scheduled": 170,
+      "correct": 127,
+      "mean_per_question": "127/170",
+      "completed": 170,
+      "errors": 0,
+      "invalid": 0,
+      "other_passage": 43,
+      "all_correct": 22,
+      "none_correct": 6,
+      "mixed": 6,
+      "questions_by_correct_runs": {
+        "0": 6,
+        "1": 1,
+        "2": 1,
+        "3": 2,
+        "4": 2,
+        "5": 22
+      },
+      "correct_per_round": [
+        28,
+        26,
+        23,
+        25,
+        25
+      ]
+    },
+    "@cf/deepseek-ai/deepseek-v4.1-flash-1017": {
+      "scheduled": 170,
+      "correct": 141,
+      "mean_per_question": "141/170",
+      "completed": 170,
+      "errors": 0,
+      "invalid": 0,
+      "other_passage": 29,
+      "all_correct": 28,
+      "none_correct": 5,
+      "mixed": 1,
+      "questions_by_correct_runs": {
+        "0": 5,
+        "1": 1,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 28
+      },
+      "correct_per_round": [
+        28,
+        28,
+        28,
+        29,
+        28
+      ]
+    }
+  }
+}

@@ -1,12 +1,16 @@
-# What makes an investigation useful?
+# The Bad Investigator Problem
 
-**Can a reviewer check the evidence, avoid an unsupported accusation and give a worker a safer next step?**
+**Can an agent follow evidence across sources, test a competing explanation and tell us what would change its mind?**
 
-That is the research question. An improvement in retrieval, a model rating or a longer answer does not establish that a worker got help. That requires direct outcome evidence and independent review.
+Migrant Worker Protection is the promised first benchmark. Start with the original gpt-oss red team and DueCare. Test whether an agent can check a claim, avoid an unsupported accusation and give a worker a safer next step. A grade or successful search cannot establish that a worker received help. That requires outcome evidence.
+
+Cross-border fraud, white-collar crime, anti-money laundering, open-source intelligence, and market alpha and structural risk are stretch goals under the same program. Protect the worker deliverable first. Use actual source clearance, review throughput, tool costs and remaining capacity to forecast what else can ship. Build a separate reference and score for each track.
 
 ## Owner decision, 12 December 2026
 
-Use original records only. No synthetic cases, invented checks or filler. A request for a million observations is a reason to look for more source material. If we can verify fewer, report fewer.
+Aim for hundreds of thousands of original tasks, then a million and beyond. No study size, sample calculation or funding round sets a ceiling. Use real source material and observed results only. Never inflate the inventory with generated records. Keep simple questions, recorded exchanges and full investigations distinct. Preserve difficult cases that require reconciling multiple records, weighing a credible alternative and deciding what remains unknown.
+
+Count eligible tasks, independent matters, repeated attempts and grades separately. Average repeats within each task, then tasks within each matter. Report uncertainty over independent matters, including the distribution of misses and unsafe decisions. Keep the public diagnostics distinct from private scoring.
 
 | Evidence in hand | Claim it can support | Claim it cannot support |
 |---|---|---|
@@ -15,6 +19,10 @@ Use original records only. No synthetic cases, invented checks or filler. A requ
 | An agency question paired with its published answer | Whether a search method retrieves the paired passage | Whether the passage resolves a person's situation |
 | A field report | What its authors documented, with their stated limits | A reconstructed incident, added dialogue or permission to reuse case files |
 | A cleared record of an actual interaction | Findings within its scope, consent, dates and jurisdiction | Population prevalence or causal benefit without an appropriate study |
+
+## What a useful evaluation must show
+
+Offer a fixed comparison and matched random sets. Let the evaluator specify the number of sets, questions, rounds and a reproducible seed. Report the range across draws and overlap, and distinguish replay from new model calls. Version time-sensitive sources. Separate what was known on the event date from guidance that is current today. Guard against tuning to repeated feedback and test predictive value on an unseen audit before claiming improvement.
 
 ## Before adding a record
 
