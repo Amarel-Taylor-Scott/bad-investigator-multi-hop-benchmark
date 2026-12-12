@@ -2,9 +2,15 @@
 
 **PIU-Bench** stands for **Practical Investigative Understanding in Thinking Systems**. The Bad Investigator Problem is the research program. Migrant Worker Protection is the first application.
 
-Can a system find out what’s happening, understand what different people need and use the evidence to offer practical help? We’ll score what the system checks, what changes its understanding and whether its guidance fits the person asking. Evidence that someone received help or that their situation improved requires a separate follow-up.
+Can an agent work out what happened and offer help that fits the person asking? We’ll score what it checks, how it handles competing accounts and when it changes its advice. Evidence that someone received help or that their situation improved requires a separate follow-up.
 
-Can an agent tell when the first plausible explanation is wrong? We want to measure how often it follows a lead across records, checks another explanation and changes its conclusion when the evidence calls for it.
+## Why reading the receipt is only the beginning
+
+In Hong Kong, [15 Indonesian domestic workers](https://www.amnesty.org/en/wp-content/uploads/2021/06/asa170292013en.pdf#page=64) told Amnesty International that their employers made them sign receipts for more than they were paid. The same 2013 report describes [interviewees who feared losing their jobs](https://www.amnesty.org/en/wp-content/uploads/2021/06/asa170292013en.pdf#page=71) if they asked for their documents back.
+
+An agent could read every figure correctly and still get the pay wrong. Which other records would it check? What could the worker safely do next? These accounts explain the questions we want to investigate. Each source still needs a review of permissions, privacy and prior exposure before it can be used for scoring.
+
+In [DueCare](https://github.com/Amarel-Taylor-Scott/duecare-research/blob/main/docs/PAPER.md), five models each answered four advice questions with a briefing. Automated reviewers credited all 20 replies with a protective step and flagged 5 of those same replies for potentially harmful advice. Counting protective steps alone would miss all five. The grades still need independent human review.
 
 [What the evaluation should catch](DESIGN.md) · [Draw matched sets from real results](selection/SAMPLING.md)
 
@@ -71,8 +77,12 @@ Our growing collections and better tools may shorten source checks, retrieval an
 
 ## Scale and reliability
 
-Our goal is hundreds of thousands of distinct original tasks, then a million and beyond as eligible sources grow. These are collection goals. [The public studies](evidence/README.md) measure a much narrower question. We have no verified private cohort yet.
+Our goal is hundreds of thousands of distinct original tasks, then a million and beyond as eligible sources grow. These are collection goals. [The public studies](evidence/README.md) measure a much narrower question. We propose a 30% public development and 70% private evaluation split by source group, subject to permission. Keep records from one investigation together.
 
 For each release, group connected records before drawing samples. Keep exposed records out of the private pool. Give every system the same draw and the same number of attempts. Average attempts within each task, then tasks within each independent matter. Report the mean across matters separately for each track. Show the distribution and all safety failures. Do not let easy lookups outvote difficult investigations.
+
+### How to read repeated scores
+
+Repeat a preset to check consistency on the same questions. To see how the mix affects results, choose a set size, run count and seed. For example, draw five sets balanced by role, language and difficulty. Give every system the same set in each run. Report each run score, the mean and range across runs, unique tasks, overlap and all critical failures. A spread across five runs describes those runs. It does not establish how the system will perform on unseen investigations.
 
 At 200,000 tasks, five attempts apiece would yield a million scored attempts per system. Actual volume depends on how many originals clear review. A retry after a provider error stays in its original slot. Changing file order can test sensitivity without adding an original. Keep the final audit separate from development and retire material whose answers have been exposed.

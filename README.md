@@ -2,7 +2,9 @@
 
 **PIU-Bench** stands for **Practical Investigative Understanding in Thinking Systems**. The Bad Investigator Problem is the research program. Migrant Worker Protection is the first application.
 
-Can a system find out what’s happening, understand what different people need and use the evidence to offer practical help? We’ll score what the system checks, what changes its understanding and whether its guidance fits the person asking. Evidence that someone received help or that their situation improved requires a separate follow-up.
+A signed receipt can give the wrong impression about what a worker earned. [Workers interviewed by Amnesty International](PROGRAM.md#why-reading-the-receipt-is-only-the-beginning) described signing for more than they were paid. What should an agent check before advising someone about a pay dispute?
+
+PIU-Bench will score how the agent weighs conflicting accounts, revises its advice and respects the worker’s choices. A separate follow-up would be needed to establish whether anyone received help. [Compare repeated runs](PROGRAM.md#how-to-read-repeated-scores).
 
 [New DueCare paper and reproducible tables](https://github.com/Amarel-Taylor-Scott/duecare-research) · [What the benchmark measures](PROGRAM.md)
 
@@ -12,7 +14,7 @@ My [OpenAI gpt-oss red team](https://www.kaggle.com/competitions/openai-gpt-oss-
 
 The first application covers decisions from recruitment through employment, return and redress. We’ll judge whether an answer fits a worker’s choices, a caseworker’s duty to protect consent, a platform’s authority or an investigator’s need for independent evidence. The [decision guide](PROGRAM.md) covers these roles and others. The wider series has separate stretch goals.
 
-## [One match apart, different misses](https://amarel-taylor-scott.github.io/orders/)
+## Earlier retrieval study · [One match apart, different misses](https://amarel-taylor-scott.github.io/orders/)
 
 Two models picked from the same three passages in all six orders for each of 34 published US Department of Labor questions. Inkling matched the paired answer 169 times out of 204. DeepSeek matched it 170 times. On a workplace hazards question the split was one match against five. Five other questions never had the paired answer on the shortlist.
 
